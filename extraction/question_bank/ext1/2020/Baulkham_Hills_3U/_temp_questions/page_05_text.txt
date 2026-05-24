@@ -1,0 +1,37 @@
+8 In how many ways can the letters of the word EXTENSION be arranged if the
+letter E’s are to be together?
+9!
+A.
+2!2!
+9!
+B.
+2!
+8!
+C.
+2!2!
+8!
+D.
+2!
+9 If u and v are two non-zero vectors on the Cartesian plane, which of the following
+(cid:4) (cid:4)
+statements is NOT ALWAYS CORRECT ?
+A. proj u ≤ u
+v(cid:4) (cid:4)
+(cid:4)
+B. proj u ≤ v
+v(cid:4) (cid:4)
+(cid:4)
+u⋅v
+C. proj u = (cid:4) (cid:4)
+v (cid:4) (cid:4) v
+(cid:4)
+D. proj u = u⋅vˆ
+v(cid:4) (cid:4) (cid:4)
+(cid:4)
+10 The graphs of y =ax and y =tan −1 ( bx ) intersect at three distinct points if:
+A. 0<b<a
+B. a<b<0
+C. a =b
+D. b<a<0
+End of Section I
+– 5 –

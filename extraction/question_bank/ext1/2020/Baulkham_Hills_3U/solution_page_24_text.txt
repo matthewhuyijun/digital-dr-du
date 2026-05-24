@@ -1,0 +1,48 @@
+Question 14 (continued)
+Sample solution Suggested marking criteria
+(b) x2+mx+n=0 has roots α and β, therefore: • 3 – correct solution
+α+β=−m • 2 – finds the roots of
+αβ=n nx2−mx+1=0 in terms
+of m and n
+• 1 – finds the sum and product
+nx2−mx+1=0 of roots for the original
+equation
+m± (−m )2−4n
+x=
+2n
+m± m2−4n
+=
+2n
+−(α+β)± (α+β)2−4αβ
+=
+2αβ
+−(α+β)± (α−β)2
+=
+2αβ
+−(α+β)±(α−β)
+=
+2αβ
+−α−β+α−β −α−β−α+β
+= or
+2αβ 2αβ
+2β −2α
+=− or
+2αβ 2αβ
+1 1
+=− or −
+α β
+(c) (i) ( np ) ! • 2 – correct solution
+Number of ways =
+( p! )n • 1 – consider the arrangement
+of the total number of
+books without
+considering the
+consequences of having
+copies
+(ii) For each of the n books, there are ( p+1 ) ways of selecting the book, given • 2 – correct solution
+they have different barcodes on them (1 ways for each of the p copies, and the • 1 – considering a few valid
+option of not selecting the book at all). cases and the number of
+ways of achieving those
+Number of ways =( p+1 )n−1 (take 1 away for the option of selecting none of
+cases
+each of the n books because you were tasked with borrowing at least 1 book).

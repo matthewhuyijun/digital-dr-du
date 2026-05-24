@@ -1,0 +1,13 @@
+Question 12 (continued)
+Sample solution Suggested marking criteria
+(c) (i) • 1 – correct graph
+( )
+y= f x
+(ii) • 2 – correct graph
+• 1 – recognises invariant
+( ) ( )
+points x,0 and x,1 ,
+as well as the position of
+y= 2 the horizontal asymptote
+y=− 2
+y2 = f ( x )

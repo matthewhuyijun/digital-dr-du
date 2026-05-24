@@ -1,0 +1,31 @@
+Question 12 (15 marks) Use the Question 12 section of the writing booklet.
+( )
+(a) The following table is the distribution of a random variable X where X ~ Bin 4,p .
+x 0 1 2 3 4
+P ( X = x ) 0.2401 a b 0.0756 0.0081
+(i) Use the known entries in the probability distribution table to calculate the 1
+value of p.
+(ii) Find the values of a and b 2
+( )
+(iii) CalculateVar X . 1
+(iv) Find P ( X ≥3 ) . 1
+(b) A team of biologists released 500 fish into a lake with a maximum carrying capacity
+of 10000 fish. It was found that the number of fish tripled during the first year. The fish
+population, N, in the lake after t years is modelled by the logistic equation:
+dN =kN ( 10000−N )
+dt
+where k is a constant.
+10000 1 1
+(i) Given = + , solve the differential equation to 3
+N ( 10000−N ) N 10000−N
+10000
+show that the fish population after t years is N = .
+1+19e −10000kt
+1 (cid:167)57(cid:183)
+(ii) Show that k = ln . 2
+(cid:168) (cid:184)
+10000 (cid:169)17(cid:185)
+(iii) Correct to the nearest month, how long will it take for the fish population in 2
+the lake to reach 7000 fish?
+Question 12 continues on the next page
+– 8 –

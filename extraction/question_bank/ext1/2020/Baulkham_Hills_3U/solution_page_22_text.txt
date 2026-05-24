@@ -1,0 +1,40 @@
+Question 13 (continued)
+Sample solution Suggested marking criteria
+(c) Let cosx−sinx≡Rcos ( x+α) • 4 – correct solution
+=Rcosxcosα−Rsinxsinα • 3 – finds a maximum value
+∴Rsinα=1 and Rcosα=1 of 2+cosx−sinx using
+appropriate methods
+π
+Solving simultaneously gives R= 2,α= . • 2 – finds appropriate values
+4 for R and α
+∴cosx−sinx= 2cos (cid:167) (cid:168) (cid:169) x+ π 4 (cid:183) (cid:184) (cid:185) • 1 – a c t o te s m x p − ts s i t n o x re i w nt r o it e th e
+form Rcos
+( x+α)
+(cid:167) π(cid:183)
+cos(cid:168)x+
+(cid:184)
+≤1
+(cid:169) 4(cid:185)
+(cid:167) π(cid:183)
+2cos(cid:168)x+ (cid:184) ≤ 2
+(cid:169) 4(cid:185)
+cosx−sinx≤ 2
+2+cosx−sinx≤2+ 2
+∴maximum value of 2+cosx−sinx is 2+ 2.
+(cid:167) π(cid:183)
+Maximum value occurs when cos(cid:168)x+ (cid:184) =1:
+(cid:169) 4(cid:185)
+(cid:167) π(cid:183)
+cos(cid:168)x+
+(cid:184)
+=1
+(cid:169) 4(cid:185)
+π
+x+ =2π
+4
+7π
+x=
+4
+7π
+∴smallest positive angle for this maximum value to occur is .
+4

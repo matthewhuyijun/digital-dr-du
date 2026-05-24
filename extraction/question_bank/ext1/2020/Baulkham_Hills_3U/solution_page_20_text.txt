@@ -1,0 +1,30 @@
+Question 13
+Sample solution Suggested marking criteria
+(a) Let S ( n ) be the statement that 2n+2+32n+1 is divisible by 7. • 3 – correct solution
+• 2 – uses the inductive
+hypothesis to attempt to
+( )
+Show S 1 is true: prove the result
+inductively
+2n+2+32n+1 =21+2+32×1+1
+• 1 – showing the result to be
+=23+33 true for n=1
+=35
+=7×5, clearly divisible by 7.
+∴S ( 1 ) is true.
+Assume S ( k ) is true: i.e. 2n+2+32n+1 =7M, where M is an integer.
+Prove that S ( k+1 ) is true: i.e. 2n+3+32n+3 =7N, where N is an integer.
+LHS=2n+3+32n+3
+=2×2n+2+32×32n+1
+( )
+=2× 7M −32n+1 +9×32n+1
+=2×7M −2×32n+1+9×32n+1
+=2×7M +7×32n+1
+( )
+=7 2M +32n+1
+=7N, where N =2M +32n+1 is an integer.
+=RHS
+∴S ( k+1 ) is true if S ( k ) is assumed true.
+( ) ( )
+Since S 1 is proven true, then by the principle of mathematical induction, S n is
+true for all integers n≥1.

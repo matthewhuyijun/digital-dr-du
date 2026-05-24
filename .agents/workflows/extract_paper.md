@@ -285,6 +285,7 @@ If the source paper or answer sheet explicitly provides marking criteria (e.g. c
   - Use exact mathematical models (e.g. true parabolas, true projectile equations).
   - Use Times New Roman italic for math labels, Inter for sans-serif text.
   - **NEVER** write "Diagram not to scale" or "not to scale".
+- **Reference Crop Copying**: If a question has an SVG diagram, you **MUST** find the original raw cropped diagram (typically named e.g. `page_xx_diagram_xx.png` in the paper's root or temp folder) and copy it into the same nested folder as the SVG, named exactly **`diagram_reference.png`** for side-by-side comparison.
 
 ### 6. Dialogue-Driven Review Loop
 - **Action**: When Matthew asks "What do I need to review?" or "Show me diagrams to review":

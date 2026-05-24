@@ -1,0 +1,100 @@
+Question 11 (continued)
+Sample solution Suggested marking criteria
+(d) (i) 3π 3π • 2 – correct solution
+2 2
+(cid:179) sin2 xdx= 1 (cid:179)1−cos2xdx • 1 – correctly rewrites the
+2 integral using the double
+0 0
+3π angle formula
+1 (cid:170) 1 (cid:186) 2
+= × x− sin2x
+(cid:171) (cid:187)
+2 (cid:172) 2 (cid:188)
+0
+1 (cid:167)3π 1 (cid:183)
+= ×
+(cid:168)
+− sin3π
+(cid:184)
+2 (cid:169) 2 2 (cid:185)
+1 3π
+= ×
+2 2
+3π
+=
+4
+(ii) 3π • 2 – correct solution
+2
+V =π(cid:179) ( 1+sinx )2 dx • 1 – establishes the correct
+integral for the volume
+0
+3π and splits the integral
+2
+appropriately
+=π(cid:179)1+2sinx+sin2 xdx
+0
+(cid:170)3π 3π
+(cid:186)
+2 2
+=π(cid:171) (cid:179)1+2sinxdx+ (cid:179) sin2xdx (cid:187)
+(cid:171) (cid:187)
+(cid:172)0 0 (cid:188)
+=π×[ x−2cosx ]3
+2
+π +π× 3π
+0 4
+=π× (cid:170)
+(cid:171)
+(cid:167)
+(cid:168)
+3π −2cos 3π(cid:183)
+(cid:184)
+−( 0−2 )(cid:186)
+(cid:187)
++ 3π2
+(cid:172)(cid:169) 2 2 (cid:185) (cid:188) 4
+(cid:167)3π (cid:183) 3π2
+=π×
+(cid:168)
++2(cid:184) +
+(cid:169) 2 (cid:185) 4
+3π2 3π2
+= +2π+
+2 4
+(cid:167)9π2 (cid:183)
+= (cid:168) +2π (cid:184) cubic units
+(cid:169) 4 (cid:185)
+(e) 10 • 3 – correct solution
+tanθ=
+x • 2 – correct application of
+10 chain rule
+x=
+tanθ dx
+• 1 – finds , or equivalent
+x=10cotθ dθ
+dx merit
+=−10cosec2θ
+dθ
+dx dx dθ
+= ×
+dt dθ dt
+At the time of measurement:
+dx
+=−10cosec2
+(cid:167)
+(cid:168)
+π(cid:183)
+(cid:184)
+×
+(cid:167)
+(cid:168)
+−
+π(cid:183)
+(cid:184)
+dt (cid:169)3(cid:185) (cid:169) 6(cid:185)
+(cid:167) 2 (cid:183) 2 π
+=10×
+(cid:168) (cid:184)
+×
+(cid:169) 3(cid:185) 6
+=6.98 km/min

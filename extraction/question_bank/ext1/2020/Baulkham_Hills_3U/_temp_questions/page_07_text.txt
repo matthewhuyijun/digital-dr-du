@@ -1,0 +1,12 @@
+Question 11 (continued)
+(e) A plane flies horizontally at an altitude of 10 km. It passes directly over a tracking 3
+telescope on the ground. When the angle of elevation from the telescope to the plane
+π π
+is radians, the angle of elevation is decreasing at a rate of rad/min. How fast is
+3 6
+the plane travelling at the time of measurement?
+10 km
+(cid:537)
+x km
+End of Question 11
+– 7 –

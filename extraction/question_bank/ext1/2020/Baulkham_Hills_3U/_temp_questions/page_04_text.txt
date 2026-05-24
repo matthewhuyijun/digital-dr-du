@@ -1,0 +1,35 @@
+5 Given that n students are to be placed into 4 classrooms, what is the minimum
+number of students to guarantee that there are at least two students born in the same
+month in each of the 4 classrooms?
+A. 48
+B. 49
+C. 52
+D. 53
+6 Given y =sin −1
+(cid:167)2(cid:183)
+, which of the following is the expression for
+dy
+?
+(cid:168) (cid:184)
+(cid:169) x(cid:185) dx
+−2
+A.
+x x2 −4
+2
+B.
+x x2 −4
+−x
+C.
+x2 −4
+x
+D.
+x2 −4
+dy 2
+7 A solution to the differential equation = can be obtained
+dx cos ( x+ y )+cos ( x− y )
+from:
+A. (cid:179)cosydy =(cid:179)secxdx
+B. (cid:179)secydy =(cid:179)cosxdx
+C. (cid:179)sin ydy =(cid:179)cosecxdx
+D. (cid:179)cosecydy =(cid:179)sinxdx
+– 4 –

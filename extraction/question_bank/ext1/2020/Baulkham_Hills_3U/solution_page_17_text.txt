@@ -1,0 +1,72 @@
+Question 12
+Sample solution Suggested marking criteria
+(a) (i) P ( X =4 )=0.0081 • 1 – correct value of p
+4C p4( 1−p )0 =0.0081
+4
+p4 =0.0081
+p=0.3
+(ii) a=P ( X =1 ) • 2 – correct values for both a
+and b
+=4C ×0.31×0.73
+1 • 1 – one correct value
+=0.4116
+b=P ( X =2 )
+=4C ×0.32×0.72
+2
+=0.2646
+Alternatively:
+b=1−0.2401−0.4116−0.0756−0.0081
+=0.2646
+(iii) Var ( X )=npq • 1 – correct solution
+=4×0.3×0.7
+=0.84
+(iv) P ( X ≥3 )=P ( X =3 )+P ( X =4 ) • 1 – correct solution
+=0.0756+0.0081
+=0.0837
+(b) (i) dN =kN ( 10000−N ) • 3 – correct solution
+dt • 2 – uses the initial condition
+10000dN =10000kdt • 1 – correctly rewrite the
+N ( 10000−N ) integral using the given
+partial fraction and finds
+N 10000dN t
+(cid:179) =10000k(cid:179)dt the integral
+N ( 10000−N )
+500 0
+N 1 1 t
+(cid:179) + dN =10000k(cid:179)dt
+N 10000−N
+500 0
+(cid:170)lnN−ln ( 10000−N ) (cid:186) N =10000k [ t ]t
+(cid:172) (cid:188)
+500 0
+N
+(cid:170) (cid:167) N (cid:183)(cid:186)
+(cid:171)
+(cid:172)
+ln(cid:168) (cid:169)10000−N (cid:184)
+(cid:185)
+(cid:187)
+(cid:188)
+=10000kt
+500
+(cid:167) N (cid:183) (cid:167) 500 (cid:183)
+ln(cid:168) (cid:169)10000−N (cid:184)
+(cid:185)
+−ln(cid:168) (cid:169)10000−500 (cid:184)
+(cid:185)
+=10000kt
+(cid:167) 19N (cid:183)
+ln(cid:168) (cid:169)10000−N (cid:184)
+(cid:185)
+=10000kt
+(cid:167)10000−N(cid:183)
+ln(cid:168) (cid:184) =−10000kt
+(cid:169) 19N (cid:185)
+10000−N
+=e −10000kt
+19N
+10000−N =19Ne −10000kt
+10000=N+19Ne −10000kt
+10000
+N =
+1+19e −10000kt

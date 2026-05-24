@@ -1,0 +1,65 @@
+Question 12 (continued)
+Sample solution Suggested marking criteria
+(b) (ii) 10000 • 2 – correct solution
+N =
+1+19e −10000kt • 1 – substitutes N =1500 and
+10000 attempts to solve for k
+1500=
+1+19e −10000k
+20
+1+19e −10000k =
+3
+17
+19e −10000k =
+3
+17
+e −10000k =
+57
+(cid:167)17(cid:183)
+−10000k =ln(cid:168)
+(cid:184)
+(cid:169)57(cid:185)
+1 (cid:167)57(cid:183)
+k = ln(cid:168) (cid:184)
+10000 (cid:169)17(cid:185)
+(iii) 10000 • 2 – correct solution
+N =
+1+19e −10000kt • 1 – substitutes N =7000 and
+10000 attempts to solve for t
+7000=
+( )
+1+19e ln 1 5 7 7 t
+10000
+7000=
+t
+(cid:167)17(cid:183)
+1+19×
+(cid:168) (cid:184)
+(cid:169)57(cid:185)
+t
+(cid:167)17(cid:183) 10
+1+19×
+(cid:168) (cid:184)
+=
+(cid:169)57(cid:185) 7
+t
+(cid:167)17(cid:183) 3
+19×
+(cid:168) (cid:184)
+=
+(cid:169)57(cid:185) 7
+t
+(cid:167)17(cid:183) 3
+(cid:168) (cid:184)
+=
+(cid:169)57(cid:185) 133
+(cid:167)17(cid:183) (cid:167) 3 (cid:183)
+tln(cid:168) (cid:184) =ln(cid:168) (cid:184)
+(cid:169)57(cid:185) (cid:169)133(cid:185)
+(cid:167) 3 (cid:183) (cid:167)17(cid:183)
+t =ln(cid:168) (cid:184) ÷ln(cid:168) (cid:184)
+(cid:169)133(cid:185) (cid:169)57(cid:185)
+=3.134 years ( 3 d.p. )
+=38months ( nearest month )
+( )
+or 3 years and 2 months nearest month

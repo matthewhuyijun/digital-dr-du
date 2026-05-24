@@ -1,0 +1,55 @@
+YEAR 12 TRIAL EXAMINATION 2020
+MATHEMATICS EXTENSION 1
+MARKING GUIDELINES
+Section I
+Multiple-choice Answer Key
+Question Answer Question Answer
+1 C 6 A
+2 A 7 A
+3 A 8 D
+4 B 9 B
+5 C 10 D
+Questions 1 – 10
+Sample solution
+1. u
+uˆ=
+(cid:4)
+(cid:4) u
+(cid:4)
+2i+3j
+= (cid:4) (cid:4)
+22+32
+1 ( )
+= 2i+3j
+13 (cid:4) (cid:4)
+2. Domain: Range:
+−1≤ 3x ≤−1 0≤cos −1 (cid:167)
+(cid:168)
+3x
+(cid:184)
+(cid:183) ≤π
+2 (cid:169) 2 (cid:185)
+−2≤3x≤2 0≤ y≤π
+2 2
+− ≤x≤
+3 3
+3. dy dy
+From the slope field, =0when y=−x and is undefined when y=x.
+dx dx
+4. σ≤0.07
+pq
+≤0.07
+n
+0.3×0.7
+≤0.07
+n
+0.21≤n×0.072
+0.21
+n≥
+0.072
+n≥42.85
+The smallest value of n would be n=43.
+5. Worst case scenario, in each of the 4 classrooms, there are 12 students all born in different months. By the pigeonhole
+principle, one more student in each classroom would guarantee that there are at least two students in each classroom
+who are born in the same month. Therefore, a minimum of 52 students is required to guarantee that at least two students
+in each classroom are born in the same month.

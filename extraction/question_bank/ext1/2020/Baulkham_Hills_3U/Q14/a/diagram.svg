@@ -1,0 +1,42 @@
+<svg viewBox="0 0 600 450" xmlns="http://www.w3.org/2000/svg">
+<style>
+    .geometry { stroke: #000000; stroke-width: 2.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .secondary { stroke: #000000; stroke-width: 2.0; stroke-dasharray: 6,4; fill: none; stroke-linecap: round; }
+    .axis { stroke: #000000; stroke-width: 1.2; fill: none; stroke-linecap: round; }
+    .auxiliary { stroke: #555555; stroke-width: 0.8; stroke-dasharray: 4,4; fill: none; }
+    .math-text { font-family: 'Times New Roman', Times, serif; font-style: italic; font-size: 16px; fill: #000000; }
+    .sans-text { font-family: 'Inter', -apple-system, sans-serif; font-size: 12px; font-weight: 500; fill: #000000; }
+    .point { fill: #000000; }
+    .shaded { fill: #000000; fill-opacity: 0.10; }
+</style>
+<polygon points="280.0,240.0 317.6,136.6 214.3,99.0 176.6,202.4" class="geometry" />
+<polygon points="280.0,240.0 397.5,197.2 354.7,79.8 237.2,122.5" class="geometry" />
+<polygon points="247.1,169.5 287.0,199.8 317.4,159.9 277.4,129.6" class="shaded" />
+<polygon points="247.1,169.5 287.0,199.8 317.4,159.9 277.4,129.6" class="secondary" />
+<line x1="176.6" y1="202.4" x2="397.5" y2="199.8" class="auxiliary" />
+<line x1="317.6" y1="136.6" x2="237.2" y2="122.5" class="auxiliary" />
+<circle cx="280.0" cy="240.0" r="4" class="point" />
+<circle cx="317.6" cy="136.6" r="4" class="point" />
+<circle cx="214.3" cy="99.0" r="4" class="point" />
+<circle cx="176.6" cy="202.4" r="4" class="point" />
+<circle cx="397.5" cy="197.2" r="4" class="point" />
+<circle cx="354.7" cy="79.8" r="4" class="point" />
+<circle cx="237.2" cy="122.5" r="4" class="point" />
+<circle cx="247.1" cy="169.5" r="4" class="point" />
+<circle cx="317.4" cy="159.9" r="4" class="point" />
+<circle cx="287.0" cy="199.8" r="4" class="point" />
+<circle cx="277.4" cy="129.6" r="4" class="point" />
+<text x="290.0" y="255.0" class="math-text">O</text>
+<text x="312.6" y="156.6" class="math-text">A</text>
+<text x="194.3" y="109.0" class="math-text">B</text>
+<text x="156.6" y="192.4" class="math-text">C</text>
+<text x="412.5" y="207.2" class="math-text">D</text>
+<text x="369.7" y="69.8" class="math-text">E</text>
+<text x="222.2" y="107.5" class="math-text">F</text>
+<text x="232.1" y="174.5" class="math-text">W</text>
+<text x="329.4" y="154.9" class="math-text">X</text>
+<text x="287.0" y="187.8" class="math-text">Y</text>
+<text x="265.4" y="147.6" class="math-text">Z</text>
+<path d="M 308.2 229.7 A 30 30 0 0 0 251.8 229.7" stroke="#000000" stroke-width="1.2" fill="none" />
+<text x="280.0" y="195.0" class="math-text">θ</text>
+</svg>

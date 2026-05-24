@@ -1,0 +1,65 @@
+Question 13 (continued)
+Sample solution Suggested marking criteria
+(b) (i) a=−gj • 2 – correct solution
+(cid:4) (cid:4)
+=−10j • 1 – correctly integrates the
+v=5i− (cid:4) ( 10t+c ) j ( since horizontal velocity is a constant 5 m/s ) vertical component of
+(cid:4) (cid:4) 1 (cid:4) acceleration
+Given v ( 0 )=5i+8j: (Note: Using established results
+(cid:4) (cid:4) (cid:4) such as v=u+at or v=u+at
+−( 10×0+c )=8 (cid:4) (cid:4) (cid:4)
+1 does not constitute as a
+c =−8 “show”, and will not receive
+1
+full marks)
+v=5i−( 10t−8 ) j
+(cid:4) (cid:4) (cid:4)
+=5i+( 8−10t ) j
+(cid:4) (cid:4)
+(ii) v=5i+( 8−10t ) j • 2 – correct solution
+r (cid:4) =( 5 (cid:4) t+c ) i+ ( 8 (cid:4) t−5t2+c ) j • 1 – correctly integrates the
+(cid:4) 2 (cid:4) 3 (cid:4) vertical component of
+velocity
+Given r
+(
+0
+)=21j:
+(cid:4) (cid:4)
+5×0+c =0 8×0−5×02+c =21
+2 3
+c =0 c =21
+2 3
+( )
+r =( 5t ) i+ 8t−5t2+21 j
+(cid:4) (cid:4) (cid:4)
+(iii) Maximum height occurs when y(cid:5) ( t )=0: • 2 – correct solution
+8−10t =0 • 1 – finds the time when the
+ball is at maximum
+t =0.8
+height
+– attempts to find the
+y ( 0.8 )=8×0.8−5×0.82+21 maximum height by
+substituting a time value
+=24.2 metres
+into the vertical
+displacement expression
+(iv) When the ball will lands, y ( t )=0: • 3 – correct solution
+• 2 – finds the speed of the ball
+−5t2+8t+21=0
+at B
+( 3−t )( 5t+7 )=0
+– finds the angle at which
+t =3 ( since t≥0 ) the ball strikes the ground
+• 1 – finds the time of landing
+v ( 3 )=5i+( 8−10×3 ) j
+(cid:4) (cid:4) (cid:4)
+=5i−22j
+(cid:4) (cid:4)
+Speed at B= 52+222
+=22.56 m/s ( 2 d.p. )
+Angle of impact=tan −1 (cid:167) (cid:168) 22(cid:183) (cid:184)
+(cid:169) 5 (cid:185)
+=77° ( nearest degree )
+(cid:167)Also accept the obtuse angle 103° and disregard (cid:183)
+(cid:168) (cid:184)
+(cid:169)whether they state "above" or "below the horizontal"(cid:185)

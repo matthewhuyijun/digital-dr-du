@@ -1,0 +1,18 @@
+Question 14 (continued)
+(b) If α and β are the roots of the equation x2 +mx+n=0, find the roots of 3
+nx2 −mx+1=0 in terms of α and β.
+(c) Suppose there are n different books, and there are p identical copies of each of
+these n books. (You may assume n and p are non-zero integers by definition.)
+(i) If all the books are to be placed in a line on one shelf, in how many ways can 2
+this be done?
+Consider now a library with n different books, where there are p identical copies of
+each of these n books on one shelf. The library barcodes each book differently to
+keep track of each book in its catalogue.
+(ii) Suppose you want to borrow at least one book from the shelf, but you do 2
+not want to borrow multiple copies of the same book (despite the different
+barcodes). In how many ways can this be done?
+(To clarify: At the borrowing desk, the librarian will scan out copy 1 of
+Book A differently to copy 2 of Book A because they have different
+barcodes.)
+End of Paper
+– 12 –

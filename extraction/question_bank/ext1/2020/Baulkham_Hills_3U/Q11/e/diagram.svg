@@ -1,0 +1,25 @@
+<svg viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg">
+<style>
+    .geometry { stroke: #000000; stroke-width: 2.0; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .secondary { stroke: #000000; stroke-width: 2.0; stroke-dasharray: 6,4; fill: none; stroke-linecap: round; }
+    .axis { stroke: #000000; stroke-width: 1.2; fill: none; stroke-linecap: round; }
+    .auxiliary { stroke: #555555; stroke-width: 0.8; stroke-dasharray: 4,4; fill: none; }
+    .math-text { font-family: 'Times New Roman', Times, serif; font-style: italic; font-size: 16px; fill: #000000; }
+    .sans-text { font-family: 'Inter', -apple-system, sans-serif; font-size: 12px; font-weight: 500; fill: #000000; }
+    .point { fill: #000000; }
+    .shaded { fill: #000000; fill-opacity: 0.10; }
+</style>
+<line x1="40" y1="240" x2="460" y2="240" class="axis" />
+<line x1="400" y1="80" x2="400" y2="240" class="geometry" />
+<line x1="80" y1="240" x2="400" y2="80" class="geometry" />
+<line x1="80" y1="80" x2="440" y2="80" class="auxiliary" />
+<rect x="385" y="225" width="15" height="15" class="axis" />
+<circle cx="80" cy="240" r="4" class="point" />
+<circle cx="400" cy="80" r="4" class="point" />
+<path d="M 120 240 A 40 40 0 0 0 115.8 222.1" stroke="#000000" stroke-width="1.2" fill="none" />
+<text x="55" y="260" class="sans-text">Telescope</text>
+<text x="390" y="65" class="sans-text">Plane</text>
+<text x="130" y="230" class="math-text">θ</text>
+<text x="410" y="165.0" class="sans-text">10 km</text>
+<text x="240.0" y="260" class="sans-text">x km</text>
+</svg>

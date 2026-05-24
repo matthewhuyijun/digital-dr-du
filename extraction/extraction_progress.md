@@ -13,6 +13,7 @@ This is our central **Async Collaboration Dashboard**. You can review the progre
 | **James Ruse 2024 4U** | 10 / 10 | 5 / 5 | 2 diagrams | 🟡 Ready for Review |
 | **Sydney Boys 2024 4U** | 10 / 10 | 6 / 6 | 7 diagrams | 🟡 Ready for Review |
 | **Sydney Grammar 2024 4U** | 0 / 10 | 0 / 6 | 0 diagrams | 🔴 Pending |
+| **Baulkham Hills 2020 3U** | 10 / 10 | 4 / 4 | 4 diagrams | 🟡 Ready for Review |
 
 *Status Legend: 🔴 Pending | 🟡 Ready for Review | 🔵 In Progress (Refining) | 🟢 Approved & Verified*
 

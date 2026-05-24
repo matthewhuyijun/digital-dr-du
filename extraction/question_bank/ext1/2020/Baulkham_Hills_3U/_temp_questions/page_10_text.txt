@@ -1,0 +1,33 @@
+Question 13 (16 marks) Use the Question 13 section of the writing booklet.
+(a) Prove using mathematical induction that
+2n+2 +32n+1
+is divisible by 7 for all positive 3
+integers n.
+(b) A ball is struck by a racquet from a point A which has position vector 21j metres
+(cid:4)
+( )
+relative to a fixed origin O. Initially, the velocity vector of the ball is 5i+8j m/s,
+(cid:4) (cid:4)
+where i and j are the unit vectors in the horizontal and vertical directions
+(cid:4) (cid:4)
+respectively.
+After being struck, the ball undergoes projectile motion under the influence of gravity
+only, that is, the acceleration vector of the ball a=−10j. The ball will hit the ground at
+(cid:4) (cid:4)
+point B, a point that is on the same horizontal level as the origin.
+5i+8j
+(cid:4) (cid:4)
+(i) Show that the velocity vector of the ball t seconds after being struck is 2
+v=5i+( 8−10t ) j.
+(cid:4) (cid:4) (cid:4)
+(ii) Find an expression for the position vector r of the ball relative to O at a 2
+(cid:4)
+time t seconds after it was struck.
+(iii) Find the maximum height that the ball reaches. 2
+(iv) Find the speed of the ball when it lands at B and the angle at which the ball 3
+strikes the ground.
+(c) By first expressing cosx−sinx in the form Rcos ( x+α) , determine the maximum 4
+value of 2+cosx−sinx and the smallest positive angle, in radians, at which this
+maximum value occurs.
+End of Question 13
+– 10 –

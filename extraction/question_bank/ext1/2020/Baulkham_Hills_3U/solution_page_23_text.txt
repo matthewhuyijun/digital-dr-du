@@ -1,0 +1,51 @@
+Question 14
+Sample solution Suggested marking criteria
+(a) (i) (cid:74)(cid:74)(cid:74)(cid:71) 1(cid:74)(cid:74)(cid:74)(cid:71) (cid:74)(cid:74)(cid:74)(cid:71) 1(cid:74)(cid:74)(cid:74)(cid:71) • 2 – correct solution
+WZ = CF WY = AD
+2 2 • 1 – uses appropriate vector
+1((cid:74)(cid:74)(cid:74)(cid:71) (cid:74)(cid:74)(cid:74)(cid:71)) 1((cid:74)(cid:74)(cid:74)(cid:71) (cid:74)(cid:74)(cid:74)(cid:71)) operations towards a
+= OF−OC = OD−OA
+2 2 correct solution
+= 1( 2f −2c ) = 1( 2d−2a )
+2 (cid:4) (cid:4) 2 (cid:4) (cid:4)
+= f −c =d−a
+(cid:4) (cid:4) (cid:4) (cid:4)
+(cid:74)(cid:74)(cid:74)(cid:71) (cid:74)(cid:74)(cid:74)(cid:71)
+(ii) AD = CF • 1 – correct reasoning
+1 (cid:74)(cid:74)(cid:74)(cid:71) 1 (cid:74)(cid:74)(cid:74)(cid:71)
+AD = CF
+2 2
+(cid:74)(cid:74)(cid:74)(cid:71) (cid:74)(cid:74)(cid:74)(cid:71)
+WY = WZ
+(iii) ∠AOF =180°−θ • 2 – correct proof
+(cid:74)(cid:74)(cid:74)(cid:71) (cid:74)(cid:74)(cid:74)(cid:71) (cid:74)(cid:74)(cid:74)(cid:71) (cid:74)(cid:74)(cid:74)(cid:71)
+OA⋅OF = OA OF cos (∠AOF ) • 1 – c (cid:74) o (cid:74)(cid:74) r (cid:71) re (cid:74) c (cid:74) t (cid:74) (cid:71) expre (cid:74) s (cid:74) s (cid:74) i (cid:71) on (cid:74) (cid:74) f (cid:74) o (cid:71) r
+( ) OA⋅OF or OC⋅OD
+( 2a )⋅ 2f = 2a 2f cos ( 180°−θ)
+(cid:4) (cid:4) (cid:4) (cid:4)
+4a⋅ f =− 2a 2f cosθ ( since cos ( 180°−θ)=−cosθ )
+(cid:4) (cid:4) (cid:4) (cid:4) ( )
+4a⋅ f =− 2c 2d cosθ since 2a = 2c and 2f = 2d
+(cid:4) (cid:4) ((cid:74)(cid:74) (cid:4) (cid:74)(cid:71) (cid:74)(cid:74) (cid:4) (cid:74)(cid:71)) (cid:4) (cid:4) (cid:4) (cid:4)
+4a⋅ f =− OC⋅OD
+(cid:4) (cid:4)
+4a⋅ f =−2c⋅2d
+(cid:4) (cid:4) (cid:4) (cid:4)
+a⋅ f =−c⋅d
+(cid:4) (cid:4) (cid:4) (cid:4)
+(iv) W (cid:74)(cid:74)(cid:74) Y (cid:71) ⋅W (cid:74)(cid:74)(cid:74) Z (cid:71) =( d−a )⋅ ( f −c ) • 2 – correct conclusion
+=d (cid:4) ⋅ f (cid:4) −d⋅c (cid:4) −a (cid:4) ⋅ f +a⋅c • 1 – shows W (cid:74)(cid:74)(cid:74) Y (cid:71) ⋅W (cid:74)(cid:74)(cid:74) Z (cid:71) =0
+(cid:4) (cid:4) (cid:4) (cid:4) (cid:4) (cid:4) (cid:4) (cid:4)
+=d⋅ f −d⋅c+c⋅d+a⋅c ( from part (iii) )
+(cid:4) (cid:4) (cid:4) (cid:4) (cid:4) (cid:4) (cid:4) (cid:4)
+=d⋅ f +a⋅c
+(cid:4) (cid:4) (cid:4) (cid:4)
+= 1( 2d⋅2f ) + 1( 2a⋅2c )
+4 (cid:4) (cid:4) 4 (cid:4) (cid:4)
+( )
+=0 since 2d⋅2f =0 as OD⊥OF and 2a⋅2c=0 as OA⊥OC
+(cid:4) (cid:4) (cid:4) (cid:4)
+(cid:74)(cid:74)(cid:74)(cid:71) (cid:74)(cid:74)(cid:74)(cid:71) (cid:74)(cid:74)(cid:74)(cid:71) (cid:74)(cid:74)(cid:74)(cid:71)
+Since WY = WZ and WY⋅WZ =0 ( i.e. WY ⊥WZ ) , parallelogram WYXZ
+is a square (a pair of adjacent sides equal and perpendicular in a
+parallelogram).

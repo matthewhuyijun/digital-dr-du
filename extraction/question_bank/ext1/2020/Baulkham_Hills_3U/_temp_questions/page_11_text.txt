@@ -1,0 +1,27 @@
+Question 14 (14 marks) Use the Question 14 section of the writing booklet.
+(a) In the diagram, OABC and ODEF are two non-overlapping squares. W and X are the
+centres of these two squares respectively.
+Points Y and Z are the midpoints on the intervals CD and AF respectively, as shown in
+the diagram, making WYXZ a parallelogram (W, Y, X and Z are the midpoints of the sides
+of quadrilateral ACDF).
+(cid:84)
+Let A, C, D and F have position vectors 2a, 2c, 2d and 2f respectively.
+(cid:4) (cid:4) (cid:4) (cid:4)
+It can be shown that the interval joining the midpoint of two sides of a triangle is parallel
+to the third side and is half the length of this third side. You may use this result without
+proving it.
+(cid:74)(cid:74)(cid:74)(cid:71)
+(i) Consider (cid:39)ACF , express WZ in terms of c and f . Similarly, find an 2
+(cid:74)(cid:74)(cid:74)(cid:71) (cid:4) (cid:4)
+expression for WY in terms of a and d using (cid:39)ACD.
+(cid:4) (cid:4)
+(ii) (cid:39)ADO and (cid:39)CFO are congruent triangles. By considering the lengths of 1
+(cid:74)(cid:74)(cid:74)(cid:71) (cid:74)(cid:74)(cid:74)(cid:71)
+AD and CF, show that WY (cid:32) WZ .
+(iii) Let (cid:145)COD(cid:32)(cid:84) as shown above, show that a(cid:152) f (cid:32)(cid:16)c(cid:152)d . 2
+(cid:4) (cid:4) (cid:4) (cid:4)
+(cid:74)(cid:74)(cid:74)(cid:71) (cid:74)(cid:74)(cid:74)(cid:71)
+(iv) By considering the dot product of vectors WY and WZ , as well as the results 2
+from parts (ii) and (iii), show that WYXZ is a square.
+Question 14 continues on the next page
+– 11 –

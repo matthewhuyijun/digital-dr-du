@@ -1,0 +1,63 @@
+Sample solution
+6. y=sin −1 (cid:167)
+(cid:168)
+2(cid:183)
+(cid:184)
+(cid:169)x(cid:185)
+( )
+d 2
+dy = dx x
+dx 1− ( 2 ) 2
+x
+− 2
+= x2
+1− 4
+x2
+− 2
+= x2
+1 x2−4
+x
+−2
+=
+x x2−4
+7. dy 2
+=
+dx cos ( x+y )+cos ( x−y )
+dy 2
+=
+dx cosxcosy−sinxsiny+cosxcosy+sinxsiny
+2
+=
+2cosxcosy
+1
+=
+cosxcosy
+1
+(cid:179)cosydy=(cid:179) dx
+cosx
+(cid:179)cosydy=(cid:179)secxdx
+8. 8!
+The number of ways to arrange (EE), X, T, N, S, I, O, N is (8 “letters” to arrange, treating EE as a single “letter”,
+2!
+dividing through by 2! for the repeated N’s)
+9. By the geometry of projection of u onto v, its length must be shorter than or equal to the length of u.
+(cid:4) (cid:4) (cid:4)
+The “signed” length of proj u is u⋅vˆ, therefore the length of proj u is u⋅vˆ .
+v (cid:4)(cid:4) (cid:4) (cid:4) v (cid:4)(cid:4) (cid:4) (cid:4)
+u⋅v u⋅v u⋅v
+Similarly, the “signed” length of proj u is u⋅vˆ= (cid:4) (cid:4) , therefore the length of proj u is (cid:4) (cid:4) = (cid:4) (cid:4) .
+v (cid:4)(cid:4) (cid:4) (cid:4) v v (cid:4)(cid:4) v v
+(cid:4) (cid:4) (cid:4)
+A counter example of option B could be u=2i+2j and v=i .
+(cid:4) (cid:4) (cid:4) (cid:4) (cid:4)
+10. y=tan −1( bx ) y=ax is a straight line These two curves will
+through the origin with intersect at three distinct
+dy b
+= gradient a. points if the tangent of the
+dx 1+( bx )2 inverse tangent function is
+steeper than the gradient of
+At the origin,
+the line, i.e. b>a>0 or
+dy = b b<a<0.
+dx 1+02
+=b

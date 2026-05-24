@@ -1,0 +1,20 @@
+lOMoARcPSD|44008116
+−i5π iπ
+4. In which quadrant does the complex number 2e 12 +2e12 lie ?
+A. I
+B. II
+C. III
+D. IV
+5. For how many integer values of n,where i2 =−1 , is n4 +(n+i)4 an integer?
+A. 4
+B. 3
+C. 2
+D. 1
+6. The complex number z =a+ib,where 0<a<b .
+Which of the following best describes the complex number z4?
+A. Re(z4)<0
+B. Re(z4)≤0
+C. Im(z4)<0
+D. Im(z4)≤0
+-3-
+Downloaded by matthew hu (matthewhuyijun@gmail.com)

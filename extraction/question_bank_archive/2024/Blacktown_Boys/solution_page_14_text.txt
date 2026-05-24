@@ -1,0 +1,66 @@
+BBHS 2024HSC Mathematics Extension 2 Trial Examination 2024Mathematics Extension 2AT4 Trial Solutions
+Section 1
+Q1 C 1 Mark
+(cid:1850)(cid:3642)(cid:1851), the converse is (cid:1851)(cid:3642)(cid:1850)
+Student Name:_________________________________________________
+Q2 B 1 Mark
+2 1
+(cid:3437)(cid:3398)3(cid:3441)(cid:942)(cid:3437)0(cid:3441)=2
+Multiple Choice Answer Sheet 1 0
+2
+cos(cid:2016)=
+Select the alternative A, B, C or D that best answers the question. Fill in the response oval (cid:3493)2(cid:2870)+((cid:3398)3)(cid:2870)+1(cid:2870)×(cid:958)1(cid:2870)
+completely. (cid:2016)=57.7°
+Sample:
+Q3 B 1 Mark
+(cid:1835)=(cid:3505)2tan(cid:2871)(cid:1876)sec(cid:2870)(cid:1876)(cid:1856)(cid:1876)
+If you think you have made a mistake, put a cross through the incorrect answer and fill in Let (cid:1873)=tan(cid:1876)
+the new answer. (cid:1856)(cid:1873)=sec(cid:2870)(cid:1876)(cid:1856)(cid:1876)
+(cid:1835)=(cid:3505)2(cid:1873)(cid:2871)(cid:1856)(cid:1873)
+2(cid:1873)(cid:2872)
+(cid:1835)= +(cid:1829)
+If you change your mind and have crossed out what you consider to be the correct answer, 4
+tan(cid:2872)(cid:1876)
+then indicate the correct answer by writing the word ‘correct’ and drawing an arrow as (cid:1835)= +(cid:1829)
+2
+follows.
+Q4 A 1 Mark
+Since (cid:1835)(cid:1865)((cid:1854))=0, then (cid:1854)is a real root.
+Roots appears in conjugate pair for real polynomials.
+If (cid:1853)is a root, then (cid:1855)must be its conjugatepair.
+(cid:1853)=(cid:1876)+(cid:1861)(cid:1877), then (cid:1855)=(cid:1876)(cid:3398)(cid:1861)(cid:1877)
+|(cid:1853)|=|(cid:1855)|
+Q5 D 1 Mark
+(cid:1872) (cid:2024)
+(cid:1876)=5cos(cid:3436) + (cid:3440)
+2 3
+5 (cid:1872) (cid:2024)
+(cid:1874)=(cid:3398) sin(cid:3436) + (cid:3440)
+2 2 3
+Particle at rest when (cid:1874)=0
+(cid:1872) (cid:2024)
+sin(cid:3436) + (cid:3440)=0
+2 3
+(cid:1872) (cid:2024)
++ =0,(cid:2024),….
+2 3
+(cid:1872) (cid:2024) 2(cid:2024)
+=(cid:3398) , ,…
+2 3 3
+2(cid:2024) 4(cid:2024)
+(cid:1872)=(cid:3398) , ,…
+3 3
+Q6 C 1 Mark
+(cid:1874)=(cid:3493)5(cid:1876)(cid:3398)(cid:1876)(cid:2871)+10
+1 1
+(cid:1874)(cid:2870)= (5(cid:1876)(cid:3398)(cid:1876)(cid:2871))
+2 2
+(cid:1856) 1 1
+(cid:1853)= (cid:3436) (cid:1874)(cid:2870)(cid:3440)= (5(cid:3398)3(cid:1876)(cid:2870))
+(cid:1856)(cid:1876) 2 2
+(cid:1832)=(cid:1865)(cid:1853)
+1
+(cid:1832)=14× (5(cid:3398)3(cid:1876)(cid:2870))
+2
+(cid:1832)=7(5(cid:3398)3(cid:1876)(cid:2870))
+-13-

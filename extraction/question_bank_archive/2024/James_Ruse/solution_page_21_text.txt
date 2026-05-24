@@ -1,0 +1,56 @@
+(ii) The initial acceleration is 𝑥̈(0) = 0−2 = −2 ms(cid:2879)(cid:2870) and initial Part (ii) was not handled
+well. Students needed to
+velocity is 2 ms(cid:2879)(cid:2869). Hence, we move into the positive regime of the
+first justify why the particle
+coordinate system with respect to displacement 𝑥. As 𝑥 → 2(cid:2879), we see was bounded in the interval
+[0,2) for all 𝑡 ≥ 0, then use
+ 𝑥̇(cid:2870) → 0⟹ 𝑥̇ →0 this with initial conditions to
+justify the conclusion
+ 𝑥̈ → 0(cid:2879)
+𝑥̇ = 2−𝑥.
+So, as we approach 2 from the left (i.e. 𝑥 → 2(cid:2879)), both the
+This meant, students needed
+acceleration and speed go to zero. If there is no acceleration, velocity to discuss both the effects
+of 𝑥̇ and 𝑥̈ (first mark).
+can’t change. Since the velocity is positive but approaching zero as
+acceleration approaches zero, the particle sees 2 as a limiting
+The second mark was
+position. That is, as 𝑡 → ∞, 𝑥 → 2(cid:2879). 1 obtained using the
+information now established
+Since 𝑥 → 2(cid:2879), we must have, given the particle moves only to the to show that we must have
+only 𝑥̇ = 2−𝑥 as the
+right (assuming right is positive) that 0 ≤ 𝑥 < 2. Consequently, from
+solution.
+the result in (i), we have a priori
+The depth of analysis here
+𝑥̇ = ±(𝑥−2) (#) was not required; depth is
+provided for future
+Now, for sufficiently small time 𝑡 = 𝛿𝑡 after 𝑡 = 0, we have the understanding.
+following conditions holding simultaneously:
+Many students talked only
+of 𝑥̇ → 0 or 𝑥̈ → 0 but not
+0<𝑥 < 2 (1)
+both. Showing 𝑥̇ → 0 only
+𝑥̇ >0 (2) without showing
+acceleration decays to zero
+From (1), 𝑥−2<0 and we need, by (2), that 𝑥̇ >0, so we take the
+means the system is left
+negative of (#): open to a possible non-zero
+𝑥̇ =−(𝑥−2)= 2−𝑥 1 acceleration if it reaches
+𝑥̇ = 0, which means the
+particle will only
+momentarily stop before
+moving off again.
+Others saw velocity heading
+to zero and negative
+acceleration and claimed
+SHM as a consequence, or
+that the particle would start
+to move back to the origin
+after reaching 2. Those who
+stated SHM then went on to
+correctly derive the
+displacement equation…an
+equation containing no
+sinusoids. Always check
+your work to ensure

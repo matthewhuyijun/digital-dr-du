@@ -1,0 +1,17 @@
+% ============================================================
+% Fort Street High School — 2024 Trial HSC Mathematics Extension 2
+% Question 05 (Section I — Multiple Choice)
+% Source: Fort Street 2024 Trial Paper (PDF, text-layer extraction)
+% Transcribed: 2026-05-24
+% ============================================================
+
+\textbf{Question 5} \hfill [1 mark]
+
+For how many integer values of $n$, where $i^2 = -1$, is $n^4 + (n+i)^4$ an integer?
+
+\begin{enumerate}[(A)]
+    \item 4
+    \item 3
+    \item 2
+    \item 1
+\end{enumerate}

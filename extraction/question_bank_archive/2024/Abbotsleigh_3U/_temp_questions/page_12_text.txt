@@ -1,0 +1,19 @@
+Question 13 (15 marks) Use a SEPARATE writing booklet. Marks
+sin3θ
+(a) (i) Prove that tan4θ−tanθ= . 2
+cos4θcosθ
+(ii) Hence solve tan4θ=tanθ for 0≤θ≤π. 2
+(b) The diagram below shows a triangle ABC whose vertices have position vectors
+a, b and c from an origin O.
+ 
+1 1
+Point D lies on BCsuch that BD= BC , point X lies on AC such that AX = AC
+3 4
+and M is the midpoint of AD.
+NOT TO
+SCALE
+(i) Express the vector AM in terms of a, b and c. 3
+ 
+(ii) Show that B,M and X are collinear, hence find BM :MX. 3
+Question 13 continued on next page
+- 12 -

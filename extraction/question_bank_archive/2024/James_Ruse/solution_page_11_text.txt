@@ -1,0 +1,45 @@
+Multiple Choice Answers
+Question 1
+This represents a circle in the complex plane with centre at (1,−2) and radius 1.
+The maximum distance from the origin to any point on the circle is the distance from the origin to
+the centre plus the radius.
+1. Distance from origin to centre (1,−2):
+√
+(cid:112)
+12+(−2)2 = 5
+2. Maximum modulus of z:
+√
+5+1
+Answer: (B)
+Question 2
+The magnitude of the vector is calculated as:
+(cid:112)
+(cosθ)2+(sinθ)2+(tanθ)2
+Simplifying:
+(cid:114)
+sin2θ (cid:112)
+cos2θ+sin2θ+ = 1+tan2θ
+cos2θ
+Using the identity 1+tan2θ = sec2θ:
+√
+sec2θ = secθ
+Answer: (D)
+Question 3
+(C) ”All ravens are black.” must be false because the existence of even one non-black raven disproves
+this statement.
+Answer: (C)
+Question 4
+Let’s verify the collinearity of points A, B, and C for the different values of a and b given in the
+−−→
+options. For each option, the point C is given as OC = 3i+aj+bk.
+−−→ −→
+We want to check if vectors AB and AC are collinear, i.e., if one is a scalar multiple of the other.
+−−→
+1. Vector AB:
+−−→ −−→ −→
+AB = OB−OA = (2i−j+k)−(i+j) = i−2j+k
+−→
+2. Vector AC:
+−→ −−→ −→
+AC = OC −OA = (3i+aj+bk)−(i+j) = 2i+(a−1)j+bk
+1

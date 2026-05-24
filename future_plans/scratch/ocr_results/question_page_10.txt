@@ -1,0 +1,27 @@
+Question 14 (16 marks) Use a SEPARATE writing booklet
+
+(a)
+
+A particle P is projected from the origin with initial speed V m/s at an angle 45°
+above the positive x-axis.
+
+The position vector of the particle, r(¢), where ¢ is the time in seconds after the
+particle is projected, is given by
+
+r(¢) = : (Do NOT prove this)
+
+(i) Show that the equation of the trajectory of P is
+
+The point of projection (the origin) is on the floor of a barn.
+
+The roof of the barn is given by the equation y = x tan a + b, where b > 0,
+and a is an acute angle.
+
+(ii) Show that, if the particle just touches the roof then
+
+V(-14+ tana) =-2,/bg.
+
+(iii) If this condition is satisfied, find, in terms of a, V, and g, the time after
+projection at which touching takes place.
+
+Question 14 continues on page 11

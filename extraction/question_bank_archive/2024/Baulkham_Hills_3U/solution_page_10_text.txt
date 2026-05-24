@@ -1,0 +1,74 @@
+YEAR 12 TRIAL EXAMINATION 2024
+MATHEMATICS EXTENSION 1
+MARKING GUIDELINES
+Section I
+Multiple-choice Answer Key
+Question Answer Question Answer
+1 D 6 B
+2 B 7 C
+3 A 8 B
+4 D 9 A
+5 A 10 C
+Questions 1 – 10
+Sample solution
+1. Domain: 3. 1+t2 2t
+secθ+tanθ= +
+−1≤3x≤1 1−t2 1−t2
+−
+1
+≤x≤
+1
+=
+1+2t+t2
+3 3 1−t2
+Range: (1+t)2
+=
+− π ≤sin−1(3x)≤ π (1−t)(1+t)
+2 2
+1+t
+−π≤2sin−1(3x)≤π =
+1−t
+2. d f′(x) 4. 5
+ arccos f (x)  =− If tanA=− and A is in the fourth quadrant
+dx 1− f (x)  2 12
+ π  5 12
+d 2
+− < A<0, then sinA=− and cosA= .
+
+arccos(2x)
+
+=−  2  13 13
+dx 1−(2x)2
+sin2A=2sinAcosA
+2  5  12
+=− =2×− ×
+1−4x2  13 13
+120
+=−
+169
+5. dy When x=0,y=0: x2
+=1+x+y2+xy2 tan−1y=x+
+dx 02 2
+=1+x+y2(1+x) tan−10=0+
+2
++c
+y=tan
+
+x+
+x2
+
+
+=(1+x)( 1+y2) 0=0+c  2 
+c=0
+dy
+∫ =∫1+xdx
+1+y2
+x2
+tan−1y=x+ +c
+2
+6. dy dy
+From the slope field, =0 when y= x and is undefined when y=−x, so the differential equation that best
+dx dx
+dy x−y
+describes the given slope field is = .
+dx x+y

@@ -1,0 +1,44 @@
+% ============================================================
+% Fort Street High School — 2024 Trial HSC Mathematics Extension 2
+% Question 12 (Section II — 15 marks)
+% Source: Fort Street 2024 Trial Paper (PDF, text-layer extraction)
+% Transcribed: 2026-05-24
+% ============================================================
+
+\textbf{Question 12} \hfill \textit{(15 marks) — Use a separate writing booklet.}
+
+\begin{enumerate}[(a)]
+
+% ---- (a) ----
+\item
+    \begin{enumerate}[(i)]
+        \item Find $A$, $B$, and $C$ such that
+              $$\frac{1-2x}{(x+2)(x^2+1)} = \frac{A}{(x+2)} + \frac{Bx+C}{(x^2+1)}$$
+              \hfill \textbf{[2]}
+
+        \item Hence find
+              $$\int \frac{1-2x}{(x+2)(x^2+1)}\,dx$$
+              \hfill \textbf{[2]}
+    \end{enumerate}
+
+% ---- (b) ----
+\item Consider the lines
+$$\ell_1:\; x = y = z$$
+$$\ell_2:\; \mathbf{r} = \begin{pmatrix}0\\3\\2\end{pmatrix} + t\begin{pmatrix}1\\-2\\1\end{pmatrix}, \quad \text{where } t \text{ is a parameter.}$$
+
+Show that the lines are skew. \hfill \textbf{[3]}
+
+% ---- (c) ----
+\item The polynomial $P(z) = z^4 - 8z^3 + pz^2 + qz - 80$ has root $3+i$, where $p$ and $q$ are real numbers.
+
+    \begin{enumerate}[(i)]
+        \item Find all the roots of $P(z)$. \hfill \textbf{[3]}
+        \item Write $P(z)$ as a product of two real quadratic factors. \hfill \textbf{[1]}
+    \end{enumerate}
+
+% ---- (d) ----
+\item Use the substitution $t = \tan\dfrac{x}{2}$ to find the exact value of
+$$\int_0^{\pi/3} \frac{1}{4 + 5\cos x}\,dx$$
+\hfill \textbf{[4]}
+
+\end{enumerate}

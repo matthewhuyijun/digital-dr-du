@@ -1,0 +1,30 @@
+6 Consider the following slope field.
+y
+x
+Which of the following differential equations best describes the given slope field?
+dy x+ y
+A. =
+dx x− y
+dy x− y
+B. =
+dx x+ y
+dy
+C. =( x+ y )( x− y )
+dx
+dy 1
+D. =
+dx ( x+ y )( x− y )
+7 Which of the following statements is true if m and n are integers and m>n>0?
+π π
+A. ∫sin2mxdx>∫cos2nxdx
+0 0
+π π
+B. ∫cos2mxdx>∫sin2nxdx
+0 0
+π π
+C. m∫sin2 xdx>n∫cos2 xdx
+0 0
+π π
+D. m∫sin2 xdx<n∫cos2 xdx
+0 0
+– 4 –

@@ -1,0 +1,33 @@
+Ascham School Mathematics Extension 1 Trial 2020 Copyright.
+Section II
+60 marks
+Attempt Questions 11–14
+Allow about 1 hour and 45 minutes for this section
+Answer each question in the appropriate writing booklet. Extra writing booklets are
+available.
+In Questions 11(cid:177)14, your responses should include relevant mathematical reasoning
+and/or calculations.
+Question 11 (15 marks) Use the Question 11 Writing Booklet.
+(cid:167)3(cid:183) (cid:167)4(cid:183)
+(a) Given a= and b=
+(cid:168) (cid:184) (cid:168) (cid:184)
+(cid:169)2(cid:185) (cid:169)7(cid:185)
+(i) Find a+b and a(cid:16)b 2
+(ii) Hence, find (a+b)(cid:120)(a(cid:16)b). State if a+bis perpendicular to a(cid:16)b and
+justify your answer with a reason. 2
+(b) The polynomial P(x)= x3(cid:16)4x2 +tx+10has roots (cid:68),(cid:16)(cid:68)and(cid:69). Find the three
+roots and hence find the value of t. 3
+(c) Zara is testing a batch of homemade bullets on her shooting range.
+She holds her rifle at shoulder height (170 cm above the ground) and
+shoots horizontally with an initial speed of 360 m/s at a target 100m away.
+Assume acceleration due to gravity is 10m/s2.
+(i) Find expressions for yand x. 2
+(ii) Find expressions for yand x. 2
+(iii) Hence find the equation of path as y in terms of x. 1
+(iv) Assuming the ground is horizontal at her range, how far above 1
+the ground will the bullet hit the target? Give your answer correct to the
+nearest cm.
+(v) When does the bullet hit her target? Find the impact speed 2
+(correct to 5 significant figures).
+End of Question 11
+4

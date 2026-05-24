@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" width="100%" height="100%">
+  <defs>
+    <style>
+      .tile-line { stroke: #000000; stroke-width: 2; fill: none; }
+      .tile-fill { fill: #000000; fill-opacity: 0.08; }
+      .tile-boundary { stroke: #000000; stroke-width: 3; fill: none; stroke-linejoin: round; }
+      .grid-line { stroke: #cccccc; stroke-width: 1; stroke-dasharray: 3,3; fill: none; }
+      .label { font-family: 'Times New Roman', Times, serif; font-size: 16px; fill: #000000; }
+      .label-italic { font-family: 'Times New Roman', Times, serif; font-size: 16px; fill: #000000; font-style: italic; }
+    </style>
+  </defs>
+
+  <!-- Trapezium Tile (Left) -->
+  <g transform="translate(50, 80)">
+    <!-- Base is two equilateral triangles side by side, top is one -->
+    <!-- Scale: side = 50 -->
+    <!-- Triangle 1: (0, 86.6) to (50, 0) to (100, 86.6) -->
+    <!-- Triangle 2: (50, 0) to (100, 86.6) to (150, 0) -->
+    <polygon points="0,86.6 50,0 100,86.6 150,0 100,86.6 50,86.6" class="tile-fill" />
+    <path d="M 0,86.6 L 50,0 L 100,86.6 L 150,0 M 50,86.6 L 100,86.6" class="tile-line" />
+    <polygon points="0,86.6 50,0 150,0 100,86.6" class="tile-boundary" />
+    <text x="55" y="110" class="label">Trapezium Tile</text>
+    <!-- Label side length 1 -->
+    <text x="18" y="38" class="label" style="font-size: 12px;">1</text>
+    <text x="98" y="38" class="label" style="font-size: 12px;">1</text>
+    <text x="45" y="78" class="label" style="font-size: 12px;">1</text>
+  </g>
+
+  <!-- Shape ABCD (Right) - Triangle of side 3 with 1 corner removed -->
+  <g transform="translate(260, 50)">
+    <!-- Equilateral triangle side 150, corner of side 50 removed -->
+    <!-- Large Triangle Vertices: Top (75, 0), Bottom-Left (0, 130), Bottom-Right (150, 130) -->
+    <!-- Remove top corner of side 50: 
+         The top vertex of large triangle is (75, 0).
+         The top triangle vertex at side 50 goes from (75, 0) to (50, 43.3) and (100, 43.3).
+         So the shape has vertices:
+         A: (50, 43.3)
+         B: (0, 130)
+         C: (150, 130)
+         D: (100, 43.3)
+    -->
+    <polygon points="50,43.3 0,130 150,130 100,43.3" class="tile-fill" />
+    
+    <!-- Grid inside the shape to show the tile structure -->
+    <!-- Horizontal lines -->
+    <line x1="25" y1="86.6" x2="125" y2="86.6" class="grid-line" />
+    
+    <!-- Diagonal lines (parallel to AC) -->
+    <line x1="50" y1="130" x2="100" y2="43.3" class="grid-line" />
+    <line x1="100" y1="130" x2="75" y2="86.6" class="grid-line" />
+    
+    <!-- Diagonal lines (parallel to BD) -->
+    <line x1="100" y1="130" x2="50" y2="43.3" class="grid-line" />
+    <line x1="50" y1="130" x2="75" y2="86.6" class="grid-line" />
+
+    <polygon points="50,43.3 0,130 150,130 100,43.3" class="tile-boundary" stroke-width="2.5" />
+    
+    <!-- Removed corner dashed line -->
+    <polygon points="75,0 50,43.3 100,43.3" stroke="#000000" stroke-width="1.5" stroke-dasharray="3,3" fill="none" />
+
+    <!-- Labels -->
+    <text x="35" y="38" class="label-italic">D</text>
+    <text x="108" y="38" class="label-italic">C</text>
+    <text x="-15" y="145" class="label-italic">A</text>
+    <text x="155" y="145" class="label-italic">B</text>
+
+    <!-- Side lengths -->
+    <text x="-25" y="85" class="label">2<sup>n</sup></text>
+    <text x="65" y="150" class="label">2<sup>n</sup></text>
+    <text x="68" y="33" class="label" style="font-size: 12px;">1</text>
+  </g>
+</svg>

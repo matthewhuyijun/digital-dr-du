@@ -1,0 +1,18 @@
+\subsection*{Question 11 (15 marks)}
+\begin{parts}
+\part Let $u = 2\left(\cos\frac{\pi}{10} - i \sin\frac{\pi}{10}\right)$ and $v = \sqrt{3} - i$.
+\begin{subparts}
+\subpart Express $uv$ in exponential form. \hfill [2]
+\subpart If $w^2 = v$, find all possible values of $w$. \hfill [2]
+\end{subparts}
+\part Evaluate $\int_{1}^{2} x^2 \sqrt{2-x} \, dx$. \hfill [3]
+\part A quartic equation
+\[ i z^4 - (3 + 7i) z^3 + (21 + 17i) z^2 - (51 + 15i) z + 45 = 0 \]
+has 4 distinct roots, $z_1, z_2, z_3,$ and $z_4$, which are represented by points $A, B, C,$ and $D$ respectively on the Argand diagram. It is given that $z_1 = -3i$, $z_3 = 3$, and $\operatorname{Im}(z_4) > 0$.
+\begin{subparts}
+\subpart Find $z_2$ and $z_4$. \hfill [2]
+\subpart Point $E$ represents the complex number $w z_3$ such that $ABDE$ forms a parallelogram. By sketching the points $A, B,$ and $D$ on an Argand diagram, or otherwise, find $w$ in the form $r e^{i\theta}$ where $r > 0$ and $-\pi < \theta \le \pi$. \hfill [3]
+\end{subparts}
+\part Sketch on a single Argand diagram the region defined by:
+\[ 1 \le |z + 2i| \le 2 \quad \text{and} \quad -\frac{3\pi}{8} \le \arg(z + 4i) \le \frac{\pi}{8} \] \hfill [3]
+\end{parts}

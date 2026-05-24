@@ -1,0 +1,49 @@
+Question 12 (14 marks) Use a SEPARATE writing booklet
+
+(a)
+
+(b)
+
+. 3x+7 . . .
+(i) Express ——-—————————_ in partial fractions.
+(xt 1) (x4 2) (x+ 3)
+
+1
+3x47
+(ii) Hence prove that [ en,
+o (x+1) (x4 2) (x4 3)
+
+Given that « is one of the non-real roots of z* = 1, show that, i =-—.
+
+A student builds a device designed to safely transport a particular fragile item that needs
+
+to be transported by dropping the item from a fixed height.
+
+The total mass of the loaded device must be m kg and there is a parachute installed in the
+
+1
+device which is designed to open after 3k seconds of motion.
+
+When the parachute is opened the device experiences a resistance equal to mkv N,
+
+where k is a positive constant and v is its speed in metres per second.
+
+5
+It is observed that the loaded device reaches the ground and lands with a speed of a m/s
+
+Assume that without the parachute the air resistance of the device is negligible and that
+
+the acceleration due to gravity is g m/s.
+
+1
+(i) Using calculus, show that the speed of the loaded device at time t = 3K
+
+is = m/s.
+
+1
+(ii) After the parachute has been opened show that y = a -je" ’
+
+for 1>
+3k
+
+(iii) Find the time taken to reach the ground, in terms of k.

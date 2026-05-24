@@ -1,0 +1,15 @@
+Question 15 (continued)
+(b) Suppose f and g are real-valued continuous functions defined on [0, a], where a > 0,
+satisfy the conditions:
+f (x) = f (a – x) and
+g (x) + g (a – x) = m, where .
+(i) Show that . 3
+p
+ó
+(ii) Hence evaluate xsinxcos4 xdx . 3
+ô
+õ
+0
+End of Question 15
+Question 16 is over the page
+– 13 –

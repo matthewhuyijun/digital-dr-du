@@ -1,0 +1,10 @@
+A particle is undergoing simple harmonic motion with velocity $v$ given by
+$$v^2 = 4 - (x + 1)^2.$$
+Initially the particle was $1\text{ m}$ to the left of $O$ moving to the right at $2\text{ m/s}$.
+
+Which one of the following could be the acceleration $a$?
+
+A. $a = 2\sin t$
+B. $a = -2\sin t$
+C. $a = 2\cos 2t$
+D. $a = -2\cos 2t$

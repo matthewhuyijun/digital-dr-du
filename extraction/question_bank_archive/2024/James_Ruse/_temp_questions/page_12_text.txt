@@ -1,0 +1,37 @@
+−→ −−→
+Now, for collinearity, AC = λAB implies:
+2i+(a−1)j+bk = λ(i−2j+k)
+Equating components, we get:
+- 2 = λ·1
+- a−1 = λ·(−2)
+- b = λ·1
+Solving these equations:
+- From 2 = λ, we get λ = 2.
+- For a−1 = −2λ, substituting λ = 2, we have a−1 = −4, so a = −3.
+- For b = λ, substituting λ = 2, we have b = 2.
+Thus, the correct values of a and b for the vectors to be collinear are a = −3 and b = 2.
+Answer: (C)
+Question 5
+1. Calculate z¯:
+√
+z¯= 3−i
+z¯
+2. Calculate :
+z
+√ √ √ √ √
+z¯ 3−i ( 3−i)2 3−2 3i−1 2−2 3i 1− 3i
+= √ = √ = = =
+z 3+i ( 3)2+1 4 4 2
+3. Effect on w:
+z¯
+Since is a complex rotation, calculate the argument:
+z
+π
+Argument = −
+3
+Answer: (C)
+Question 6
+- (A) ∼ B ⇒∼ A is the contrapositive and is always true.
+- (B) A and ∼ B is false since A ⇒ B implies B is true if A is true.
+Answer: (B)
+2

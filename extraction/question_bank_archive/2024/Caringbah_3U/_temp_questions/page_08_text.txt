@@ -1,0 +1,6 @@
+(e) (i) Find the largest possible domain of the function 1
+for which has an inverse function .
+(ii) Find and hence sketch the graphs of and on 2
+the same set of axes.
+End of Question 11
+– 8 –

@@ -1,0 +1,118 @@
+Q13di 2 Marks Q14b Let the 3 consecutive numbers be (cid:1866),(cid:1866)+1,(cid:1866)+2 2 Marks
+(cid:1870) =4(cid:1861)+3(cid:1862)+(cid:1863)+(cid:2019)(cid:3436)(cid:1861)+4(cid:1862)+3(cid:1863)(cid:3440)
+~ (cid:2869) ~ ~ ~ ~ ~ ~ Correct solution (cid:1866)(cid:2870)+((cid:1866)+1)(cid:2870)+((cid:1866)+2)(cid:2870) Correct solution
+(cid:1870)
+~ (cid:2870)
+=8
+~
+(cid:1861)+8
+~
+(cid:1862)+13(cid:1863)
+~
++(cid:2020)(cid:3436)2
+~
+(cid:1861)(cid:3398)3
+~
+(cid:1862)+6(cid:1863)
+~
+(cid:3440)
+1 Mark =
+=
+3
+(cid:1866)
+(cid:1866)
+(cid:2870)
+(cid:2870)
++
++
+(cid:1866)
+6
+(cid:2870)
+(cid:1866)
++
++
+2(cid:1866)
+5
++1+(cid:1866)(cid:2870)+4(cid:1866)+4
+1 Mark
+Determines the =3(cid:1866)(cid:2870)+6(cid:1866)+6(cid:3398)1 Obtains
+4+(cid:2019)=8+2(cid:2020) (1) correct value of (cid:2019) =3((cid:1866)(cid:2870)+2(cid:1866)+3)(cid:3398)1 3(cid:1866)(cid:2870)+6(cid:1866)+5 or
+3+4(cid:2019)=8(cid:3398)3(cid:2020) (2)
+or (cid:2020) equivalence
+1+3(cid:2019)=13+6(cid:2020) (3) (cid:1525) This is one less than a multiple of 3.
+(1)×4 Q14c (cid:2870)log (cid:1876) 4 Marks
+16+4(cid:2019)=32+8(cid:2020) (4) (cid:1835)=(cid:3505) (cid:3032) (cid:1856)(cid:1876)
+(cid:1876)(cid:2871) Correct solution
+(cid:2869)
+(4)(cid:3398)(2)
+13=24+11(cid:2020) (cid:1873)=log (cid:3032) (cid:1876) (cid:1874)(cid:1314)=(cid:1876)(cid:2879)(cid:2871) 3 Marks
+(cid:3398) (cid:2020) 1 = 1 (cid:3398) = 1 1 1(cid:2020) (cid:1873)(cid:4593)= 1 (cid:1876) (cid:1874)= (cid:1876) (cid:3398) (cid:2879) 2 (cid:2870) =(cid:3398) 2 1 (cid:1876)(cid:2870) C de o r r i r v e a c t t i v a e n ti-
+Sub into (1) (cid:1835)=(cid:3428)(cid:3398) log (cid:3032) (cid:1876) (cid:3432) (cid:2870) (cid:3398)(cid:3505) (cid:2870) (cid:3398) 1 (cid:1856)(cid:1876) 2 C o M rr a e r c k t s ly uses parts
+4+(cid:2019)=8+2×(cid:3398)1 2(cid:1876)(cid:2870) 2(cid:1876)(cid:2871)
+(cid:2019)=2
+(cid:2869) (cid:2869)
+log (cid:1876) (cid:2870) 1 (cid:2870) 1 Mark
+C (cid:1838) h (cid:1834) e (cid:1845) ck = u 1 sin + g 3 (3 × ) 2=7 (cid:1835)=(cid:3428)(cid:3398) 2(cid:1876) (cid:3032) (cid:2870) (cid:3432) (cid:2869) + 2 (cid:3505) (cid:2869) (cid:1876)(cid:2879)(cid:2871)(cid:1856)(cid:1876) a C n o d rr a e t c t t e (cid:1873) m ,(cid:1873) pt (cid:4593) s , (cid:1874) to ,(cid:1874) (cid:1314)
+(cid:1844) (cid:1834)(cid:1845)=13+6×(cid:3398)1=7
+(cid:1835)=(cid:3428)(cid:3436)(cid:3398)
+log
+(cid:3032)
+2
+(cid:3440)(cid:3398)(cid:3436)(cid:3398)
+log
+(cid:3032)
+1
+(cid:3440)(cid:3432)+
+1
+(cid:4680)
+(cid:1876)(cid:2879)(cid:2870)
+(cid:4681)
+(cid:2870)
+use parts
+(cid:1842)=(4+2×1,3+4×2,1+2×3)=(6,11,7) 2×2(cid:2870) 2×1(cid:2870) 2 2
+(cid:2869)
+Q13dii (cid:3436)(cid:1861)+4(cid:1862)+3(cid:1863)(cid:3440)(cid:942)(cid:3436)2(cid:1861)(cid:3398)3(cid:1862)+6(cid:1863)(cid:3440) 2 Marks (cid:1835)=(cid:3398) log (cid:3032) 2 + 1 (cid:3428)(cid:3436)(cid:3398) 1 (cid:3440)(cid:3398)(cid:3436)(cid:3398) 1 (cid:3440)(cid:3432)
+cos(cid:2016)= ~ ~ ~ ~ ~ ~ Correct solution 8 2 2×2(cid:2870) 2×1(cid:2870)
+(cid:958)1(cid:2870)+4(cid:2870)+3(cid:2870)×(cid:3493)2(cid:2870)+((cid:3398)3)(cid:2870)+6(cid:2870)
+1 Mark (cid:1835)=(cid:3398) log (cid:3032) 2 + 1 (cid:3436)(cid:3398) 1 + 1 (cid:3440)
+1×2+4×((cid:3398)3)+3×6 Makes significant 8 2 8 2
+cos(cid:2016)= progress
+(cid:958)26×(cid:958)49
+(cid:1835)=
+3
+(cid:3398)
+log
+(cid:3032)
+2
+8 16 8
+cos(cid:2016)=
+7(cid:958)26
+Q14di (cid:1876)(cid:3410)0,(cid:1877)(cid:3410)0 1 Mark
+(cid:2016)=77°2(cid:4593)53.22(cid:4593)(cid:4593)
+Correct solution
+(cid:2870)
+(cid:2016)=(cid:889)(cid:889)(cid:953)(cid:885)(cid:1314) (nearest minute) (cid:3435)(cid:958)(cid:1876)(cid:3398)(cid:3493)(cid:1877)(cid:3439) (cid:3410)0
+(cid:1876)(cid:3398)2(cid:3493)(cid:1876)(cid:1877)+(cid:1877)(cid:3410)0
+Q14a (cid:1876)+8 3 Marks (cid:1876)+(cid:1877)(cid:3410)2(cid:3493)(cid:1876)(cid:1877)
+(cid:3505) (cid:1856)(cid:1876)
+(cid:958)24(cid:3398)10(cid:1876)(cid:3398)(cid:1876)(cid:2870) Correct solution (cid:1876)+(cid:1877)
+(cid:3410)(cid:3493)(cid:1876)(cid:1877)
+2
+(cid:1876)+5 3 2 Marks
+=(cid:3505) (cid:958)24(cid:3398)10(cid:1876)(cid:3398)(cid:1876)(cid:2870) (cid:1856)(cid:1876)+(cid:3505) (cid:958)24(cid:3398)10(cid:1876)(cid:3398)(cid:1876)(cid:2870) (cid:1856)(cid:1876) Makes significant Q14dii (cid:1853)(cid:2876)+(cid:1854)(cid:2876)+(cid:1855)(cid:2876)= 1 ((cid:1853)(cid:2876)+(cid:1854)(cid:2876))+ 1 ((cid:1854)(cid:2876)+(cid:1855)(cid:2876))+ 1 ((cid:1853)(cid:2876)+(cid:1855)(cid:2876)) 2 Marks
+progress 2 2 2 Correct solution
+=(cid:3398)(cid:3505) (cid:3398)(2(cid:1876)+10)(24(cid:3398)10(cid:1876)(cid:3398)(cid:1876)(cid:2870))(cid:2879)
+(cid:2869)
+(cid:2870) (cid:1856)(cid:1876)+(cid:3505) 3 (cid:1856)(cid:1876) 1 Mark 1 ((cid:1853)(cid:2876)+(cid:1854)(cid:2876))(cid:3410)(cid:3493)(cid:1853)(cid:2876)(cid:1854)(cid:2876) 1 Mark
+2 (cid:3493)49(cid:3398)((cid:1876)(cid:2870)+10(cid:1876)+25) Correct splitting 2 Makes significant
+1
+into two fractions ((cid:1854)(cid:2876)+(cid:1855)(cid:2876))(cid:3410)(cid:3493)(cid:1854)(cid:2876)(cid:1855)(cid:2876) progress
+(cid:3398)(2(cid:1876)+10)(24(cid:3398)10(cid:1876)(cid:3398)(cid:1876)(cid:2870))(cid:2879)
+(cid:2869)
+(cid:2870) 3 1
+2
+=(cid:3398)(cid:3505) (cid:1856)(cid:1876)+(cid:3505) (cid:1856)(cid:1876) ((cid:1853)(cid:2876)+(cid:1855)(cid:2876))(cid:3410)(cid:3493)(cid:1853)(cid:2876)(cid:1855)(cid:2876)
+2 (cid:3493)7(cid:2870)(cid:3398)((cid:1876)+5)(cid:2870) 2
+(cid:1876)+5 (cid:1853)(cid:2876)+(cid:1854)(cid:2876)+(cid:1855)(cid:2876)(cid:3410)(cid:958)(cid:1853)(cid:2876)(cid:1854)(cid:2876)+(cid:958)(cid:1854)(cid:2876)(cid:1855)(cid:2876)+(cid:958)(cid:1853)(cid:2876)(cid:1855)(cid:2876)
+=(cid:3398)(cid:3493)24(cid:3398)10(cid:1876)(cid:3398)(cid:1876)(cid:2870)+3sin(cid:2879)(cid:2869)(cid:3436) (cid:3440)+(cid:1829) (cid:1853)(cid:2876)+(cid:1854)(cid:2876)+(cid:1855)(cid:2876)(cid:3410)(cid:1853)(cid:2872)(cid:1854)(cid:2872)+(cid:1854)(cid:2872)(cid:1855)(cid:2872)+(cid:1853)(cid:2872)(cid:1855)(cid:2872)
+7

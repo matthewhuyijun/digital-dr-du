@@ -1,0 +1,51 @@
+Question 7
+1. Substitute z = 1+i in the polynomial:
+(1+i)3+b(1+i)2+6(1+i)−4 = 0
+2. Calculate powers:
+- (1+i)2 = 1+2i−1 = 2i - (1+i)3 = (1+i)(2i) = 2i−2 = −2+2i
+3. Substitute back:
+(−2+2i)+b(2i)+6+6i−4 = 0
+4. Separate real and imaginary parts:
+- Real: −2+6−4 = 0
+- Imaginary: 2+2bi+6i = 0 → b = −4
+Answer: (A)
+Question 8
+For object A:
+1
+h− gt2 = height of B
+2
+For object B:
+1
+v t− gt2 = height of A
+0
+2
+Setting both heights equal:
+h
+h = v t ⇒ t =
+0
+v
+0
+Answer: (B)
+Question 9
+The normal force N and frictional force F are dependent on the weight component perpendicular
+f
+and parallel to the plane:
+- N = mgcosθ ≤ mg
+- F ≤ µ N ≤ mgsinθ
+f s
+Answer: (A)
+Question 10
+To minimize the integral, differentiate and find critical points.
+(cid:90) x2−3x
+f(x) =
+et2
+dt
+−3
+Using the Fundamental Theorem of Calculus:
+f(cid:48)(x) = e(x2−3x)2 ·(2x−3)
+Setting f(cid:48)(x) = 0:
+3
+2x−3 = 0 ⇒ x =
+2
+Answer: (B)
+3

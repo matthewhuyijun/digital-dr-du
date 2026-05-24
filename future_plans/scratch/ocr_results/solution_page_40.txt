@@ -1,0 +1,56 @@
+Question 14 (continued)
+
+(a) (iid) (continued)
+
+Marking Scheme
+
+Marker’s comments
+
+2 marks — Correct solution
+
+1 mark — Correct working to obtain
+&
+
+52
+v
+
+x +x(tan@—1)+b=0.
+
+This question was not done well by many
+candidates.
+
+Many candidates incorrectly assumed that
+the slope of the roof would touch the
+trajectory of the particle at the vertex, which
+did not lead to the desired result.
+
+A significant number of candidates were
+penalised for not correctly justifying or even
+specifically addressing when
+
+2 Jog
+Vv
+
+relation to the context of the question.
+Candidates need to refer to solution for
+proper reasoning.
+
+tana—-—l=+
+
+, why tan~—-1<0 in
+
+Candidates who stated a is acute and hence
+why tana@—1<0 is not entirely correct as
+
+Tt Tt
+when rie tana—-1>0.
+
+Some candidates were incorrectly
+manipulating their work to achieve the
+desired result.
+
+Candidates should ensure that if their
+solution does not yield the correct result,
+they should review their work rather than
+“fudge” their working.
+

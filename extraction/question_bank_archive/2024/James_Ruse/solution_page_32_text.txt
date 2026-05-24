@@ -1,0 +1,46 @@
+d)
+i.
+𝑛
+∑(−1)𝑘𝑥𝑘 = 1−𝑥 +𝑥2 −𝑥3 +⋯+(−1)𝑛𝑥𝑛
+𝑘=0
+1(1−(−𝑥)𝑛+1)
+= (sum of a geometric series with 𝑎 = 1,𝑟 = −𝑥,of 𝑛+1 terms)
+1−(−𝑥)
+(1−(−𝑥)𝑛+1)
+=
+1+𝑥
+1 (−𝑥)𝑛+1
+= −
+1+𝑥 1+𝑥
+1 (−1)𝑛+1𝑥𝑛+1
+= − 1 mark
+1+𝑥 1+𝑥
+ii.
+𝑥𝑛+1
+≥ 0 for 𝑥 ∈ [0,1] (The domain in which this is true MUST be a acknowledged‼)
+1+𝑥
+1 𝑥𝑛+1
+∴ ∫ 𝑑𝑥 ≥ 0
+1+𝑥
+0
+LHS inequality proven. 1 mark
+𝑥 ∈ [0,1] ⇒ 1+𝑥 ∈ [1,2]
+𝑥𝑛+1
+∴ ≤ 𝑥𝑛+1 for 𝑥 ∈ [0,1] (The domain in which this is true MUST be a acknowledged‼)
+1+𝑥
+1 𝑥𝑛+1 1
+∫ 𝑑𝑥 ≤ ∫ 𝑥𝑛+1𝑑𝑥
+1+𝑥
+0 0
+𝑥𝑛+2 1
+= [ ]
+𝑛+2
+0
+1
+=
+𝑛+2
+RHS inequality proven
+1 𝑥𝑛+1 1
+∴ 0 ≤ ∫ 𝑑𝑥 ≤ 1 mark
+1+𝑥 𝑛+2
+0

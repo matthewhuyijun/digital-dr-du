@@ -1,0 +1,28 @@
+BBHS 2024 HSC Mathematics Extension 1 Trial Examination
+Question 14 (15 marks) Use the Question 14 Writing Booklet.
+(a) The diagram below shows the graph of the function . 3
+𝑦𝑦 = 𝑓𝑓(𝑥𝑥)
+Sketch
+1
+𝑦𝑦 =
+�𝑓𝑓(𝑥𝑥)
+(b) The rate of change of the number of people entering an arena is modelled by
+where is a constant and is the number of people
+𝑑𝑑𝑑𝑑 𝑑𝑑
+after= 𝑘𝑘m𝑑𝑑in�u1te−s. There� a, re p𝑘𝑘eople in the arena i𝑑𝑑nitially and the capacity of
+𝑑𝑑𝑡𝑡 5000
+the ar𝑡𝑡ena is people. 2A0t0 a certain time, the number of people in the arena
+is and5 is0 0in0creasing at the rate of people per minute.
+(i)1 000Show that . 500 1
+𝑘𝑘 = 0.625
+(ii) Show that 1
+5000 1 1
+= +
+𝑑𝑑(5000−𝑑𝑑) 𝑑𝑑 5000−𝑑𝑑
+(iii) Find the number of people in the arena after minutes. 4
+6
+(iv) How long will it take for the arena to be full? Round to the 1
+nearest second.
+90%
+Question 14 continues on next page
+-13-

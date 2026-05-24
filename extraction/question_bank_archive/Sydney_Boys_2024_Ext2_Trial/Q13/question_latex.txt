@@ -1,0 +1,21 @@
+\subsection*{Question 13 (15 marks)}
+\begin{parts}
+\part A particle moves in a straight line with acceleration $a = -5e^v$. The particle is initially at the origin with velocity 2 m/s.
+\begin{subparts}
+\subpart Show that the particle comes to rest when $t = \frac{1}{5}(1 - e^{-2})$. \hfill [2]
+\subpart Show that the particle stops when $x = \frac{1}{5}(1 - 3e^{-2})$. \hfill [3]
+\subpart Describe the motion. \hfill [1]
+\end{subparts}
+\part A sequence $a_n$ is such that $a_1 = \frac{1}{4}$, and $a_{n+1} = a_n + \frac{1}{n(n+1)} + 2^{-n}$ for $n \ge 1$.
+\begin{subparts}
+\subpart Prove by mathematical induction that $a_n = \frac{9}{4} - \frac{1}{n} - 2^{-n+1}$ for all $n \ge 1$. \hfill [3]
+\subpart Show that $a_n < \frac{9}{4}$ for all $n \ge 1$. \hfill [1]
+\end{subparts}
+\part The equation of motion for a particle is given by
+\[ \frac{dv}{dt} = -n^2 x \]
+where $n$ is a positive constant, $x$ is the displacement at time $t$, and $v$ is the velocity at time $t$.
+\begin{subparts}
+\subpart Show that $v^2 = n^2(A^2 - x^2)$, where $A$ is a constant, satisfies the above equation of motion. \hfill [1]
+\subpart If the particle is initially at the origin, find the first time that the particle's speed is half its maximum speed. \hfill [4]
+\end{subparts}
+\end{parts}

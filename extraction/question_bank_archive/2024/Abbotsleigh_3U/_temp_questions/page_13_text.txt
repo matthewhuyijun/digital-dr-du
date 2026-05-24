@@ -1,0 +1,15 @@
+Question 13 (continued)
+(c) After time t years from the start of the year 2021, the number of people in a population
+is given by N =70+ Ae(0·1t) where A is a constant greater than zero.
+dN
+(i) Show that =0.1(N −70). 1
+dt
+(ii) There were 100 people in the population at the start of the year 2021. 2
+Find the year when the population size will exceed 190.
+ π π π
+(d) Show that the normal to the curve y =sin−1 x+ + at the point where x=− 2
+ 
+ 2 2 2
+passes through the origin.
+End of Question 13
+- 13 -

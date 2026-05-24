@@ -1,0 +1,36 @@
+Question 15 Solutions (continued)
+
+i)
+
+Suppose fand g are real-valued continuous functions defined on [0, a], where a > 0,
+satisfy the conditions:
+
+S(&) =f(a—x) and
+
+g(x) + g(a—x) =m, where me R.
+
+@ Show that ff (2) a(x) dx = nf f(a) de, 3
+0 0
+
+[£(s) e(s)av=ft(a—x) [m—g(a-x)]dv Let y=a-x, =-1
+= f't(v)[m-a(0) (er
+=f) #(v)[m-2(»)]
+=mJ"f(x)de—["t(x) 9(x)dx
+
++2)" f(x) g(x)dx =m)" (x) de
+
+0
+
+Comment: Students cannot assume the result that many call ‘King’s Rule’.
+
+They have to prove it if they want to use it.
+This was made clear in the Task 3 Feedback.
+
+As a result these students could only get a maximum of 2 marks.
+
+From reading time, students would have needed to prove this in Question 16, but they
+decided to just assume it here.
+
+Students need to put in all the steps, but many found this hard with their bad setting out.
+Bad handwriting is one thing, but atrocious setting out takes all this to another level.
+

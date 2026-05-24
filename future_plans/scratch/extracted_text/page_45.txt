@@ -1,0 +1,16 @@
+Question 14 (continued)
+(b) (ii) (continued)
+Marking Scheme Marker’s comments
+3 marks – Correct explanation of why regular - This question was not done well by many
+hexagon with side length of 2n can be candidates.
+fully covered by trapezium tiles AND - Some candidates struggled to explain why
+correct solution in finding n. regular hexagon with side length of 2n can
+be fully covered by trapezium tiles
+2 marks – Correct explanation and shows especially when they struggled in proving in
+some relevant progress in part (i).
+finding n or equivalent merit. - Significant number of candidates were not
+successful in finding n with some not
+1 mark – Correct explanation or shows some considering that a single trapezium consists
+relevant progress in finding n. of 3 equilateral triangles of side length 1
+unit or silly errors. Others simply struggled
+to find the correct solution.

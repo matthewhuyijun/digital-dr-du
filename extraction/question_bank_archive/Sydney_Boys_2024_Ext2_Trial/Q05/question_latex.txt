@@ -1,0 +1,12 @@
+A particle travelling in a straight line has velocity $v\text{ m/s}$ at time $t\text{ s}$.
+
+Its acceleration is given by $\frac{dv}{dt} = -0.05(v^2 - 5)$.
+
+Its velocity is $50\text{ m/s}$ initially and is reduced to $3\text{ m/s}$.
+
+Which one of the following is an expression for the time taken in seconds for this to occur?
+
+A. $-0.05 \int_{50}^{3} (v^2 - 5) \, dv$
+B. $-0.05 \int_{3}^{50} (v^2 - 5) \, dv$
+C. $20 \int_{50}^{3} \frac{1}{v^2 - 5} \, dv$
+D. $20 \int_{3}^{50} \frac{1}{v^2 - 5} \, dv$

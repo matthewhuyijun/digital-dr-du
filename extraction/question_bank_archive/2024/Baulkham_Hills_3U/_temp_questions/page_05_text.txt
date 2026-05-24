@@ -1,0 +1,26 @@
+Section II
+60 marks
+Attempt Questions 11 – 14
+Allow about 1 hour and 45 minutes for this section
+Answer each question in the appropriate section of the writing booklet. Extra writing paper is
+available.
+In Questions 11 – 14, your responses should include relevant mathematical reasoning and/or
+calculations.
+Question 11 (15 marks) Use the Question 11 section of the writing booklet.
+⌠ dx
+(a) Find  . 2
+⌡16+25x2
+(b) Find the exact volume of the solid of revolution formed when the region enclosed 3
+by the curve y =3x−x2 and the x-axis is rotated about the x-axis.
+(c) Calculate the angle between a=6i− j and b=−3i+2j correct to the nearest 2
+     
+degree.
+(d) (i) By considering tan3A as tan ( 2A+ A ) , show that 2
+tanAtan2Atan3A=tan3A−tan2A−tanA.
+(ii) Hence solve tan3A−tan2A−tanA=0, where 0≤ A≤π. 2
+(e) (i) Express 3sinx−5cosx in the form Asin ( x−α) where A>0 and 2
+0°≤α≤90°.
+(ii) Hence solve 3sinx−5cosx=−1 correct to the nearest minute for 2
+0°≤ x≤360°.
+End of Question 11
+– 6 –

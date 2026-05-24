@@ -1,0 +1,24 @@
+Marker's Comments: This was done well by most pupils whether or not the method above
+was used or the 'cover up' method.
+Some pupils did NO work and simply stated the constants for the
+numerators. For a three mark question, one must show all their
+working.
+For pupils who got part i wrong, they needed to get the right
+solution for their equation in order to get full marks.
+z3 ¡ 1 = (z ¡ 1) z2 + z + 1
+¡ ¢
+The solutions to the second product are all non-real since it’s discriminant is less than zero.
+!2 + ! + 1 = 0 ) ¡!2 = 1 + !
+1 1 !2
+¡ = £
+!2 1 + ! !2
+!2
+=
+!2 +!3
+!2
+= , regardless of which non-real root we choose.
+1+!2
+Marker's Comments: This question was reasonably well done.
+Many pupils used the actual non-real roots to prove this.
+Most only used one of them and NOT the other. Both were needed
+if you chose to do this.

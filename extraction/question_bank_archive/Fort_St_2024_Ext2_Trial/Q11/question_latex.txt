@@ -1,0 +1,43 @@
+% ============================================================
+% Fort Street High School — 2024 Trial HSC Mathematics Extension 2
+% Question 11 (Section II — 15 marks)
+% Source: Fort Street 2024 Trial Paper (PDF, text-layer extraction)
+% Transcribed: 2026-05-24
+% ============================================================
+
+\textbf{Question 11} \hfill \textit{(15 marks) — Use a new writing booklet.}
+
+\begin{enumerate}[(a)]
+
+% ---- (a) ----
+\item The position vectors of two points $A$ and $B$ are given by
+$$\overrightarrow{OA} = 2\mathbf{i} + 4\mathbf{j} - 3\mathbf{k} \quad \text{and} \quad \overrightarrow{OB} = -\mathbf{i} + \mathbf{j} + 2\mathbf{k}.$$
+
+    \begin{enumerate}[(i)]
+        \item Determine the exact distance between the points $A$ and $B$. \hfill \textbf{[1]}
+        \item Show that there is no value of $m$ such that
+              $\overrightarrow{OC} = m\mathbf{i} + 2\mathbf{j} - m^2\mathbf{k}$
+              is perpendicular to $\overrightarrow{OA}$. \hfill \textbf{[2]}
+    \end{enumerate}
+
+% ---- (b) ----
+\item Solve $z^2 - (2 + 6i)z = (5 - 2i)$.
+      Give your answer in the form $x + iy$, where $x$ and $y$ are real. \hfill \textbf{[3]}
+
+% ---- (c) ----
+\item Find:
+$$\int \frac{\cos^3 x}{\sqrt{\sin x}}\, dx \hfill \textbf{[3]}$$
+
+% ---- (d) ----
+\item A particle moves along the $x$-axis with velocity $v$ and acceleration $a$ according to the
+      equation $a = v^3 + 4v$. The particle starts at the origin with velocity $2\,\mathrm{cm/s}$.
+
+      Find the expression for the displacement of the particle $x$, in terms of $v$. \hfill \textbf{[3]}
+
+% ---- (e) ----
+\item The complex numbers $z_1$ and $z_2$ are given by $z_1 = 3 - i$ and $z_2 = 1 - 2i$.
+
+      Determine the possible value/s of the real constant $k$ if
+      $\left|\dfrac{z_1}{z_2} + k\right| = \sqrt{k + 2}$. \hfill \textbf{[3]}
+
+\end{enumerate}

@@ -1,0 +1,1490 @@
+{
+  "ext1": {
+    "2020": {
+      "Hunters_Hill": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/Hunters Hill 2020 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Blacktown_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/Blacktown Boys 2020 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "St_George_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/St George Girls 2020 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Baulkham_Hills": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/Baulkham Hills 2020 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "North_Sydney_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/North Sydney Girls 2020 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Ascham": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/Ascham 2020 3U Trials & Solutions.pdf",
+        "status": "raw_extracted",
+        "feedback": {}
+      },
+      "Sydney_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/Sydney Boys 2020 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Manly": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/Manly 2020 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Gosford": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/Gosford 2020 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Hurlstone": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/Hurlstone 2020 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Normanhurst_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/Normanhurst Boys 2020 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Glenwood": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/Glenwood 2020 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Penrith": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/Penrith 2020 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Hornsby_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/Hornsby Girls 2020 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Killara": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/Killara 2020 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "James_Ruse": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/James Ruse 2020 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "North_Sydney_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/North Sydney Boys 2020 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Cheltenham_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/Cheltenham Girls 2020 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Cherrybrook_Tech": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/Cherrybrook Tech 2020 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Caringbah": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/Caringbah 2020 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Fort_St": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/Fort St 2020 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Tech": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/Sydney Tech 2020 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Riverview": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/Riverview 2020 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/Sydney Girls 2020 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Grammar": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/Sydney Grammar 2020 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Newcastle_Grammar": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/Newcastle Grammar 2020 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Girraween": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2020/Girraween 2020 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      }
+    },
+    "2021": {
+      "Girraween": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2021/Girraween 2021 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2021/Sydney Girls 2021 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Grammar": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2021/Sydney Grammar 2021 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Riverview": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2021/Riverview 2021 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Tech": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2021/Sydney Tech 2021 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Fort_St": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2021/Fort St 2021 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Cherrybrook_Tech": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2021/Cherrybrook Tech 2021 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Caringbah": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2021/Caringbah 2021 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "North_Sydney_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2021/North Sydney Boys 2021 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Cheltenham_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2021/Cheltenham Girls 2021 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Killara": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2021/Killara 2021 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Normanhurst_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2021/Normanhurst Boys 2021 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Kings": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2021/Kings 2021 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Hurlstone": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2021/Hurlstone 2021 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Glenwood": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2021/Glenwood 2021 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Manly": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2021/Manly 2021 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "St_George_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2021/St George Girls 2021 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Knox": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2021/Knox 2021 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Frensham": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2021/Frensham 2021 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Moriah": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2021/Moriah 2021 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      }
+    },
+    "2022": {
+      "Hunters_Hill": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2022/Hunters Hill 2022 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Blacktown_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2022/Blacktown Boys 2022 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Knox": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2022/Knox 2022 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "St_George_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2022/St George Girls 2022 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Baulkham_Hills": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2022/Baulkham Hills 2022 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "North_Sydney_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2022/North Sydney Girls 2022 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Ascham": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2022/Ascham 2022 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2022/Sydney Boys 2022 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Manly": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2022/Manly 2022 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Moriah": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2022/Moriah 2022 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Cherrybrook_Tech": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2022/Cherrybrook Tech 2022 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Caringbah": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2022/Caringbah 2022 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Shore": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2022/Shore 2022 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Fort_St": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2022/Fort St 2022 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Tech": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2022/Sydney Tech 2022 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Riverview": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2022/Riverview 2022 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Grammar": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2022/Sydney Grammar 2022 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2022/Sydney Girls 2022 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Girraween": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2022/Girraween 2022 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Hurlstone": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2022/Hurlstone 2022 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Normanhurst_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2022/Normanhurst Boys 2022 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Penrith": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2022/Penrith 2022 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Hornsby_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2022/Hornsby Girls 2022 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Killara": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2022/Killara 2022 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "James_Ruse": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2022/James Ruse 2022 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "North_Sydney_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2022/North Sydney Boys 2022 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      }
+    },
+    "2023": {
+      "Cranbrook": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/Cranbrook 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "James_Ruse": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/James Ruse 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "North_Sydney_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/North Sydney Boys 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Hornsby_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/Hornsby Girls 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Killara": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/Killara 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Penrith": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/Penrith 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Normanhurst_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/Normanhurst Boys 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Hurlstone": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/Hurlstone 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Glenwood": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/Glenwood 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Gosford": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/Gosford 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Girraween": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/Girraween 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Grammar": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/Sydney Grammar 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/Sydney Girls 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Tech": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/Sydney Tech 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Fort_St": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/Fort St 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Caringbah": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/Caringbah 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Pymble": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/Pymble 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Abbotsleigh": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/Abbotsleigh 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Moriah": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/Moriah 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Manly": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/Manly 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Ascham": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/Ascham 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "North_Sydney_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/North Sydney Girls 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Baulkham_Hills": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/Baulkham Hills 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Knox": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/Knox 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "St_George_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/St George Girls 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Hunters_Hill": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/Hunters Hill 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Blacktown_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2023/Blacktown Boys 2023 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      }
+    },
+    "2024": {
+      "Gosford": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2024/Gosford 2024 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Normanhurst_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2024/Normanhurst Boys 2024 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Hurlstone": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2024/Hurlstone 2024 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Penrith": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2024/Penrith 2024 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Killara": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2024/Killara 2024 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Hornsby_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2024/Hornsby Girls 2024 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "North_Sydney_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2024/North Sydney Boys 2024 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "James_Ruse": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2024/James Ruse 2024 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Caringbah": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2024/Caringbah 2024 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Fort_St": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2024/Fort St 2024 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Tech": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2024/Sydney Tech 2024 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Riverview": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2024/Riverview 2024 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2024/Sydney Girls 2024 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Grammar": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2024/Sydney Grammar 2024 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Girraween": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2024/Girraween 2024 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Abbotsleigh": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2024/Abbotsleigh 2024 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Blacktown_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2024/Blacktown Boys 2024 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Hunters_Hill": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2024/Hunters Hill 2024 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "St_George_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2024/St George Girls 2024 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Newington": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2024/Newington 2024 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Baulkham_Hills": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2024/Baulkham Hills 2024 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "North_Sydney_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2024/North Sydney Girls 2024 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Ascham": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2024/Ascham 2024 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2024/Sydney Boys 2024 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Manly": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2024/Manly 2024 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      }
+    },
+    "2025": {
+      "Manly": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2025/Manly 2025 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2025/Sydney Boys 2025 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Ascham": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2025/Ascham 2025 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "North_Sydney_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2025/North Sydney Girls 2025 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Baulkham_Hills": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2025/Baulkham Hills 2025 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "St_George_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2025/St George Girls 2025 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Blacktown_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2025/Blacktown Boys 2025 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Merewether": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2025/Merewether 2025 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Pymble": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2025/Pymble 2025 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Abbotsleigh": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2025/Abbotsleigh 2025 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Girraween": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2025/Girraween 2025 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2025/Sydney Girls 2025 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Barker": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2025/Barker 2025 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Grammar": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2025/Sydney Grammar 2025 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Riverview": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2025/Riverview 2025 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Fort_St": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2025/Fort St 2025 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Caringbah": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2025/Caringbah 2025 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "North_Sydney_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2025/North Sydney Boys 2025 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "James_Ruse": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2025/James Ruse 2025 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Killara": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2025/Killara 2025 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Hornsby_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2025/Hornsby Girls 2025 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Penrith": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2025/Penrith 2025 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Roseville": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2025/Roseville 2025 3U Trials.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Hurlstone": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2025/Hurlstone 2025 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Normanhurst_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2025/Normanhurst Boys 2025 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Gosford": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex1)/2025/Gosford 2025 3U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      }
+    }
+  },
+  "ext2": {
+    "2020": {
+      "North_Sydney_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2020 trial(ex2)/North Sydney Girls 2020 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Baulkham_Hills": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2020 trial(ex2)/Baulkham Hills 2020 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "St_George_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2020 trial(ex2)/St George Girls 2020 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Hunters_Hill": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2020 trial(ex2)/Hunters Hill 2020 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Blacktown_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2020 trial(ex2)/Blacktown Boys 2020 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Manly": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2020 trial(ex2)/Manly 2020 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2020 trial(ex2)/Sydney Boys 2020 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Ascham": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2020 trial(ex2)/Ascham 2020 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Tech": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2020 trial(ex2)/Sydney Tech 2020 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Fort_St": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2020 trial(ex2)/Fort St 2020 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Caringbah": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2020 trial(ex2)/Caringbah 2020 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Girraween": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2020 trial(ex2)/Girraween 2020 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2020 trial(ex2)/Sydney Girls 2020 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Barker": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2020 trial(ex2)/Barker 2020 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Grammar": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2020 trial(ex2)/Sydney Grammar 2020 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Killara": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2020 trial(ex2)/Killara 2020 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Hurlstone": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2020 trial(ex2)/Hurlstone 2020 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Normanhurst_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2020 trial(ex2)/Normanhurst Boys 2020 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Gosford": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2020 trial(ex2)/Gosford 2020 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Cranbrook": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2020 trial(ex2)/Cranbrook 2020 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "James_Ruse": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2020 trial(ex2)/James Ruse 2020 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "North_Sydney_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2020 trial(ex2)/North Sydney Boys 2020 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      }
+    },
+    "2021": {
+      "North_Sydney_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2021 trial(ex2)/North Sydney Boys 2021 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Cranbrook": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2021 trial(ex2)/Cranbrook 2021 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Normanhurst_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2021 trial(ex2)/Normanhurst Boys 2021 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Hurlstone": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2021 trial(ex2)/Hurlstone 2021 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Killara": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2021 trial(ex2)/Killara 2021 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2021 trial(ex2)/Sydney Girls 2021 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Grammar": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2021 trial(ex2)/Sydney Grammar 2021 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Girraween": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2021 trial(ex2)/Girraween 2021 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Caringbah": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2021 trial(ex2)/Caringbah 2021 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Fort_St": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2021 trial(ex2)/Fort St 2021 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Tech": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2021 trial(ex2)/Sydney Tech 2021 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Abbotsleigh": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2021 trial(ex2)/Abbotsleigh 2021 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Ascham": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2021 trial(ex2)/Ascham 2021 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Manly": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2021 trial(ex2)/Manly 2021 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "St_George_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2021 trial(ex2)/St George Girls 2021 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Knox": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2021 trial(ex2)/Knox 2021 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      }
+    },
+    "2022": {
+      "North_Sydney_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2022 trial(ex2)/North Sydney Girls 2022 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Baulkham_Hills": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2022 trial(ex2)/Baulkham Hills 2022 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Knox": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2022 trial(ex2)/Knox 2022 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "St_George_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2022 trial(ex2)/St George Girls 2022 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Blacktown_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2022 trial(ex2)/Blacktown Boys 2022 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Manly": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2022 trial(ex2)/Manly 2022 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2022 trial(ex2)/Sydney Boys 2022 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Ascham": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2022 trial(ex2)/Ascham 2022 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Hornsby_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2022 trial(ex2)/Hornsby Girls 2022 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Killara": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2022 trial(ex2)/Killara 2022 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Penrith": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2022 trial(ex2)/Penrith 2022 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Kinross_Wolaroi": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2022 trial(ex2)/Kinross Wolaroi 2022 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Hurlstone": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2022 trial(ex2)/Hurlstone 2022 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Normanhurst_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2022 trial(ex2)/Normanhurst Boys 2022 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Gosford": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2022 trial(ex2)/Gosford 2022 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "James_Ruse": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2022 trial(ex2)/James Ruse 2022 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "North_Sydney_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2022 trial(ex2)/North Sydney Boys 2022 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Tech": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2022 trial(ex2)/Sydney Tech 2022 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Shore": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2022 trial(ex2)/Shore 2022 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Fort_St": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2022 trial(ex2)/Fort St 2022 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Caringbah": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2022 trial(ex2)/Caringbah 2022 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Girraween": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2022 trial(ex2)/Girraween 2022 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Grammar": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2022 trial(ex2)/Sydney Grammar 2022 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2022 trial(ex2)/Sydney Girls 2022 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      }
+    },
+    "2023": {
+      "Sydney_Grammar": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/Sydney Grammar 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/Sydney Girls 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Girraween": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/Girraween 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Caringbah": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/Caringbah 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Fort_St": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/Fort St 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Tech": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/Sydney Tech 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "James_Ruse": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/James Ruse 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Cheltenham_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/Cheltenham Girls 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "North_Sydney_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/North Sydney Boys 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "(DO_NOT_DO_NO_ANSWER)!!!!_Cranbrook": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/(DO NOT DO NO ANSWER)!!!! Cranbrook 2023 4U Trials.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Gosford": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/Gosford 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Normanhurst_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/Normanhurst Boys 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Hurlstone": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/Hurlstone 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Glenwood": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/Glenwood 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Penrith": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/Penrith 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Hornsby_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/Hornsby Girls 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Killara": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/Killara 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Ascham": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/Ascham 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/Sydney Boys 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Manly": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/Manly 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Hunters_Hill": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/Hunters Hill 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Blacktown_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/Blacktown Boys 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Knox": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/Knox 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "St_George_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/St George Girls 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "(DO_NOT_DO_NO_ANSWER)!!!!_Kinross_Wolaroi": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/(DO NOT DO NO ANSWER)!!!! Kinross Wolaroi 2023 4U Trials.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Baulkham_Hills": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/Baulkham Hills 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "North_Sydney_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/North Sydney Girls 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Abbotsleigh": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/Abbotsleigh 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Moriah": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2023 trial(ex2)/Moriah 2023 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      }
+    },
+    "2024": {
+      "Sydney_Tech": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2024 trial(ex2)/Sydney Tech 2024 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Fort_St": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2024 trial(ex2)/Fort St 2024 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Caringbah": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2024 trial(ex2)/Caringbah 2024 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Girraween": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2024 trial(ex2)/Girraween 2024 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2024 trial(ex2)/Sydney Girls 2024 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Grammar": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2024 trial(ex2)/Sydney Grammar 2024 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Killara": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2024 trial(ex2)/Killara 2024 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Hornsby_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2024 trial(ex2)/Hornsby Girls 2024 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Penrith": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2024 trial(ex2)/Penrith 2024 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Normanhurst_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2024 trial(ex2)/Normanhurst Boys 2024 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Hurlstone": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2024 trial(ex2)/Hurlstone 2024 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "North_Sydney_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2024 trial(ex2)/North Sydney Boys 2024 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "James_Ruse": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2024 trial(ex2)/James Ruse 2024 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "North_Sydney_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2024 trial(ex2)/North Sydney Girls 2024 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Baulkham_Hills": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2024 trial(ex2)/Baulkham Hills 2024 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "St_George_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2024 trial(ex2)/St George Girls 2024 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Blacktown_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2024 trial(ex2)/Blacktown Boys 2024 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Hunters_Hill": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2024 trial(ex2)/Hunters Hill 2024 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Manly": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2024 trial(ex2)/Manly 2024 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2024 trial(ex2)/Sydney Boys 2024 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Ascham": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2024 trial(ex2)/Ascham 2024 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      }
+    },
+    "2025": {
+      "Hills_Grammar": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/Hills Grammar 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Abbotsleigh": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/Abbotsleigh 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Pymble": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/Pymble 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Ascham": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/Ascham 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/Sydney Boys 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Manly": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/Manly 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Merewether": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/Merewether 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "St_George_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/St George Girls 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Baulkham_Hills": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/Baulkham Hills 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "North_Sydney_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/North Sydney Girls 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "North_Sydney_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/North Sydney Boys 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Cheltenham_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/Cheltenham Girls 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "James_Ruse": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/James Ruse 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Gosford": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/Gosford 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Hurlstone": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/Hurlstone 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Normanhurst_Boys": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/Normanhurst Boys 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Kinross_Wolaroi": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/Kinross Wolaroi 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Penrith": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/Penrith 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Killara": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/Killara 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Hornsby_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/Hornsby Girls 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Riverview": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/Riverview 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Girls": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/Sydney Girls 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Trinity_Grammar": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/Trinity Grammar 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Barker": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/Barker 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Grammar": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/Sydney Grammar 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Girraween": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/Girraween 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Caringbah": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/Caringbah 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Fort_St": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/Fort St 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      },
+      "Sydney_Tech": {
+        "pdf_path": "/Users/matthew/Desktop/shared/trial paper/trial(ex2)/2025 trial(ex2)/Sydney Tech 2025 4U Trials & Solutions.pdf",
+        "status": "pending",
+        "feedback": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+Question 15 Solutions (continued)
+(a) (ii) Method 1 (continued)
+dy
+=(50+usinq)e-0.2t -50
+dt
+t = 0, y = 0
+ó y ó t
+\ dY = (50+usinq)e-0.2T -50dT
+ô ô
+õ õ
+0 0
+\y-0=é-5(50+usinq)e-0.2T -50Tù t
+ë û
+0
+\y =-5(50+usinq)e-0.2t -50t-é-5(50+usinq)-0ù
+ë û
+\y =-5(50+usinq)e-0.2t -50t+5(50+usinq)
+Method 2: Same start as Method 1
+ó 1 1ó
+\ô dv=-
+ô
+dt
+õ 50+v 5õ
+1
+\ln(50+v)=- t+C [t =0,v=50+usinq]
+5
+\C =ln(50+v)
+1
+\ln(50+v)-ln(50+usinq)=- t
+5
+æ 50+v ö
+\ln =-0.2t
+ç ÷
+è50+usinqø
+50+v
+\ =e-0.2t
+50+usinq
+\50+v=(50+usinq)e-0.2t
+\v=(50+usinq)e-0.2t -50

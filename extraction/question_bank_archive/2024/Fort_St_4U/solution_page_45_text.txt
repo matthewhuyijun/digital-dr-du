@@ -1,0 +1,13 @@
+lOMoARcPSD|44008116
+1 ⌠ 3 lnx
+(b) (i) Use the substitution u = to show that  dx=0. 2
+x ⌡1 1+x2
+3
+Marker’s Feedback:
+Between 40% to 50% of students correctly
+answered the question, achieving full
+marks.
+Students struggled to use properties of
+definite integrals.
+-29-
+Downloaded by matthew hu (matthewhuyijun@gmail.com)

@@ -1,0 +1,83 @@
+Questions 1 – 10 (continued)
+Sample solution
+9. Let q=1− p be the probability of failure. n−2r
+q
+For this quantity to be independent of n and r, the value of  
+ p
+P(X =r) nC prqn−r should be constant regardless of the choice of n and r. This occurs if
+= r
+P(X =n−r) nC
+n−r
+pn−rqr
+either
+q
+=0 or
+q
+=1.
+p p
+qn−2r
+=
+pn−2r
+If
+q
+=0, then q=0 and p=1, but 0< p<1, so
+q
+≠0.
+n−2r p p
+q
+= 
+ p Therefore q =1, implying p=q. Since p+q=1, then p=q= 1 .
+p 2
+10. By the geometry of vector projections, if a=−b, then proj b=b and proj a=a. Similarly, if a is parallel to b, then
+a b
+       
+proj b=b and proj a=a. The projection of a vector onto another vector that is parallel to it will result in the original
+a b
+   
+vector.
+If a = b , there is no guarantee that proj a=proj b. One instance for when proj a=proj b is the trivial case where
+b a b a
+     
+a=b. Another instance is if a is perpendicular to b. In this instance, proj b=0 and proj a=0, making
+a b
+       
+proj b=proj a.
+a b
+ 
+In fact, whenever a is perpendicular to b, proj b=0 and proj a=0, the lengths of a and b are irrelevant.
+a b
+       
+Algebraically,
+proj b=proj a
+a b
+ 
+b⋅a a⋅b
+   a=  b
+a⋅a b⋅b
+   
+Trivial if a=b. Otherwise, suppose a is parallel to b, then a=kb for some constant k.
+     
+proj b=proj a
+a b
+ 
+b⋅a a⋅b
+   a=  b
+a⋅a b⋅b
+   
+ b⋅kb  kb⋅b
+   kb=  b
+kb⋅kb   b⋅b 
+   
+1b⋅b b⋅b
+ kb=k b
+kb⋅b  b⋅b
+   
+1=k
+That is, a=b, once again resulting in the trivial case.
+ 
+b⋅a a⋅b b⋅a a⋅b
+If a is not parallel to b, then    a=  b only if   =   =0, i.e. a⋅b=0, meaning that a is
+  a⋅a b⋅b a⋅a b⋅b   
+       
+perpendicular to b.
+

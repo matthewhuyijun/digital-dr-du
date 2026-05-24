@@ -1,0 +1,55 @@
+Cc. Il. If the particle is initially at the origin, find the first time that the particle’s speed 4
+is half its maximum speed.
+Solution Comment(s)
+Since a = —n*x, the particle is undergoing simple Alternatively, since v? =n?(A* — x?) is a concave
+
+harmonic motion.
+
+As the particle is initially at the origin, its equation of
+motion can be modelled by x = Asinnt.
+
+Differentiating to find the velocity:
+x = Ancosnt
+
+The amplitude of X is An, which is the maximum
+velocity, so:
+
+An
+= = Ancosnt
+2
+ral
+cosnt = 5 ;
+1
+nt = 3+ 2kn nt = + 2ke
+
+The first time that the particle’s velocity is half of its
+maximum velocity occurs in the first quadrant of the
+first revolution, so:
+
+t= 42k
+nm=3 us
+k=0
+ni =3
+t=
+~ 3n
+
+down parabola translated up by n?A? units, its vertex
+
+is at (0,n?A?).
+
+Solving v? = n?A? then gives the maximum velocity
+v = An, as v = —An gives the minimum velocity.
+
+The solution then proceeds as shown previously.
+
+Although a fair portion of students received full
+marks, they tended to waste time by taking
+convoluted approaches.
+
+Common error(s):
+
+e Finding an expression for the displacement
+instead of time.
+
+End of Question 13 Solutions
+

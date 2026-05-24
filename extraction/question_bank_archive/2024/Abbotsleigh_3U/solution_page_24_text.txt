@@ -1,0 +1,55 @@
+(d)
+Let √6sin𝑥𝑥 + √2cos𝑥𝑥 = 𝑅𝑅sin(𝑥𝑥 + α)
+√2 1 2 2
+Then tan α = = and 𝑅𝑅2 = �√6� + �√2� = 8
+√6 √3
+1
+α = arctan� � and 𝑅𝑅2 = 2+6 = 8
+√3
+π
+α = and 𝑅𝑅 = √8
+6
+√6sin𝑥𝑥 +√2cos𝑥𝑥 = √8 sin �𝑥𝑥 +
+π
+� 
+6
+3
+√6sin𝑥𝑥 +√2cos𝑥𝑥 = 2
+π
+∴ √8 sin �𝑥𝑥 + � = 2
+6
+π 2 2 1
+sin �𝑥𝑥 + � = = =
+6 √8 2√2 √2
+π π 3π 9π 11π
+𝑥𝑥 + = , , , ….. 
+6 4 4 4 4
+π π 3π π 9π π 11π π
+𝑥𝑥 = − , − , − , − ….
+4 6 4 6 4 6 4 6
+π 7π 25π 31π
+𝑥𝑥 = , , , ….
+12 12 12 12
+For required domain of 0 ≤ 𝑥𝑥 ≤ 2π
+π 7π
+𝑥𝑥 = , 
+12 12
+(e) Show that 9𝑛𝑛 − 4𝑛𝑛 is divisible by 5 for 𝑛𝑛 ≥ 1
+Show that it is true for 𝑛𝑛 = 1
+91 − 41 = 9 − 4 = 5 = 5 × 1
+∴ true for 𝑛𝑛 = 1 
+Assume that it is true for 𝑛𝑛 = 𝑘𝑘
+i.e.that 9𝑘𝑘 − 4𝑘𝑘 = 5𝑝𝑝 where 𝑝𝑝 is an integer
+3
+Show that it is true for 𝑛𝑛 = 𝑘𝑘 + 1
+i.e.that 9𝑘𝑘+1 − 4𝑘𝑘+1 = 5𝑞𝑞 where 𝑞𝑞 is an integer
+LHS = 9𝑘𝑘+1 − 4𝑘𝑘+1
+= 9 × 9𝑘𝑘 − 4 × 4𝑘𝑘
+= 9 × 9𝑘𝑘 − 4 × 4𝑘𝑘 − 5 × 4𝑘𝑘 + 5 × 4𝑘𝑘
+= 9 × 9𝑘𝑘 − 9 × 4𝑘𝑘 + 5 × 4𝑘𝑘
+= 9(9𝑘𝑘 − 4𝑘𝑘) + 5 × 4𝑘𝑘 using assumption 
+= 9 × 5𝑝𝑝 + 5 × 4𝑘𝑘
+= 5(9𝑝𝑝 + 4𝑘𝑘)
+= 5𝑞𝑞 since 9𝑝𝑝 + 4𝑘𝑘 is an integer,as 𝑝𝑝 and 𝑘𝑘 are integers 
+∴ if true for 𝑛𝑛 = 𝑘𝑘, it is also true for 𝑛𝑛 = 𝑘𝑘 + 1
+But true for 𝑛𝑛 = 1, so by induction is true for all integers 𝑛𝑛 ≥ 1

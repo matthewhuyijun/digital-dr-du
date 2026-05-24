@@ -1,0 +1,47 @@
+NorthSydneyBoysHighSchool Year12MathematicsExtension2
+Question13. (15marks)UsetheQuestion13WritingBooklet
+(a) (i) ifk isanintegerwherek≥3and(k−1)(k+1)<k2,showthat
+1 1
+> 1
+(k−1)k(k+1) k3
+1 1 1 1 n 1
+(ii) GiventhatS = + + +...+ =∑ ,usepartialfractionsfrompreviouspart
+n
+33 43 53 n3 k3
+3
+1
+orotherwisetoprovethatS n < . 3
+12
+1 1
+(b) Let pandqbepositiverealnumberswith + =1. Provethat
+p q
+(i)
+1 1 1 1
+≤ + ≤
+2
+3 p(p+1) q(q+1) 2
+(ii)
+1 1
++ ≥1
+2
+p(p−1) q(q−1)
+(c) Anobjectismovingonahorizontalplaneandatpositionx metresfromtheoriginithasaccel-
+(cid:16) 64(cid:17)
+eration (x¨ m s−2) given by x¨=0.01 x+ . Initially the object is 4 metres to the left of the
+x√3
+3
+originandmovingtotheleftataspeedof ms−1.
+5
+(i) Ifthevelocityoftheobjectisvms−1,showthat
+(cid:16)x4−64(cid:17)
+v2 =0.01 . 2
+x2
+(ii) Explainwhythevelocityoftheobjectatapositionx metresfromtheoriginisgivenby
+√
+x4−64
+v= . 1
+10x
+(iii) Find,correcttothenearestsecond,thetimetoreachaposition50metrestotheleftofthe
+origin.
+4
+AssessmentTask3 Page6 Term22024

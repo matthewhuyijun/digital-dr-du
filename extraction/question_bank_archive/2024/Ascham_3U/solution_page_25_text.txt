@@ -1,0 +1,17 @@
+case in Someone other than A o C is an umpire 7
+Place A i a team 1
+Place C in other team 1
+Place 3 A's
+remaining in team
+Place last 3
+Total no of ways 74 3
+Total number of 210
+ways
+Alternate method Without restriction
+4 4
+2
+AmeliaandChloe team 22
+o same Cy
+Total number of 9cg 5C C2 Cy
+ways
+31 105 210 as above

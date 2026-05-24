@@ -1,0 +1,37 @@
+Question 13 (18 marks) Start a new page.
+(a) Let 𝐴𝐵𝐶 be a triangle and let 𝑀 be the midpoint of 𝐵𝐶. Squares 𝐴𝐵𝑃𝑄 and 𝐴𝐶𝑅𝑆 are erected 3
+on sides 𝐴𝐵 and 𝐴𝐶 as shown in the diagram below. Prove, using vector methods, that (cid:3627)𝑄(cid:4652)(cid:4652)(cid:4652)(cid:4652)(cid:4652)𝑆⃗(cid:3627)=
+2(cid:3627)(cid:4652)𝐴(cid:4652)(cid:4652)(cid:4652)𝑀(cid:4652)(cid:4652)⃗(cid:3627).
+Q
+, ""-. ----------=>Is
+A
+p
+R
+B
+M
+C
+1 1
+(b) Consider the two perpendicular vectors 𝑢̰ = (cid:3437)2(cid:3441) and 𝑣̰ = (cid:3437)−2(cid:3441).
+3 1
+(i) Find the unit vectors 𝑢(cid:3548)̰ and 𝑣(cid:3548)̰. 2
+(ii) Find a unit vector 𝑤(cid:3549)̰ that is perpendicular to both 𝑢̰ and 𝑣̰. 2
+(iii) Let the vector 𝑥̰ = 𝑎𝑢(cid:3548)̰ +𝑏𝑣(cid:3548)̰ +𝑐𝑤(cid:3549)̰ where 𝑎,𝑏,𝑐 are scalar constants. If |𝑥̰| = 1, 2
+prove that 𝑎(cid:2870)+𝑏(cid:2870) +𝑐(cid:2870) = 1.
+2
+(iv) Let 𝛼,𝛽 and 𝛾 be the measure of the angles between 𝑢(cid:3548)̰ and 𝑥̰, 𝑣(cid:3548)̰ and 𝑥̰, 𝑤(cid:3549)̰ and 𝑥̰
+respectively. Prove that cos𝛼+cos𝛽+cos𝛾 = 𝑎+𝑏+𝑐.
+(c) (i) Given 𝜔 is a non-real root of 𝑥(cid:2871) −1 = 0, show that 𝜔 is also a root of 𝑥(cid:2870) +𝑥 +1 = 0. 1
+(ii) Hence prove by contradiction that (𝑥+1)(cid:2870)(cid:3041) +𝑥(cid:2870)(cid:3041) +1 is not divisible by
+2
+(𝑥(cid:2870) +𝑥+1) if 𝑛 is divisible by 3, where 𝑥 is non-real.
+(d) Prove by mathematical induction that 4
+2𝑛−1
+1 sin(cid:4672) 2 (cid:4673)𝜃
++cos𝜃+cos2𝜃+⋯+cos(𝑛−1)𝜃 =
+2 𝜃
+2sin
+2
+for all 𝑛 ≥ 2,𝑛 ∈ ℤ and 𝜃 ≠ 2𝑘𝜋 for all 𝑘 ∈ ℤ.
+8
+© State of New South Wales (Department of Education), James Ruse Agricultural High School, 2024. This material may be
+used for non-commercial, educational purposes only.

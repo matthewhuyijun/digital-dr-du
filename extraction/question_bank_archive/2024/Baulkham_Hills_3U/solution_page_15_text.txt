@@ -1,0 +1,33 @@
+Question 12
+Sample solution Suggested marking criteria
+(a) (i) ( )2 • 1 – correct solution
+Initial speed= 30 3 +152
+= 2700+225
+= 2925
+=54 m/s (nearest m/s)
+(ii)  15  • 1 – correct solution
+angle of projection=tan−1  
+30 3
+=16° (nearest degree)
+(iii) v(t)= ( 30 3 ) i+(15−9.8t) j • 2 – correct solution
+   • 1 – correctly finds either the
+r(t)= ( 30 3t ) i+ ( 15t−4.9t2) j+c horizontal or the vertical
+    component of the
+position vector
+r(0)=50j, therefore c=50j:
+   
+r(t)= ( 30 3t ) i+ ( 50+15t−4.9t2) j
+  
+(iv) Greatest height occurs when y(t)=0: • 2 – correct solution
+• 1 – correctly finds the time
+15−9.8t =0
+when greatest height is
+9.8t =15 achieved
+t =1.53 s (2 d.p.)
+y(1.53)=50+15×1.53−4.9×1.532
+=61.48 m (2 d.p.)
+(v) y=0 when 50+15t−4.9t2 =0: • 1 – correct solution
+−15± 152−4×(−4.9)×50
+t =
+2×(−4.9)
+=5.07 s (2 d.p.)

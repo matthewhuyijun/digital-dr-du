@@ -1,0 +1,45 @@
+BBHS 2024 HSC Mathematics Extension 2 Trial Examination BBHS 2024 HSC Mathematics Extension 2 Trial Examination
+Section II Question 12 (15 marks) Use the Question 12 Writing Booklet.
+90 Marks
+(a) A particle moves in simple harmonic motion described by the equation 2
+Attempt Questions 11–16
+(cid:1876)(cid:4663) =(cid:3398)36((cid:1876)+8). Find the period and the central point of motion.
+Allow about 2 hours and 45 minutes for this section
+Answer each question on a SEPARATE writing booklet. Extra writing booklets are available.
+In Questions 11–16, your responses should include relevant mathematical reasoning and/or
+(b) Given that vectors (cid:1853)=2(cid:1861)+(cid:1865)(cid:1862)(cid:3398)3(cid:1863) and (cid:1854)=(cid:1865)(cid:2870)(cid:1861)(cid:3398)(cid:1862)+(cid:1863) are 2
+calculations.
+~ ~ ~ ~ ~ ~ ~ ~
+perpendicular to each other. Find the values of (cid:1865).
+Question 11 (15 marks) Use the Question 11 Writing Booklet.
+(a) The complex numbers (cid:1878)=2(cid:1857) (cid:3284) (cid:3120) (cid:3343) and (cid:1875)=3(cid:1857) (cid:3121) (cid:3122) (cid:3284)(cid:3343) are given. 2
+(c) Consider the statement:
+Find the value of (cid:1878)(cid:1875)(cid:2871), give the answer in the form (cid:1870)(cid:1857)(cid:3036)(cid:3087).
+(cid:1482)(cid:1876)(cid:1488)(cid:1337), ((cid:1876)>1)(cid:1436)((cid:1876)<(cid:1876)(cid:2870))
+(i) Write the contrapositive. 1
+(cid:2024) (cid:2024) (ii) Write the negation. 1
+(b) Find the quadratic equation with the roots (cid:958)5cis(cid:4672) (cid:4673),(cid:958)5cis(cid:4672)(cid:3398) (cid:4673). 2
+6 6
+(c) Find a vector equation of the line through the point (cid:1827)((cid:3398)4,3,(cid:3398)1) and 2 (d) The acceleration, (cid:1853) ms(cid:2879)(cid:2870), of a particle moving in a straight line given by 3
+(cid:1828)((cid:3398)9,7,5).
+(cid:1874)
+(cid:1853)= , where (cid:1874) is the velocity of the particle in m/s at time (cid:1872) seconds.
+log (cid:1874)
+(cid:3032)
+The initial velocity of the particle was 5 ms(cid:2879)(cid:2869). Find the velocity of the
+particle in terms of (cid:1872).
+(d) Evaluate
+(cid:2869) (cid:1857)(cid:3051)
+(i) (cid:3505) (cid:1856)(cid:1876) 2
+(cid:2868) (cid:1857)(cid:2870)(cid:3051)+9 (cid:2016) (cid:1856)(cid:2016)
+(e) Using the substitution (cid:1872)=tan to find (cid:3505) 3
+2 2+2sin(cid:2016)+2cos(cid:2016)
+(cid:2870) 6(cid:1876)(cid:3398)4
+(ii) (cid:3505) (cid:1856)(cid:1876) 4
+((cid:1876)+1)(3(cid:1876)(cid:2870)+2)
+(cid:2868)
+(cid:2873) 10(cid:3398)(cid:1876)
+(iii) (cid:3505) (cid:3496) (cid:1856)(cid:1876) 3 (f) Use the method of proof by contradiction to prove that the cube root of any 3
+(cid:2868) 10+(cid:1876) prime numbers (cid:1868), where (cid:1868)(cid:3410)2, is irrational.
+End of Questions 11 End of Questions 12
+-7- -8-

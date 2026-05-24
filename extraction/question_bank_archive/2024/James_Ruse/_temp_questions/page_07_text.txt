@@ -1,0 +1,26 @@
+Question 12 (18 marks) Start a new page.
+(a) On an Argand diagram, sketch the region representing the set of all 𝑧 satisfying 2 < |𝑧| ≤ 4 3
+(cid:3095) (cid:3095)
+and ≤ arg(𝑧) < , showing the coordinates of any vertices.
+(cid:2874) (cid:2871)
+(b) If 𝑎̰,𝑏̰ and 𝑐̰ are unit vectors such that 𝑎̰ +𝑏̰ +𝑐̰ = 0̰, find the value of 𝑎̰ ∙𝑏̰ +𝑏̰ ∙𝑐̰ +𝑐̰ ∙𝑎̰. 2
+(c) A sphere 𝒮 , with centre 𝐶(2,2,2) passes through the point 𝐴(4,4,4).
+(cid:2869)
+(i) Find the Cartesian equation of 𝒮 . 2
+(cid:2869)
+(ii) A second sphere 𝒮 has equation (𝑥−2)(cid:2870)+(𝑦−2)(cid:2870)+(𝑧−5)(cid:2870) = 1. Find the 2
+(cid:2870)
+equation of the circle in which 𝒮 and 𝒮 intersect.
+(cid:2869) (cid:2870)
+(d) (i) Show that 𝑎(cid:2870) +𝑏(cid:2870) ≥ 2𝑎𝑏. 1
+(ii) Hence or otherwise, show that for all positive numbers 𝑎,𝑏 and 𝑐, 2
+2(𝑎(cid:2871)+𝑏(cid:2871)+𝑐(cid:2871)) ≥ 𝑎𝑏(𝑎+𝑏)+𝑏𝑐(𝑏+𝑐)+𝑐𝑎(𝑐+𝑎)
+(e) Suppose a particle is moving horizontally, measured by a coordinate system. Initially, the
+particle is at the origin 𝑂 and moving with velocity 2 ms(cid:2879)(cid:2869). The acceleration of the particle is
+given by 𝑥̈ = 𝑥−2 where 𝑥 is its displacement in metres at time 𝑡, measured in seconds.
+(i) Show that the velocity of the particle is given by 𝑥̇(cid:2870) = (𝑥−2)(cid:2870). 2
+(ii) Explain why 0 ≤ 𝑥 < 2 for all 𝑡 ∈ [0,∞) and hence show that 𝑥̇ = 2−𝑥. 2
+(iii) Find an expression for 𝑥 as a function of 𝑡. 2
+7
+© State of New South Wales (Department of Education), James Ruse Agricultural High School, 2024. This material may be
+used for non-commercial, educational purposes only.

@@ -1,0 +1,17 @@
+Queston 11 (continued)
+(d) In a particular racing car, the probability that the brake pads will need replacing during a
+race is 0.2. The car competes in a 12 race series.
+(i) What is the probability that the pads will need to be replaced on exactly 3 occasions? 1
+Give your answer correct to 2 decimal places.
+(ii) What is the probability that the pads will need to be replaced on 3 occasions at most? 2
+Give your answer correct to 2 decimal places.
+3
+⌠2 dx
+(e) Evaluate . 2
+
+⌡ 9−4x2
+0
+(f) What is the minimum number of students required in a class to ensure that three of them 1
+are born in the same month?
+End of Question 11
+- 9 -

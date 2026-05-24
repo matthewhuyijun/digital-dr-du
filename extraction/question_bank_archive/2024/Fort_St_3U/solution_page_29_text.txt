@@ -1,0 +1,11 @@
+Question 14 (11 marks) Use the Question 14 Writing Booklet
+(a) A particle P is moving along the x axis. At time t =0, it was at x=0. Its velocity 4
+et
+v ms−1 at a time t is given by v= .
+1+(et)2
+The graph below shows its velocity as a function of time.
+Given that the displacement of the particle when t =k seconds
+1
+is tan−1 metres, show that k =ln3.
+2
+17

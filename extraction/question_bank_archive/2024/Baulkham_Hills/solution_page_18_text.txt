@@ -1,0 +1,33 @@
+Solution Marks Comments
+QUESTION 13
+3 marks
+13 (a) (i)
+• Correct solution
+2 marks
+• Finds x as a
+function of t or
+equivalent merit
+1 mark
+• Finds an expression
+for t as a function of
+x or equivalent
+merit
+3
+13 (a) (ii) 2 marks
+Thus the particle is always moving to the right • Correct solution
+1 mark
+• Notes that v > 0
+2 • finds in terms of x
+or equivalent merit
+since x < k ,
+as and v are in opposite directions, the particle is slowing down.
+3 marks
+13 (b) (i)
+• Correct solution
+2 marks
+• Finds the primitive
+1 mark
+• Decomposes the
+integrand into
+partial fractions
+3

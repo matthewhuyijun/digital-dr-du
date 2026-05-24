@@ -1,0 +1,19 @@
+% ============================================================
+% Fort Street High School — 2024 Trial HSC Mathematics Extension 2
+% Question 04 (Section I — Multiple Choice)
+% Source: Fort Street 2024 Trial Paper (PDF, text-layer extraction)
+% Transcribed: 2026-05-24
+% ============================================================
+
+\textbf{Question 4} \hfill [1 mark]
+
+In which quadrant does the complex number
+$$2e^{-\frac{5\pi i}{12}} + 2e^{\frac{\pi i}{12}}$$
+lie?
+
+\begin{enumerate}[(A)]
+    \item I
+    \item II
+    \item III
+    \item IV
+\end{enumerate}

@@ -1,0 +1,91 @@
+Question 14
+Sample solution Suggested marking criteria
+(a) p+q 2+ p−q 2 (p+q)⋅(p+q)+(p−q)⋅(p−q) • 2 – correct solution
+    =         • 1 – correctly demonstrates
+p
+2+
+q
+2
+p
+2+
+q
+2
+the use of the identity
+   
+p⋅p+p⋅q +q⋅p +q⋅q+ p⋅p−p⋅q −q⋅p +q⋅q u 2 =u⋅u
+=                   
+p
+2+
+q
+2
+ 
+p
+2+
+q
+2+
+p
+2+
+q
+2
+=    
+p
+2+
+q
+2
+ 
+2
+(
+p
+2+
+q
+2)
+=  
+p
+2+
+q
+2
+ 
+=2
+Note: p±q 2 ≠ p 2±2 p q + q 2. Deduct 1 mark if students utilised this.
+     
+(b) (i) u=9− h • 2 – correct solution
+• 1 – uses the given
+h =9−u
+substitution to express
+h=(9−u)2
+the integrand in terms
+of u
+dh
+=−2(9−u)
+du
+dh
+−2(9−u)
+∫ =∫ du
+9− h u
+9
+=2∫1− du
+u
+=2 ( u−9ln u )+c
+1
+=2u−18ln u +c
+1
+( )
+=2 9− h −18ln 9− h +c , for some constant c
+1 1
+=18−2 h−18ln 9− h +c
+1
+=−18ln 9− h −2 h+c, where c=c +18 is a constant
+1
+(ii) Since these are growing tress, • 1 – correct answer
+dh
+>0
+dt
+( )
+t0.5 9− h
+>0
+18
+9− h >0
+h <9
+h<81
+From 9− h, h≥0.
+∴0≤h<81

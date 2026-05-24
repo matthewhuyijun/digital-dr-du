@@ -1,0 +1,16 @@
+BBHS 2024 HSC Mathematics Extension 1 Trial Examination
+Question 11 (continued)
+(e) A recent census found that of people used public transport.
+A sample of randomly 5s5el%ected Australians was surveyed.
+Let be the s6a0m0ple proportion of surveyed people who were born overseas.
+A no𝑝𝑝r̂mal distribution is to be used to approximate .
+𝑃𝑃(𝑝𝑝̂ ≤ 0.575)
+(i) Show that the variance of the random variable is 2
+33
+𝑝𝑝̂ .
+(ii) Use the standard normal distribution and the informa8ti0o0n0 o0n page 15
+to approximate , giving your answer correct to two 2
+decimal places.
+𝑃𝑃(𝑝𝑝̂ ≤ 0.575)
+End of Questions 11
+-9-

@@ -1,0 +1,6 @@
+Question 15 (11 marks) Use the Question 15 Writing Booklet
+(a) Consider the shaded region bounded by the line y =2x−1, the curve y =( x−2 )2 and 4
+the y-axis.
+Find the volume of the solid of revolution formed by
+rotating this region about the y-axis.
+20

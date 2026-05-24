@@ -1,0 +1,6 @@
+$P(x)$ is a polynomial of degree $4$ with real coefficients. Which one of the following statements must be false?
+
+A. $P(x) = 0$ has no real roots.
+B. $P(x) = 0$ has one (repeated root) and two non-real roots.
+C. $P(x) = 0$ has one real root and three non-real roots.
+D. $P(x) = 0$ has four real roots.

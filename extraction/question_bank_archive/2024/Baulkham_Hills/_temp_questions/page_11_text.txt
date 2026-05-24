@@ -1,0 +1,16 @@
+Question 15 (15 marks) Use the pages labelled Question 15 in the answer booklet
+(a) Using the substitution u = - x, or otherwise, evaluate . 3
+(b) A particle of mass m kg is dropped from rest in a medium where the resistance
+is mkv2 newtons where the speed of the particle is v m/s and the terminal
+velocity is W m/s.
+After t seconds, the particle has fallen x metres, and the acceleration due to
+gravity is g m/s2
+.
+(i) With the use of a force diagram, explain why . 2
+(ii) Show that 4
+(Note: you may use without proof)
+(c) (i) Prove that the cube root of any irrational number, is also an irrational 3
+number.
+(ii) Let . Given that is an irrational number, prove by induction 3
+that is an irrational number, for all positive integer values of n.
+- 11 -

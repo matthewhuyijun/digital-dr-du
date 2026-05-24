@@ -1,0 +1,38 @@
+Question 14 (15 marks) Use the Question 14 section of the writing booklet.
+2 2
+p+q + p−q
+(a) Given two non-zero vectors p and q, show that     =2. 2
+2 2
+  p + q
+ 
+⌠ dh
+(b) (i) Use the substitution u =9− h to show  =−18ln 9− h −2 h +c 2
+⌡9− h
+where c is a constant.
+A team of scientists is studying a species of growing trees. The rate of change in height
+of a tree of this species is modelled by the differential equation
+( )
+t0.5 9− h
+dh
+=
+dt 18
+where h is the height of the tree in metres and t is the time, measured in years, after the
+tree was planted.
+(ii) According to the model, what is the range in heights of trees of this species? 1
+(iii) One of these trees is one metre high when it was first planted. According to 3
+this model, calculate the time this tree would take to reach a height of
+16 metres, giving your answer correct to 3 significant figures.
+(c) A particular variety of rose bushes in a garden have been studied over a long period
+of time. Each rose bush grows roses, all in one of two colours, red or pink. It has been
+determined that each rose bush of this particular variety has a 15% chance of
+growing pink roses.
+(i) A selection of 10 such rose bushes are bought, find the probability that 1
+exactly 3 of these bushes will grow pink roses.
+(ii) Calculate the least number of rose bushes that need to be bought so that the 2
+the probability of at least one rose bush growing pink flowers exceeds 0.95.
+(iii) A new customer has bought 125 of this variety of rose bushes, using a 4
+normal approximation, determine the probability that the number of rose
+bushes that will grow pink flowers will be at least 20 but no more than 30.
+You may wish to use the z-table provided to answer this question.
+End of Paper
+– 10 –

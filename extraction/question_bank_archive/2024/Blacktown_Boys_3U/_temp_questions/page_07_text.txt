@@ -1,0 +1,36 @@
+BBHS 2024 HSC Mathematics Extension 1 Trial Examination
+Section II
+60 Marks
+Attempt Questions 11–14
+Allow about 1 hour and 45 minutes for this section
+Answer each question on a SEPARATE writing booklet. Extra writing booklets are available.
+In Questions 11–14, your responses should include relevant mathematical reasoning and/or
+calculations.
+Question 11 (15 marks) Use the Question 11 Writing Booklet.
+(a) For the vectors and , evaluate each of the following.
+(i)
+𝑢𝑢~ = 5~𝑖𝑖 +
+~
+𝑗𝑗 𝑣𝑣~ = 2~𝑖𝑖 −3
+~
+𝑗𝑗
+1
+(ii) 2𝑢𝑢~ − 3𝑣𝑣~ 1
+𝑢𝑢 ~ ∙𝑣𝑣~
+(b) The polynomial has roots and . Evaluate:
+3
+(i) 𝑃𝑃(𝑥𝑥) = 5𝑥𝑥 −2𝑥𝑥 +20 𝛼𝛼,𝛽𝛽 𝛾𝛾 1
+(ii) 𝛼𝛼𝛽𝛽𝛾𝛾 2
+2 2 2
+𝛼𝛼 +𝛽𝛽 +𝛾𝛾
+(c) Solve 3
+10𝑥𝑥
+≤ 3
+1+3𝑥𝑥
+(d) Show that 3
+−1 −1 2
+𝑑𝑑 sin (3𝑥𝑥) 3𝑥𝑥 −sin (3𝑥𝑥)√1−9𝑥𝑥
+� � = 2 2
+𝑑𝑑𝑥𝑥 3𝑥𝑥 3𝑥𝑥 √1−9𝑥𝑥
+Question 11 continues on next page
+-8-

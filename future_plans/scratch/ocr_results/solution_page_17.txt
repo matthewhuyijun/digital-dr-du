@@ -1,0 +1,51 @@
+The velocity vector of a 5 kg mass moving in the Cartesian plane is given by
+v(t) =3sin(2r)i + 4cos(2r) j,
+where the velocity components are measured in metres per second.
+
+During its motion, what is the magnitude of the maximum net force, in Newtons, acting on the
+mass?
+
+A. 30
+40
+50
+A 19
+D. = 70
+B 8
+a = 6cos 2t i — 8 sin 2r j Cc 86
+= = “ D 6
+
+|a| = 36 cos? 21 + 64 sin? 27
+= +f 36 + 28 sin? 2r
+
+“6 lal <8
+
+“ 30< |F| < 40
+
+The question should have had said “maximum net force” so option A was also marked right.
+
+A particle travelling in a straight line has velocity v m/s at time fs.
+Its acceleration is given by = =-0.05 ( p2— 5) ‘
+
+it
+Its velocity is 50 m/s initially and is reduced to 3 m/s.
+
+Which one of the following is an expression for the time taken in seconds
+for this to occur?
+
+3 50
+A. -0.05 f° v2—5dv B. ~0.05 f v2—Sdv
+
+3 A 3
+B 0
+Cc of La (>) of ba ‘ a
+. Vv Vv
+so v2-5 3 v5 D 25
+dv dv
+eG. 2L Se! =>
+7 0.05(v2-5) 3-20 a dt
+
+3 T 50
+.-20 f eu -fasr-nf 7
+25, 3 VAS
+
+so ¥~

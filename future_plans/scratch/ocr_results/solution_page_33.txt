@@ -1,0 +1,38 @@
+Q13 SOLUTIONS
+General feedback:
+
+15 Marks
+
+e Not enough cate was taken to secure the full mark in one mark problems.
+
+¢ On the flip side, responses to three and four mark problems were generally
+
+unnecessarily complicated.
+
+A. A particle moves in a straight line with acceleration a = —5Se”.
+
+v
+
+The particle is initially at the origin with velocity 2 m/s.
+
+I. Show that the particle comes to rest when t = Al -e ). 2
+Solution Comment(s)
+. dv Students generally performed well on this question.
+Since a=—:
+dt
+dv Se”
+—=-5e
+dt
+dt 1
+dv —5e
+The particle comes to rest at v = 0, so:
+1 if
+t==]| —-e-’dv
+; 2
+= glevk
+= —(e9 — e-2
+5 ( )
+=2(1—-e7?)
+
+5
+

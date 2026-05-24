@@ -1,0 +1,18 @@
+lOMoARcPSD|44008116
+(b) A particle of mass 1 kgis projected from the origin with initial speed V m/sat an angle αto
+the horizontal plane.
+The parametric equations of motion are given by
+x= −5x
+and
+y= −10−5y
+The position vector of the particle , at any time t seconds after the particle is projected , is
+ 
+r(t) and the velocity vector is v(t).
+ Ve−5t cosα 
+(i) Show that v(t)=  3
+(Vsinα+2)e−5t
+−2
+
+ 
+-20-
+Downloaded by matthew hu (matthewhuyijun@gmail.com)

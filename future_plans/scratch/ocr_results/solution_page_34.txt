@@ -1,0 +1,55 @@
+A Il. Show that the particle stops when x = Al -3e*). 3
+Solution Comment(s)
+. Vv . F . dx |
+Since a=v—: Trying to solve this problem using v = — is about as
+dx dt
+dv v efficient as trying to solve x? = 1 using the quadratic
+va—=—5e , °
+
+dx formula.
+dv —5Se”
+dx ° Given the setup, using a = ve instead is a much
+dv —5e” simpler approach.
+
+The particle stops at v = 0, so:
+
+1 0
+x =; —ve-’dv
+
+Using integration by parts:
+Vi=-e-”
+V=e”
+
+1
+= g(-2e* —[-e"]2)
+
+= $(-262 + (1-e7?))
+
+1
+= ga —3e-7)
+
+Ii. Describe the motion.
+
+Solution
+
+Comment(s)
+
+Since e” > 0,a < 0, so the acceleration of the
+particle is always decreasing.
+
+Furthermore, the initial velocity is positive, so it will
+move while slowing down in the positive direction
+until it reaches the maximum displacement found in
+Part II at the time found in Part I.
+
+After that, the particle will move in the negative
+direction while speeding up indefinitely.
+
+Common error(s):
+
+e Not mentioning the particle’s movement in
+the negative direction after reaching its
+maximum displacement.
+
+e Describing the motion as SHM.
+

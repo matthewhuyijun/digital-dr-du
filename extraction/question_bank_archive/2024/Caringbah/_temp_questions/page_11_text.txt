@@ -1,0 +1,13 @@
+Question 16 (15 marks) Use a SEPARATE writing booklet.
+(a) Find the greatest value of the moduli of the complex number z that satisfies the 2
+equation .
+(b) Find
+3
+(c) The diagram shows a circle of radius 1, with its centre on the y-axis, that is 5
+tangent to the parabola at two distinct points.
+The circle has centre for some value and therefore has equation
+. (Do NOT prove this.)
+By showing the x-values of the tangent points are , find the exact area
+between the circle and the parabola.
+Question 16 continues on page 12
+– 11 –

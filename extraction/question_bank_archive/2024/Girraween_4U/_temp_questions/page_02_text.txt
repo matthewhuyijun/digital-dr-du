@@ -1,0 +1,31 @@
+Section 1 (10 marks) Multiple choice
+Attempt Questions 1-10
+Allow about 15 minutes for this section
+Question 1
+The length oftl1e vector ( ~2) is
+ill
+(A) 4 units (B) units
+-J3o
+(C) 8 units (D) units
+Question 2
+(D (D
+A(
+The lines + ~1) and +AC:)
+(A) Are parallel. (B) Intersect with each other.
+(C) Are skew. (D) Are the same line.
+Question 3
+When written using mathematical symbols, the statement "For all positive integers n there
+=
+exists a real number x such that x3 n is written
+that x3 = n"
+(A) E n E R such that x3 = n (B) V n E z+ 3 x E R such that x3 = n
+= =
+(C) V x E z 3 n E R such that x3 n (D) E x E R such that x3 n
+Question 4
+The contrapositive of the statement "If a number is real, its square will be real" is:
+(A) If a number is NOT real its square won't be real.
+(B) If the square of a number is real, the number will be real.
+(C) If the square of a number is NOT real, the number is not real.
+(D) If a number is real, its square root will be real.
+Multiple choice continues on the following page
+Page2

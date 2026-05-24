@@ -1,0 +1,21 @@
+Ascham School Mathematics Extension 1 Trial 2020 Copyright.
+Question 12 (15 marks) Use the Question 12 Writing Booklet.
+dy 2x(cid:16)1
+(a) Find the particular solutions to the differential equation = given 3
+dx y2
+y= 3 3 when x =0.
+2(cid:83)
+(b) Solve 3cos3x(cid:16)4sin3x=5 for 0(cid:100) x(cid:100) . 3
+3
+(c) The area bounded by the line y= x(cid:16)1 and the curve y=4(x(cid:16)1)2is rotated about
+the x-axis.
+(i) Sketch the bounded area, noting any intercepts. 2
+(ii) Find the volume generated. 3
+(d) Given u =2i+3j and v=(cid:16)2i+4j,
+(i) Find proj v 2
+u
+(ii) Find w=v(cid:16) proj v 1
+u
+(iii) What is the angle between u and w? 1
+End of Question 12
+5

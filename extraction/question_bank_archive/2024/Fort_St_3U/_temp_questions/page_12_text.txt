@@ -1,0 +1,21 @@
+Question 15 (11 marks) Use the Question 15 Writing Booklet
+(a) Consider the shaded region bounded by the line y =2x−1, the curve y =(x−2)2 and 4
+the y-axis.
+Find the volume of the solid of revolution formed by rotating this region about the
+y-axis.
+π
+(b) (i) Show that the solution of cos3x−sin2x=0, for 0< x< is given by 3
+2
+5−1
+sinx= .
+4
+You may use the identity cos3x=4cos3 x−3cosx. DO NOT PROVE THIS.
+π
+(ii) Without a calculator, verify that x= is a solution tocos3x=sin2x. 1
+10
+(iii) Using the results obtained in parts (i) and (ii) prove that 3
+π π 5
+sin cos = .
+5 10 4
+END OF EXAMINATION
+14

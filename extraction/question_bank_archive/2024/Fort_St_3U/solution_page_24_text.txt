@@ -1,0 +1,12 @@
+(d) A cake tin cools such that its temperature T degrees, t minutes after it is removed 3
+from the oven is given by: T = R+ Ae−kt Where k, R and A are constants
+dT
+It is known that: =−k(T −R) Do NOT prove this.
+dt
+When removed from an oven the cake tin has a temperature of 180°C. If the cake
+tin takes one minute to cool to 150°Cand the room temperature is 20°C, find the
+time to the nearest minute it takes for the cake tin to cool to 80°C. (Assume that the cake tin
+cools at a rate proportional to the difference between the temperature of the cake tin and the
+temperature of the surrounding air.)
+End of Question 12
+12

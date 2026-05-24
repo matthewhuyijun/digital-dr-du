@@ -1,0 +1,18 @@
+lOMoARcPSD|44008116
+Question 16. (15 marks) Use a separate writing booklet.
+(a) In the diagram below, the complex numbers z , z , z ,
+A B C
+z and z correspond to
+D E
+the points A, B, C, D and E in the complex plane.
+AB is the side of a square and Dis the point of intersection
+of diagonals of this square.
+BCis the side of the larger square and E is the point of
+intersection of diagonals of this square.
+(i) Show that z = z +(z −z )i. 2
+B E C E
+Marker’s Feedback:
+Generally answered well. Students must have stated the property of diagonals of a square to justify the
+multiplication by i and to receive full marks.
+-41-
+Downloaded by matthew hu (matthewhuyijun@gmail.com)

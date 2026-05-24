@@ -1,0 +1,36 @@
+SectionI Multiple Choice Solutions
+
+1 P(x) is a polynomial of degree 4 with real coefficients.
+Which one of the following statements must be false? A 5
+A. P(x) =0 has no real roots. B 5
+Cc 109
+B. P(x) =0 has one (repeated root) and two non-real roots. D 0
+© P(x) = 0 has one real root and three non-real roots.
+Dz P(x) =0 has four real roots.
+Non-real roots must occur in conjugate pairs.
+2 The complex numbers z, iz, and z + iz, where z # 0, are plotted in an Argand diagram,
+forming the vertices of a triangle.
+What is the area of this triangle? A 0
+B 110
+2
+AL lel [el Cc F
+|z|? D 6
+2
+Cc zl?
+D. V3 ke?
+2
+zand iz are perpendicular and have lengths | z |.
+3 Which of the following is an antiderivative of a ?
+x In( 2x)
+1
+A. z log, ( log, 2x) A 17
+B 82
+log, (log, 2x) c 18
+D 2
+
+Cc. 2log, (tog, 2x)
+
+Dz log, (x log, 2x)
+
+(in 2x) =
+dx = iar

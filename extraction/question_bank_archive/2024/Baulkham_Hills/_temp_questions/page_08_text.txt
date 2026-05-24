@@ -1,0 +1,10 @@
+Question 12 (15 marks) Use the pages labelled Question 12 in the answer booklet
+(a) Consider the two lines in three dimensions given by
+(i) By equating components, show that these two lines never intersect. 2
+(ii) Explain why these lines are not parallel. 1
+(b) Solve the quadratic equation . 3
+(c) Find . 3
+(d) (i) Express the roots of in polar form. 2
+(ii) Find real numbers a and b such that 2
+(iii) Hence find the exact value of . 2
+- 8 -

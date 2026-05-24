@@ -1,0 +1,24 @@
+Section I
+10 marks
+Attempt Questions 1–10
+Allow about 15 minutes for this section.
+Use the multiple-choice answer sheet for Questions 1–10.
+1 P (x) is a polynomial of degree 4 with real coefficients.
+Which one of the following statements must be false?
+A. P (x) = 0 has no real roots.
+B. P (x) = 0 has one (repeated root) and two non-real roots.
+C. P (x) = 0 has one real root and three non-real roots.
+D. P (x) = 0 has four real roots.
+2 The complex numbers z, iz, and z + iz, where z ≠ 0, are plotted in an Argand diagram,
+forming the vertices of a triangle.
+What is the area of this triangle?
+A.
+B.
+C.
+D.
+3 Which of the following is an antiderivative of ?
+A.
+B.
+C.
+D.
+– 2 –

@@ -1,0 +1,32 @@
+NorthSydneyBoysHighSchool Year12MathematicsExtension2
+Question12. (15marks)UsetheQuestion12WritingBooklet
+(a) A complex number z is given by z = a+(a−3)i, where a is a positive real constant. It is
+1 1
+π
+giventhatargz =θ,where− <θ <0.
+1
+2
+(i) Find,leavingyouranswerintermsofθ,
+(α) arg(−2z 1 ), 1
+(β) arg(z 1 −2a). 2
+(ii) Another complex number z is given by z =1+3i. Without using a calculator, find the
+2 2
+rangeofvaluesofasuchthat
+|z z |2
+1 2
+≤10
+Im(z z )
+1 2
+4
+(b) Prove that a four-digit number is divisible by 11 if and only if the difference between the sum
+ofitsevendigitsandthesumofitsodddigitsisamultipleof11(includingzero).
+Hint: Divide1001by11.
+3
+(c) (i) Differentiatecot3x 1
+(ii) Differentiatecot5x 1
+(iii) Usingderivativesfrom(i)and(ii)findtheintegralof
+(cid:90) π
+2 cot6xdx 3
+π
+4
+AssessmentTask3 Page5 Term22024

@@ -1,0 +1,19 @@
+Question 13 continued
+   
+(c) OABCis trapezium with OA=3CB . OA=a and OC =c.
+ 
+E and F are midpoints of OB and CA respectively.
+O
+A
+F
+E
+C
+B
+ 1 1 
+(i) Show that OE = c+ a. 1
+2 3 
+
+(ii) Find EF . 3
+(iii) Hence, prove that CEFB is a parallelogram. 1
+End of Question 13
+11

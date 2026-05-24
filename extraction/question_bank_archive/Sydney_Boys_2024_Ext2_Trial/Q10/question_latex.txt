@@ -1,0 +1,6 @@
+Which of the following best represents the complex numbers $z$ for which $\operatorname{Arg}(z) = |z|$?
+
+A. ![Option A](Q10_choice_A.svg)
+B. ![Option B](Q10_choice_B.svg)
+C. ![Option C](Q10_choice_C.svg)
+D. ![Option D](Q10_choice_D.svg)

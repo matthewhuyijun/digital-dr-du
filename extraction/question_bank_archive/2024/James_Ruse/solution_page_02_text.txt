@@ -1,0 +1,34 @@
+Section I
+10 marks
+Attempt Questions 1-10.
+Allow approximately 15 minutes for this section.
+Write your answers on the multiple-choice answer sheet provided.
+1. A complex number 𝑧 is defined such that |𝑧−1+2𝑖| = 1. Which of the following is the maximum
+modulus of 𝑧?
+(A) 2√2
+(B) √5+1
+(C) √5
+(D) 2√2+1
+2. Which of the following is the magnitude of the vector cos𝜃𝑖̰+sin𝜃𝑗̰+tan𝜃𝑘̰,
+(cid:3095)
+where 0 < 𝜃 < ?
+(cid:2870)
+(A) 1
+(B) cosec𝜃
+(C) cot𝜃
+(D) sec𝜃
+3. Suppose John found a raven, and it was black. Which of the following must be false?
+(A) “There exist non-black ravens as well as black ravens.”
+(B) “There exist non-black ravens.”
+(C) “All ravens are black.”
+(D) None of the above.
+4. The points 𝐴, 𝐵 and 𝐶 are collinear where
+(cid:4652)𝑂(cid:4652)(cid:4652)(cid:4652)𝐴(cid:4652)⃗ = 𝑖̰+𝑗̰, (cid:4652)(cid:4652)𝑂(cid:4652)(cid:4652)(cid:4652)(cid:4652)𝐵(cid:4652)⃗ = 2𝑖̰−𝑗̰+𝑘̰, 𝑂(cid:4652)(cid:4652)(cid:4652)(cid:4652)𝐶(cid:4652)⃗ = 3𝑖̰+𝑎𝑗̰+𝑏𝑘̰
+Which of the following are the values of 𝑎 and 𝑏?
+(A) 𝑎 = −3, 𝑏 =−2
+(B) 𝑎 = 3, 𝑏 = −2
+(C) 𝑎 = −3, 𝑏 =2
+(D) 𝑎 = 3, 𝑏 = 2
+2
+© State of New South Wales (Department of Education), James Ruse Agricultural High School, 2024. This material may be
+used for non-commercial, educational purposes only.

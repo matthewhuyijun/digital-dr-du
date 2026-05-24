@@ -1,0 +1,33 @@
+Ascham School Mathematics Extension 1 Trial 2020 Copyright.
+x
+5 (cid:179) dx=
+1(cid:16)x2
+1
+A. sin(cid:16)1x+c B. (cid:16)xcos(cid:16)1x+c C. (cid:16) 1(cid:16)x2 +c D. (cid:16) 1(cid:16)x2 +c
+2
+6 Consider the rectangle below.
+A B
+D C
+Which of the following statements is false?
+A. AB+BC = AC B. AB(cid:16)BC = DB
+C. AB(cid:16)BC = BD D. AB(cid:120)BC =0
+7 A projectile has the equation of path y =(cid:16)3x2 +2x+4. How far will it have travelled
+horizontally before it returns to its original height?
+1 2
+A. unit B. unit C. 2 units D. 4 units
+3 3
+8 The coefficient of the fourth term in the expansion of
+(3x(cid:16)4)6
+is:
+A. 34560 B. -34560 C. 25920 D. -25920
+9 The graph of the function y =cos(cid:16)1(2x) is dilated horizontally by a dilation factor of 4
+and then translated vertically by 3 units. What is its new equation?
+(cid:167)2x (cid:183) (cid:167)2x(cid:183)
+A. y =cos(cid:16)1 +3 B. y =cos(cid:16)1 +3
+(cid:168) (cid:184) (cid:168) (cid:184)
+(cid:169) 4 (cid:185) (cid:169) 4 (cid:185)
+C. y =cos(cid:16)1(8x)+3 D. y =cos(cid:16)1(8x+3)
+10 5 boys and 5 girls are seated at a round table. In how many ways can this happen
+with Robert and Hannah sitting together?
+A. 725760 B. 362880 C. 80640 D. 40320
+3

@@ -1,0 +1,17 @@
+Question 14 (15 marks) Use a SEPARATE writing booklet.
+(a) A stationary object suspended in a vacuum is moved by two forces F and F 2
+A B
+where the magnitude of F is twice the magnitude of F .
+A B
+If the directions of F and F are respectively, calculate the
+A B
+direction in which the object moves. Give your answer in vector form.
+(b) Evaluate 3
+(c) It is given that the complex number lies on the unit circle in the Argand 2
+diagram and . Show that .
+(d) Use integration by parts to evaluate 3
+(e) (i) Show that for , 1
+(ii) By decomposing , show that for , 2
+(iii) Hence, or otherwise, show that for , 2
+End of Question 14
+– 9 –

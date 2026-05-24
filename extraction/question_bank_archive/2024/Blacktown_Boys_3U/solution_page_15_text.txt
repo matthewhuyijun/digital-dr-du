@@ -1,0 +1,22 @@
+Q9 D 1 Mark
+−1
+Take the graph where is positive and reflect it along the -axis. Then take the
+𝑦𝑦 =
+recip𝑓𝑓ro(|c𝑥𝑥a|l )of this graph, generating vertical asymptotes at , and -
+𝑥𝑥 𝑦𝑦
+intercept becomes . Then reflect the resulting graph along the -axis, and -
+𝑥𝑥 = ±1,±2 𝑦𝑦
+1
+intecept becomes .
+2 𝑥𝑥 𝑦𝑦
+1
+−2
+Q10 B 1 Mark
+�12𝑎𝑎~ �∙�3𝑏𝑏~ �
+proj�3 ~𝑏𝑏��12𝑎𝑎~ �= 2 �3𝑏𝑏~ �
+�3𝑏𝑏~ �
+12�𝑎𝑎~∙𝑏𝑏~ �
+proj�3 ~𝑏𝑏��12𝑎𝑎~ �= 2 �𝑏𝑏~ �
+�𝑏𝑏~ �
+proj�3 ~𝑏𝑏��12𝑎𝑎~ �= 12p roj� ~𝑏𝑏��𝑎𝑎~ �
+proj�3 ~𝑏𝑏��12𝑎𝑎~ �= 12 ~𝑐𝑐

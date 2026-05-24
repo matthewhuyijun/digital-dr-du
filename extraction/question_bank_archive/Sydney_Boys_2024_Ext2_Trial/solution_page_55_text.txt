@@ -1,0 +1,116 @@
+6 (a) Suppose f and g are real-valued continuous functions defined on [0, a]that
+6 (a) Suppose f and g are real-valued continuous functions defined on [0, a]that
+satisfy the conditions f(x)=f(a−x) and g(x)+g(a−x)=m where m is a real
+satisfy the conditions f(x)=f(a−x) and g(x)+g(a−x)=m where m is a real
+constant.
+constant.
+a m a
+Show that ∫ f(x)g(x)dx= ∫ f(x)dx. [4]
+Show that ∫0
+a
+f(x)g(x)dx=
+m2
+∫0
+a
+f(x)dx. [4]
+0 2 0
+p
+Hence, or otherwise, evaluate ∫ xsinxcos4 xdx. [4]
+p
+Hence, or otherwise, evaluate ∫0 xsinxcos4 xdx. [4]
+0
+(b) (cid:62)x(cid:64) is defined as the largest integer that is less than or equal to x.
+(b) (cid:62)x(cid:64) is defined as the largest integer that is less than or equal to x.
+(i) Evaluate (cid:170) 1(cid:186)+(cid:170) 2 (cid:186)+(cid:170) 3 (cid:186)+(cid:170) 4 (cid:186)+(cid:34)+(cid:170) 100 (cid:186). [2]
+(cid:172) (cid:188) (cid:172) (cid:188) (cid:172) (cid:188) (cid:172) (cid:188) (cid:172) (cid:188)
+(i) Evaluate (cid:170) 1(cid:186)+(cid:170) 2 (cid:186)+(cid:170) 3 (cid:186)+(cid:170) 4 (cid:186)+(cid:34)+(cid:170) 100 (cid:186). [2]
+(cid:172) (cid:188) (cid:172) (cid:188) (cid:172) (cid:188) (cid:172) (cid:188) (cid:172) (cid:188)
+(ii) (cid:41)ind (cid:170) 1(cid:186)+(cid:170) 2 (cid:186)+(cid:170) 3 (cid:186)+(cid:170) 4 (cid:186)+(cid:34)+ (cid:170) n2 −1 (cid:186) in terms of n. [4]
+(ii) (cid:41)ind (cid:170) (cid:172) 1(cid:186) (cid:188) +(cid:170) (cid:172) 2 (cid:186) (cid:188) +(cid:170) (cid:172) 3 (cid:186) (cid:188) +(cid:170) (cid:172) 4 (cid:186) (cid:188) +(cid:34)+ (cid:170)(cid:172) n2 −1 (cid:186)(cid:188) in terms of n. [4]
+(cid:172) (cid:188) (cid:172) (cid:188) (cid:172) (cid:188) (cid:172) (cid:188) (cid:172) (cid:188)
+n 1
+[ You may use (cid:166)k2 = n(n+1)(2n+1)]
+[ You may use (cid:166)
+n
+k2 =
+1(cid:25)
+n(n+1)(2n+1)]
+k=1
+(cid:25)
+(cid:54)(cid:82)(cid:79)(cid:88)(cid:87)i(cid:82)(cid:81) k=1
+(cid:54)(cid:82)(cid:79)(cid:88)(cid:87)i(cid:82)(cid:81)
+a a dy
+(a) ∫ f(x)g(x)dx=∫ f(a−x)(cid:170)m−g(a−x)(cid:186)dx (cid:47)et y =a−x, =−1
+(a) ∫0 a f(x)g(x)dx=∫0 a f(a−x)(cid:170) (cid:172) m−g(a−x)(cid:186) (cid:188) dx (cid:47)et y =a−x, d d y x =−1
+(cid:172) (cid:188)
+0 0 dx
+0
+=∫ f(y)(cid:170)m−g(y)(cid:186)(−1)dy
+0 (cid:172) (cid:188)
+=∫a f(y)(cid:170)m−g(y)(cid:186)(−1)dy
+(cid:172) (cid:188)
+a
+a
+=∫ f(y)(cid:170)m−g(y)(cid:186)dy
+Question 15 Solutionas (cid:172) (cid:188) (continued)
+=∫0 f(y)(cid:170)m−g(y)(cid:186)dy
+(cid:172) (cid:188)
+0
+a a
+=m∫ f(x)dx−∫ f(x)g(x)dx
+"B$ "@'0+*0,)-$ a a
+=m∫0 f(x)dx−∫0 f(x)g(x)dx
+0 0
+a a
+(cid:63)2∫ f(x)g"""" (x!!)dx=m∫ f(x)dx
+a a
+""****$$ UU))00(cid:63)@@))2!!))∫880##f44,,(x##++)))g##### (x)"""d####x$$$$%%%%="""m&&&&∫''''0####f!!("""x!!)""dx;; $$
+0 $$$ 0
+""a m a
+∫ f(x)g(x)dx= ∫ f(x)dx
+∫0
+a
+f(x)g(x)dx=
+m2
+∫0
+a
+f(x)dx
+0 2 0
+(cid:47)et f(x)=sinxcos4 x and g(x)= x,
+(cid:47)et f(x)=sinxcos4 x and g(x)= x,
+then we have f(p−x)=sin(p−x)cos4(p−x)
+then we have f(p−x)=sin(p−x)cos4(p−x)
+=(sinx)(cid:62)−cosx(cid:64)4 =f(x)
+=(sinx)(cid:62)−cosx(cid:64)4 =f(x)
+annddddddd ggggg((((((((((((((((((x))))))))))))))))))+g((((((((((((((((((((((((p−x)))))))))))))))))))))))))))))))))))))))))))))))))))))= x+((((((((((((((((p−x)=p
+#0a-nn!)ddddddd " # $ggggg!N((((((((((((((((((!x)))))))))))))))))))"+,gc((((((((((((((((((((((((p#$−G!x#)))))))))))))))))))))))))))))))))))))))))))))))))))))N=!"x,+c((((((((((((((((p#$−!Gx!),=Gp!+
+pp pp pp
+Hence, ∫∫ xsiinxcos444 xddx = ∫∫ sinxcos4 xdx
+Hence, ∫∫0
+pp
+xsiinxcos444 xddx =
+pp2
+∫∫0
+pp
+sinxcos4 xdx
+0 2 0 p
+p(cid:170) cos5 x(cid:186) p(cid:170) (cid:167)−1 1(cid:183)(cid:186) p
+= = p 2 2 (cid:170) (cid:171) (cid:172) (cid:171) (cid:172)− − cos 5 5 5 x(cid:186) (cid:187) (cid:188) (cid:187) (cid:188) p 0 = = p 2 2 (cid:170) (cid:171) (cid:172) (cid:171) (cid:172)− − (cid:167) (cid:168) (cid:169) (cid:168) (cid:169) − 5 51 − − 1 5 5(cid:183) (cid:184) (cid:185) (cid:184) (cid:185) (cid:186) (cid:187) (cid:188) (cid:187) (cid:188) = = p 5 5
+0
+(cid:1005)(cid:1006)(cid:3)
+(cid:1005)(cid:1006)(cid:3)
+www.KiasuExamPaper.com
+www.KiasuExamPaper.com
+&'(()*+, <&*(!S,)(+*'0!B)@#5)!5,@&!&#.-).!+&#0!+&)!3.*+).!'B8*',(42!*0+)0-)-;
+F+,-)0+(!@',4-!'042!/#*0!5#.J(!*7!+&)2!&#-!+&)!.*/&+!(A!)#0-!+A!#0-!)(1)@*#442!+ i;
+%(!#!.)(,4+!5#02!(+,-)0+(!(@'.)-!>!'0!+&*(!S,)(+*'0;
+!
+F+,-)0+(!3).)!0'+!1)0#4*()-!7'.!0'+!h,(+*72*0/!3&2!+&)!(#0-!)#B'8)!3'.J)-A!B,+!*7!+&)2!
+-*-0P++&)0!+&)2!,(,#442!7)44!*0+'!+&)!+.#1!B)4'3;
+F'5)!(+,-)0+(!&#-!+&)!@'..)@+!0,5).*@#4!#0(3).A!B,+!+&)*.!4'/*@63'.J*0/!3#(!74#3)-;
+<&)2!5#-)+&)!1.'B4)5!*0+'!('5)+&*0/!+&#+!+&)2!J0)3!@',4-!3'.J!',+A!?Q<UE`<!#02!
+h,(+*7*@#+*'0;
+%(!#!.)(,4+!+&)()!(+,-)0+(!3).)!0'+!(,@@)((7,4!*0!/#*0*0/!#02!5#.J(;
+F+,-)0+(!0))-!+'!1,+!*0!#44!+&)!(+)1(A!B,+!5#02!7',0-!+&*(!&#.-!3*+&!+&)*.!B#-!()++*0/!',+;
+T#-!&#0-3.*+*0/!*(!'0)!+&*0/A!B,+!#+.'@*',(!()++*0/!',+!+#J)(!#44!+&*(!+'#0'+&).!4)8)4;
+-*.#'/#01)2+3'*#%4#5'61+3'*2

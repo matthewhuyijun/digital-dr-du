@@ -1,0 +1,28 @@
+Question 12 (15 marks) Use the Question 12 section of the writing booklet.
+(a) A cannonball is fired from a cannon sitting on the top of a cliff into the sea. Initially,
+the cannonball is 50 metres above the foot of the cliff and its velocity vector at that
+time is 30 3i+15j, measured in metres per second.
+ 
+The acceleration due to gravity is a constant 9.8 m/s2 for the duration of the
+cannonball’s flight and air resistance is negligible.
+y
+50
+0 x
+Use the foot of the cliff as the origin as shown in the diagram above. You are also given
+that the velocity vector of the cannonball t seconds after it was fired is:
+( )
+v ( t )= 30 3 i+( 15−9.8t ) j. (Do NOT prove this.)
+  
+(i) Calculate the initial speed of the cannonball correct to the nearest metre 1
+per second.
+(ii) Find the size of the angle at which the cannonball was fired correct to the 1
+nearest degree.
+( )
+(iii) Write down the position vector, r t , of the cannonball. 2
+
+(iv) Determine the greatest height above sea level achieved by the cannonball. 2
+Express your answer correct to 2 decimal places.
+(v) How long will it take for the cannonball to land on the surface of the sea? 1
+Express your answer correct to 2 decimal places.
+Question 12 continues on the next page
+– 7 –

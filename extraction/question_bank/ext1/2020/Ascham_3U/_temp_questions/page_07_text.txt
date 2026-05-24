@@ -1,0 +1,21 @@
+Ascham School Mathematics Extension 1 Trial 2020 Copyright.
+Question 14 (15 marks) Use the Question 14 Writing Booklet.
+(cid:83)
+(a) Solve sin7x+sinx=sin4x for 0(cid:100) x(cid:100) . 3
+2
+(cid:83)
+8
+(b) Find (cid:179)cos4 x dx. 3
+0
+(c) Given that f(x)=cos(cid:16)1(2x(cid:16)1)(cid:16)2cos(cid:16)1 x for 0(cid:100) x(cid:100)1, show that f '(x)=0. 3
+(d) The ferry at Double Bay is being pulled into the wharf by a rope at a speed 3
+of 25m/min. The rope is attached to a point on the ferry 6m vertically below
+the level of the wharf. At what rate is the rope being drawn in, when the ferry is
+28m from the wharf?
+(e) (i) Sketch the graph of y= x2 (cid:16)2x(cid:16)4 1
+1
+(ii) Hence sketch the graph of y = 2
+x2 (cid:16)2x(cid:16)4
+End of Question 14
+END OF EXAM
+7

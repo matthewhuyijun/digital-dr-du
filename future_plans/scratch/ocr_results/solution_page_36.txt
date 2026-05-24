@@ -1,0 +1,62 @@
+B. Il. Show that uw, <3 forn € Zt. 1
+
+Solution Comment(s)
+From Part I: Alternatively, as n > 00:
+
+Uu =? 1 gn 1 ans, ot
+
+™ 4 a n
+9 71 oy"
+4 (; + ante)
+34
+
+em (5)
+Recognise that —+2°""' >0 forn € Z*, so: 9
+
+al Un < |
+
+- (-+ ant) <0
+mn ~
+2 pw) 2
+4 \n 4
+9 Common error(s):
+“Un <> . we 1 ntl
+4 ¢ Not mentioning the direction that — +2
+n
+is approaching 0 from.
+Cc. The equation of motion for a patticle is given by:
+—n?x
+
+where n is a positive constant, x is the displacement at time t and v is the velocity at time t.
+
+I Show that v? = n?(A? — x*), where A is a constant, satisfies the above equation. 1
+Solution Comment(s)
+. d(1, dv Most students don’t seem to understand that showing
+Since mle Oa Equation A satisfies Equation B means that you can
+start from A.
+
+dl d (1
+—fay2) = [a 2(42 — y2
+az (3) (3° (atx )
+
+dl 1
+= (a y242 py 2y2
+
+al" zn'x?)
+Hye
+
+= —n*x
+
+This might explain the number of responses that tried
+to solve the problem using integration instead of
+differentiation.
+
+Regardless, this is a concerning trend, considering
+that students were taught how to approach this in
+ME1 exponential growth and decay problems.
+
+Common error(s):
+e Arbitrarily assigning the constant of
+integration Cc to the constants A and n instead
+of using the fact that x = A when v = 0.
+

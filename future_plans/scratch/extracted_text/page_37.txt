@@ -1,0 +1,37 @@
+C. II. If the particle is initially at the origin, find the first time that the particle’s speed 4
+is half its maximum speed.
+Solution Comment(s)
+Since ! = −>$1, the particle is undergoing simple Alternatively, since '$ = >$(M$ −1$) is a concave
+harmonic motion. down parabola translated up by >$M$ units, its vertex
+is at (0,>$M$).
+As the particle is initially at the origin, its equation of
+motion can be modelled by 1 = Msin>(. Solving '$ = >$M$ then gives the maximum velocity
+' = M>, as ' = −M> gives the minimum velocity.
+Differentiating to find the velocity:
+1̇ = M>cos>( The solution then proceeds as shown previously.
+The amplitude of 1̇ is M>, which is the maximum ~
+velocity, so:
+M> Although a fair portion of students received full
+= M>cos>(
+2 marks, they tended to waste time by taking
+1 convoluted approaches.
+cos>( =
+2
+U 5U Common error(s):
+>( = +2DU >( = +2DU
+3 3 • Finding an expression for the displacement
+instead of time.
+The first time that the particle’s velocity is half of its
+maximum velocity occurs in the first quadrant of the
+first revolution, so:
+U
+>( = +2DU
+3
+D = 0
+U
+∴ >( =
+3
+U
+( =
+3>
+End of Question 13 Solutions

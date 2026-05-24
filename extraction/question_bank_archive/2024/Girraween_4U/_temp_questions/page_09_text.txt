@@ -1,0 +1,15 @@
+Question 14 (19 marks) Marks
+(a) (i) Solve k2 - k - 2 0 2
+(ii) Hence prove by induction that 3n > 2n2 - 3 V n E z+ 2 3
+(b) (i) Prove a2 + b2 2ab Va, b ER 1
+(ii) Hence prove a2 + b2 + c2 ab+ ac + be Va, b, c ER 2
+(iii) Hence prove if a2 + b2 + 27, -9 :::::; a+ b + c =:s; 9 2
+(iv) State the centre and radius of the sphere 1
+(x - 1)2 + (y + 2)2 + (z + 3)2 = 27
+GD
+(v) Hence show that if is a point on the surface of the sphere I
+(x - 1)2 + (y + 2)2 + (z + 3)2 = 27, then
+13 :::::; + + 5
+X1 Y1 Z1 :::::;
+Question 14 continues on the following page
+Page9

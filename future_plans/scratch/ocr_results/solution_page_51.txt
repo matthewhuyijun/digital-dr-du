@@ -1,0 +1,33 @@
+Question 15 Solutions (continued)
+
+(a Gi)
+
+Comment:
+
+Method 2 (continued)
+
+Now & =(50+usind)e°* —50
+t
+
+a w-{ (50+usin )e°" —50 dt
+
+°
+“y+, =-5(50+usind)e°* —50t [t=0,y=0]
+“.C,=—5(50+usin@)
+
+=~5(50+usin)e°" —501—C,
+
+oy =—5(50+usin A)e°" —501+5(50+usin 8)
+
+Many students’ work is unreadable and the setting out is hard to follow.
+It is not up to the marker to try and work out the students’ logic.
+
+‘You must present your arguments clearly
+
+Students should simplify at each step before continuing.
+
+Some students obviously didn’t read the question properly and started on the horizontal
+components of the motion.
+
+Students need to put in all the steps, but many found this hard with their bad setting out.
+Bad handwriting is one thing, but atrocious setting out takes all this to another level.

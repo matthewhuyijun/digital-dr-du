@@ -1,0 +1,31 @@
+% ============================================================
+% Fort Street High School — 2024 Trial HSC Mathematics Extension 2
+% Question 08 (Section I — Multiple Choice)
+% Source: Fort Street 2024 Trial Paper (PDF, text-layer extraction)
+% Diagram: page_04_diagram_1.png (trajectory A–B–C–D)
+% Transcribed: 2026-05-24
+% ============================================================
+
+\textbf{Question 8} \hfill [1 mark]
+
+A particle is projected from the origin, reaches a maximum height at point $B$ and lands at
+point $D$. The acceleration of the particle is given by
+$\mathbf{a}(t) = \begin{pmatrix} 0 \\ -9.8 \end{pmatrix}$
+and the velocity of the particle is $\mathbf{v}(t)$.
+
+% Diagram shows a parabolic trajectory with four labelled points:
+% V (launch, near origin), A (ascending phase), B (apex), C (descending phase), D (landing).
+\begin{center}
+    % [Trajectory diagram — see page_04_diagram_1.png]
+    % Points: V (launch at angle θ), A (ascending), B (apex), C (descending), D (landing on x-axis)
+\end{center}
+
+For any initial velocity $V > 0$ and angle of projection $0 < \theta < 90°$, at which point on
+the trajectory of the particle are $\mathbf{v}(t) \cdot \mathbf{a}(t) < 0$ and $\mathbf{r}(t) \cdot \mathbf{v}(t) > 0$ \textbf{always} true?
+
+\begin{enumerate}[(A)]
+    \item $A$
+    \item $B$
+    \item $C$
+    \item $D$
+\end{enumerate}

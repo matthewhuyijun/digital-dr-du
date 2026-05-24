@@ -1,0 +1,26 @@
+Question 14 (15 marks) Use a SEPARATE writing booklet. Marks
+(a) A student kicks a football from ground level. The ball is kicked at an angle 5
+of projection of θ at a speed of V metres per second.
+The displacement vector of the ball from the student’s position, t seconds
+after it is kicked, is given by
+r(t)=(Vtcosθ)i +
+( Vtsinθ−5t2)
+j .
+ 
+Two seconds after being kicked, the ball just clears the far side of a 5 metre high building.
+The building is 5 metres wide, and the closest wall of the building is 10 metres from the
+student.
+d
+1
+NOT TO
+SCALE
+5 m
+10 m 5 m d
+2
+Let d be the distance by which it clears the closest wall of the building, and d be the
+1 2
+distance from the far wall of the building to the point of impact, as shown.
+Show that the difference between d and d is less than 1. (ie: d −d <1 ).
+2 1 2 1
+Question 14 continues on next page
+- 14 -

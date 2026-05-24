@@ -1,0 +1,36 @@
+Solution Marks Comments
+QUESTION 16
+3 marks
+16 (a) (i) • Correct solution
+2 marks
+• Makes significant
+progress
+1 mark
+• Uses integration by
+parts to find a valid
+result
+3
+3 marks
+16 (a) (ii) • Correct solution
+2 marks
+• Finds I or I or
+5 7
+equivalent merit
+3
+1 mark
+• Rewrites the
+product of two trig
+functions as the sum
+of two trig functions
+16 (b) (i) A tetrahedron has six edges in total, two have length , two have length and two 1 mark
+have length .
+• Correct explanation
+1
+As no two edges sharing a common vertex are equal, then the three edges of any face
+must be , and thus all four faces are congruent.
+16 (b) (ii) 1 mark
+• Correct solution
+1
+16 (c) (iii) 1 mark
+• Correct solution
+1

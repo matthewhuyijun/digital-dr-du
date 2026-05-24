@@ -1,0 +1,54 @@
+Question 13
+Sample solution Suggested marking criteria
+(a) (2n)! • 3 – correct solution
+Let S(n) be the statement that 2×6×10××(4n−2)=
+n! • 2 – uses the inductive
+hypothesis to attempt to
+induce the required result
+Show S(1) is true:
+• 1 – shows the result is true
+(2×1)! for the base case
+LHS=4×1−2 RHS=
+1!
+=2
+2!
+=
+1!
+=2
+∴S(1) is true.
+Assume S(k) is true, i.e.:
+(2k)!
+2×6×10××(4k−2)=
+k!
+Prove S(k+1) is true, i.e.:
+ 2(k+1) !
+2×6×10××(4k−2)× 4(k+1)−2
+
+=
+(k+1)!
+(2k+2)!
+2×6×10××(4k−2)×(4k+2)=
+(k+1)!
+LHS=2×6×10××(4k−2)×(4k+2)
+(2k)!
+= ×(4k+2)
+k!
+(2k)!
+= ×2(2k+1)
+k!
+(2k+1)!
+= ×2
+k!
+(2k+1)! 2(k+1)
+= ×
+k! k+1
+(2k+1)!
+= ×(2k+2)
+(k+1)!
+(2k+2)!
+=
+(k+1)!
+=RHS
+∴S(k+1) is true if S(k) is true.
+Since S(1) was shown true, by the principle of mathematical induction, S(n) is
+true for all positive integers n.

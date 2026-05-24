@@ -1,0 +1,34 @@
+Ascham School Mathematics Extension 1 Trial 2020 Copyright.
+Section I
+10 marks
+Attempt Questions 1–10
+Allow about 15 minutes for this section
+Use the multiple-choice answer sheet for Questions 1(cid:177)10.
+1 The slope field below could represent which of the following differential equations?
+dy 2x dy 2y dy x2 dy y2
+A. = B. = C. = D. =
+dx y dx x dx y2 dx x2
+2 Each of the letters A, A, C, H, M, and S is written on a separate card. The cards are
+drawn at random from a hat and placed next to each other to form a word. What is
+the probability that the word ASCHAM appears?
+1 1 1 1
+A. B. C. D.
+60 360 720 50
+3
+3 The solution for the inequality (cid:31)5 can be expressed as:
+x(cid:16)1
+(cid:170)8 (cid:183) (cid:170)8 (cid:183)
+A. x(cid:143) ,(cid:102) B. x(cid:143)((cid:16)(cid:102),1(cid:64) , (cid:102)
+(cid:171) (cid:184) (cid:171) (cid:184)
+(cid:172)5 (cid:185) (cid:172)5 (cid:185)
+(cid:167)8 (cid:183) (cid:167)8 (cid:183)
+C. x(cid:143) , (cid:102) D. x(cid:143)((cid:16)(cid:102),1) , (cid:102)
+(cid:168) (cid:184) (cid:168) (cid:184)
+(cid:169)5 (cid:185) (cid:169)5 (cid:185)
+(cid:84)
+4 A possible solution for tan given 2cos(cid:84)+sin(cid:84)=(cid:16)1 is:
+2
+1 1
+A. (cid:16)3 B. (cid:16) C. D. 3
+3 3
+2

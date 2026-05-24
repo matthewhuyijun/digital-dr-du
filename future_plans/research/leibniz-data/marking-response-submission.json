@@ -1,0 +1,85 @@
+{
+  "success": true,
+  "data": {
+    "pdfUrl": "https://qmyohghqywosevwbhygb.supabase.co/storage/v1/object/sign/validation-pdfs/831fd2aa-6936-4886-a30d-c8d9216f908f/0cff2d7a-554e-44dc-a29b-302405834818/a7198c54-7480-4bf7-936f-815b17c9e6d4.pdf?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9iNWEzZDk0Ny1iNDZmLTRhNTQtYTliMy0wMWMxOGU4YzExOTgiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJ2YWxpZGF0aW9uLXBkZnMvODMxZmQyYWEtNjkzNi00ODg2LWEzMGQtYzhkOTIxNmY5MDhmLzBjZmYyZDdhLTU1NGUtNDRkYy1hMjliLTMwMjQwNTgzNDgxOC9hNzE5OGM1NC03NDgwLTRiZjctOTM2Zi04MTViMTdjOWU2ZDQucGRmIiwiaWF0IjoxNzc2Mjk2MTgyLCJleHAiOjE3NzYyOTk3ODJ9.2qqTs7UHjEUNUMyy_TJO9ck7LM1nEs9OrGMvj6gmXPQ",
+    "pdfPath": "831fd2aa-6936-4886-a30d-c8d9216f908f/0cff2d7a-554e-44dc-a29b-302405834818/a7198c54-7480-4bf7-936f-815b17c9e6d4.pdf",
+    "marksAwarded": 4,
+    "totalMarks": 4,
+    "isCorrect": true,
+    "feedback": "Marks Awarded: 4/4\nReasoning: The student correctly performed the partial fraction decomposition and integrated all terms accurately, including the constant of integration.\n\n1. Correct identification of the partial fraction form $\\frac{A}{x-3} + \\frac{Bx+C}{x^2+1}$ for the linear and irreducible quadratic factors.\n2. Accurate calculation of constants $A=4$, $B=1$, and $C=2$ through systematic substitution of $x$ values.\n3. Proper integration of the logarithmic terms, specifically recognizing the need for the $\\frac{1}{2}$ coefficient for the $\\int \\frac{x}{x^2+1} \\, dx$ component.\n4. Correct evaluation of the inverse tangent integral and inclusion of the constant of integration $C$.",
+    "reasoning": "The student correctly performed the partial fraction decomposition and integrated all terms accurately, including the constant of integration.",
+    "extractedLatex": "\\text{let } \\frac{5x^2 - x - 2}{(x-3)(x^2+1)} = \\frac{A}{x-3} + \\frac{Bx+C}{x^2+1} \\\\\n5x^2 - x - 2 = A(x^2+1) + (Bx+C)(x-3) \\\\\nx=3 \\quad 40 = 10A \\quad A=4 \\\\\nx=0 \\quad -2 = A - 3C \\\\\n3C = A+2 = 6 \\quad C=2 \\\\\nx=1 \\quad 2 = 2A - 2(B+C) \\\\\n2 = 8 - 2(B+2) \\\\\n2(B+2) = 6 \\\\\nB=1 \\\\\nI = \\int \\frac{4}{x-3} + \\frac{x+2}{x^2+1} dx \\\\\n= \\int \\frac{4}{x-3} + \\frac{x}{x^2+1} + \\frac{2}{x^2+1} dx \\\\\n= 4 \\ln|x-3| + \\frac{1}{2} \\ln(x^2+1) + 2 \\tan^{-1}x + C",
+    "latexConfidence": 0.8200000000000001,
+    "annotations": [
+      {
+        "page": 1,
+        "type": "correct",
+        "boundingBox": {
+          "x": 0.158,
+          "y": 0.079,
+          "width": 0.514,
+          "height": 0.051
+        },
+        "label": "Correct identification of the partial fraction form $\\frac{A}{x-3} + \\frac{Bx+C}{x^2+1}$ for the linear and irreducible quadratic factors."
+      },
+      {
+        "page": 1,
+        "type": "correct",
+        "boundingBox": {
+          "x": 0.163,
+          "y": 0.182,
+          "width": 0.464,
+          "height": 0.024
+        },
+        "label": "Accurate calculation of constant $A=4$ through substitution of $x=3$."
+      },
+      {
+        "page": 1,
+        "type": "correct",
+        "boundingBox": {
+          "x": 0.163,
+          "y": 0.214,
+          "width": 0.446,
+          "height": 0.06
+        },
+        "label": "Accurate calculation of constant $C=2$ through substitution of $x=0$."
+      },
+      {
+        "page": 1,
+        "type": "correct",
+        "boundingBox": {
+          "x": 0.163,
+          "y": 0.281,
+          "width": 0.387,
+          "height": 0.127
+        },
+        "label": "Accurate calculation of constant $B=1$ through substitution of $x=1$."
+      },
+      {
+        "page": 1,
+        "type": "correct",
+        "boundingBox": {
+          "x": 0.182,
+          "y": 0.539,
+          "width": 0.568,
+          "height": 0.041
+        },
+        "label": "Proper integration of the logarithmic terms, specifically recognizing the need for the $\\frac{1}{2}$ coefficient for the $\\int \\frac{x}{x^2+1} \\, dx$ component."
+      },
+      {
+        "page": 1,
+        "type": "correct",
+        "boundingBox": {
+          "x": 0.548,
+          "y": 0.542,
+          "width": 0.196,
+          "height": 0.032
+        },
+        "label": "Correct evaluation of the inverse tangent integral $2 \\tan^{-1}(x)$ and inclusion of the constant of integration $C$."
+      }
+    ],
+    "pageCount": 1,
+    "originalSizeBytes": 326356,
+    "compressedSizeBytes": 326356
+  }
+}

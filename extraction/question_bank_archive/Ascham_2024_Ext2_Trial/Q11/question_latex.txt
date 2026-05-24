@@ -1,0 +1,21 @@
+# Question 11
+
+## Part a
+Given $z = -1 + i\sqrt{3}$,
+1. Find $\arg z$ and $|z|$. *(2 marks)*
+2. Find $z^{15}$ in Cartesian form. *(2 marks)*
+
+## Part b
+Find $\int_{-3}^3 (x+4)\sqrt{9-x^2} \, dx$. *(4 marks)*
+
+## Part c
+Consider the true statement:
+$$\forall a,b,c \in \mathbb{N}: \text{If either } a \text{ or } b \text{ are divisible by } c, \text{ and } a \text{ and } b \text{ have no common factors, then the product } ab \text{ is also divisible by } c.$$
+
+1. Explain briefly why $n(n+1)(n-1)$ is divisible by 6 for $n \in \mathbb{N}$. *(2 marks)*
+2. Use proof by contradiction to prove that $n(n+1)(n-1)$ is not divisible by 30 if $n$ is of the form $n = 5m \pm 2$ for some integer $m$. *(3 marks)*
+
+## Part d
+Write the negation of the statement:
+$$\text{There exists a student who studies for her exams with an ATAR } < 90.$$
+*(2 marks)*

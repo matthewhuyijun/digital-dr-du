@@ -1,0 +1,42 @@
+NorthSydneyBoysHighSchool Year12MathematicsExtension2
+5. The sketch of the curve in the shape of saddle is drawn on the left. The curve has two peaks at
+π 5π 3π 7π
+t = , and two troughs att = , , shown on the right. Which of following parametric
+4 4 4 4
+equationsarerepresentedbythegivencurve:
+A) x=sint,y=cos2t,z=sint;
+B) x=sint,y=cost,z=sin2t,;
+C) x=sin2t,y=cost,z=sint;
+D) x=sin2t,y=cost,z=sin2t.
+√
+6. Whichofthefollowingcomplexnumbersequals( 3+i)4
+2
+A) −2+√ i;
+3
+8
+B) −8+√ i;
+3
+√
+C) −2+2 3i;
+√
+D) −8+8 3i.
+7. Thelinel hasvectorequationr =i+λ(j−k)andthelinel hasvectorequation
+1 1 2
+r =(3i+2j−k)+µ(2i+k). Whichofthefollowingstatementsiscorrect?
+2
+A) l andl areparallel;
+1 2
+B) l andl areperpendicular;
+1 2
+C) l andl intersectatapoint;
+1 2
+D) l andl areskew.
+1 2
+(cid:90) 4x2−5x−1
+8. Whichofthefollowingisanexpressionfor dx
+(x−3)(x2+1)
+A) ln[(x−3)(x2+1)]+C;
+B) ln[(x−3)2(x2+1)]+C;
+C) ln[(x−3)(x2+1)]+tan−1x+C;
+D) ln[(x−3)2(x2+1)]+tan−1x+C.
+AssessmentTask3 Page2 Term22024

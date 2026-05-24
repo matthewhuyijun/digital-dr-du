@@ -1,0 +1,20 @@
+Question 15 Solutions (continued)
+
+(a) (continued)
+
+(iv) | How high does the water from the hose reach now? 1
+
+y = 0 for the maximum height and wu sina = 40
+Using (iii):
+
+1 10
+Hmax = a (40 + wD In- 70)
+
+= 53m
+
+Comment: Students had to write down a numerical result in order to get full marks.
+This was the whole reason why part (i) was asked.
+
+Students were not penalised for an ‘exact’ answer, but they do have to realise that when you
+are giving the height of something like this, the best practice is to say the approximate value.
+If confused, students should write down the exact value and then the approximation.

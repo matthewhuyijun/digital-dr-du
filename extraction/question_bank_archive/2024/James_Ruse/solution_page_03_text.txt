@@ -1,0 +1,30 @@
+5. Let 𝑧 = √3+𝑖. Which of the following gives the geometric effect of multiplying the complex
+(cid:3053)̅
+number 𝑤 by ?
+(cid:3053)
+(cid:3095)
+(A) 𝑤 is rotated anticlockwise by an angle of .
+(cid:2871)
+(cid:2870)(cid:3095)
+(B) 𝑤 is rotated anticlockwise by an angle of .
+(cid:2871)
+(cid:3095)
+(C) 𝑤 is rotated clockwise by an angle of .
+(cid:2871)
+(cid:2870)(cid:3095)
+(D) 𝑤 is rotated clockwise by an angle of .
+(cid:2871)
+6. Let 𝐴 and 𝐵 be true statements such that 𝐴 ⟹𝐵. Which of the following statements is necessarily false?
+(A) ~𝐵 ⟹~𝐴
+(B) 𝐴 and ~𝐵
+(C) 𝐴 or ~𝐵
+(D) None of the above.
+7. It is given that 𝑧 = 1+𝑖 is a root of 𝑧(cid:2871) +𝑏𝑧(cid:2870) +6𝑧−4 = 0, where 𝑏 is a real number.
+Which of the following is the value of 𝑏?
+(A) −4
+(B) 4
+(C) 2
+(D) −2
+3
+© State of New South Wales (Department of Education), James Ruse Agricultural High School, 2024. This material may be
+used for non-commercial, educational purposes only.

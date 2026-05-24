@@ -1,0 +1,24 @@
+Section I
+10 marks
+Attempt Questions 1-10
+Allow about 15 minutes for this section
+Use the multiple-choice answer sheet for Questions 1–10
+1. What is the value of i2024?
+(A) i
+(B) –i
+(C) 1
+(D) –1
+2. Points A, B and C are represented by the vectors , and
+respectively. What values of m and n will ensure that A, B, and C are collinear?
+(A)
+(B)
+(C)
+(D)
+3. An insect is crawling in a spiral down and around a sphere with a radius of 1.
+The insect’s path begins at the top of the sphere and ends at the bottom of the sphere.
+Which of the following parametric equations could define the insect’s path?
+(A)
+(B)
+(C)
+(D)
+– 2 –

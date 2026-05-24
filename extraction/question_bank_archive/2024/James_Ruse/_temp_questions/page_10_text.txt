@@ -1,0 +1,61 @@
+Question 15 (18 marks) Start a new page.
+(a) (i) The equation (𝑧+𝑖)(cid:2875)+(𝑧−𝑖)(cid:2875) = 0 can be shown to have solutions satisfying 1
+(cid:3053)(cid:2878)(cid:3036) = 𝑒 (cid:3118)(cid:3288) (cid:3123) (cid:3126)(cid:3117) (cid:3095)(cid:3036) (do NOT prove this). Write down the set of values for 𝑚 such that
+(cid:3053)(cid:2879)(cid:3036)
+(cid:2870)(cid:3040)(cid:2878)(cid:2869)
+the equation has unique solutions where (cid:4672) (cid:4673)𝜋 ∈ (−𝜋,𝜋].
+(cid:2875)
+(ii) Given that
+(cid:3032)(cid:3118)(cid:3284)(cid:3335)(cid:2878)(cid:2869)
+=
+(cid:3032)(cid:3284)(cid:3335)(cid:2878)(cid:3032)(cid:3127)(cid:3284)(cid:3335)
+, show that the solutions of (𝑧+𝑖)(cid:2875)+(𝑧−𝑖)(cid:2875) = 0 can be
+3
+(cid:3032)(cid:3118)(cid:3284)(cid:3335)(cid:2879)(cid:2869) (cid:3032)(cid:3284)(cid:3335)(cid:2879)(cid:3032)(cid:3127)(cid:3284)(cid:3335)
+(cid:2870)(cid:3040)(cid:2878)(cid:2869)
+written as 𝑧 = cot(cid:4672) 𝜋(cid:4673) for these values of 𝑚.
+(cid:2869)(cid:2872)
+(iii) Using the binomial theorem, or otherwise, show that the non-zero roots of 2
+(𝑧+𝑖)(cid:2875)+(𝑧−𝑖)(cid:2875) = 0 are the roots of 𝑧(cid:2874) −21𝑧(cid:2872) +35𝑧(cid:2870) −7 = 0.
+(iv) Hence show that 2
+(cid:2870)
+2𝑘 +1
+(cid:3533)cot(cid:2870)(cid:3436) 𝜋(cid:3440) = 21
+14
+(cid:3038)(cid:2880)(cid:2868)
+(b) A projectile of mass 𝑚 is fired vertically upwards into a resistive medium, under the effect of
+gravity, with an initial velocity 𝑢. After reaching its maximum height 𝐻, it freefalls back to
+the ground, vertically. The object experiences a resistive force 𝑘𝑣(cid:2870), when travelling in both
+directions, where 𝑣 is the speed of the object and 𝑘 is a positive constant.
+The equation of motion for the object in freefall is given by 𝑚𝑣̇ = 𝑚𝑔−𝑘𝑣(cid:2870).
+(i) Show that the terminal velocity 𝑣 that the object experiences when falling is
+(cid:3099)
+1
+𝑚𝑔
+𝑣 = (cid:3495)
+(cid:3099) 𝑘
+(ii) Show that the time 𝑇 at which the maximum height is reached is
+3
+𝑣 𝑢
+𝑇 = (cid:3099) tan(cid:2879)(cid:2869)(cid:3436) (cid:3440)
+𝑔 𝑣
+(cid:3099)
+(iii) Show that the maximum height 𝐻 is given by
+3
+𝑣(cid:2870) 𝑢(cid:2870)
+(cid:3099)
+𝐻 = ln(cid:4678)1+ (cid:4679)
+2𝑔 𝑣(cid:2870)
+(cid:3099)
+3
+(iv) Hence show that the speed 𝑊 on impact with the ground is
+𝑢
+𝑊 =
+𝑢(cid:2870)
+(cid:3496)1+
+𝑣(cid:2870)
+(cid:3099)
+END OF EXAMINATION
+10
+© State of New South Wales (Department of Education), James Ruse Agricultural High School, 2024. This material may be
+used for non-commercial, educational purposes only.

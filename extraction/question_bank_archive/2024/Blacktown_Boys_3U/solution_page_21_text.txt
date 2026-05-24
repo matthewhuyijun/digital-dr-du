@@ -1,0 +1,88 @@
+Q14a 3 Marks
+Correct solution
+2 Marks
+Correct graph with
+most key features
+shown
+1 Mark
+Identifies some
+features and one
+correct branch
+Q14bi 1 Mark
+Correct solution
+𝑑𝑑𝑑𝑑 𝑑𝑑
+= 𝑘𝑘𝑑𝑑�1− �
+𝑑𝑑𝑡𝑡 5000
+1000
+500 = 𝑘𝑘×1000×�1− �
+5000
+500 = 𝑘𝑘×800
+5
+𝑘𝑘 = = 0.625
+Q14bii 8 1 Mark
+Correct solution
+1 1
++
+𝑑𝑑 5000−𝑑𝑑
+5000−𝑑𝑑+𝑑𝑑
+=
+𝑑𝑑(5000−𝑑𝑑)
+5000
+=
+Q14biii 𝑑𝑑(5000−𝑑𝑑) 4 Marks
+Correct solution
+𝑑𝑑𝑑𝑑 𝑑𝑑
+= 0.625𝑑𝑑�1− �
+𝑑𝑑𝑡𝑡 5000 3 Marks
+𝑑𝑑𝑑𝑑
+= 0.625𝑑𝑑�
+5000−𝑑𝑑
+� Makes significant
+𝑑𝑑𝑡𝑡 5000
+progress and
+rearranging the
+5000
+� 𝑑𝑑𝑑𝑑 = �0.625𝑑𝑑𝑡𝑡 equation to find
+𝑑𝑑(5000−𝑑𝑑)
+1 1
+𝑑𝑑
+�� + �𝑑𝑑𝑑𝑑 = �0.625𝑑𝑑𝑡𝑡 2 Marks
+𝑑𝑑 5000−𝑑𝑑
+Integrate both
+ln|𝑑𝑑|−ln|5000−𝑑𝑑| = 0.625𝑡𝑡+𝐵𝐵
+sides correctly
+𝑑𝑑 0.625𝑡𝑡
+= 𝐵𝐵𝑒𝑒
+5000−𝑑𝑑
+1 Mark
+Separating the
+𝑡𝑡 = 0,𝑑𝑑 = 200
+200 0 variables in the
+= 𝐵𝐵𝑒𝑒
+differential
+5000−200
+1 equation
+𝐵𝐵 =
+24
+𝑑𝑑 1 0.625𝑡𝑡
+= 𝑒𝑒
+5000−𝑑𝑑0.6252𝑡𝑡4
+24𝑑𝑑 = 𝑒𝑒
+0.625𝑡𝑡
+(5000−𝑑𝑑)
+0.625𝑡𝑡
+24𝑑𝑑+𝑒𝑒 𝑑𝑑 = 5000𝑒𝑒
+0.625𝑡𝑡 0.625𝑡𝑡
+𝑑𝑑(24+𝑒𝑒 )= 5000𝑒𝑒
+0.625𝑡𝑡
+5000𝑒𝑒
+𝑑𝑑 = 0.625𝑡𝑡
+2 4+𝑒𝑒
+𝑡𝑡 = 6
+0.625×6
+5000𝑒𝑒
+𝑑𝑑 = 0.625×6
+24+ 𝑒𝑒
+𝑑𝑑The= n3u1m9b6e.0r 6of… people in the arena after minutes is approximately .
+𝑑𝑑 = 3196
+6 3196

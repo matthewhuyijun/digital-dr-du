@@ -1,0 +1,10 @@
+A particle of mass $m$ falls vertically from rest under gravity in a medium in which the resistance to the motion has magnitude
+$$\frac{1}{40}mv^2,$$
+where $v\text{ m/s}$ is the speed of the particle and $g = 9.8\text{ m/s}^2$ is the acceleration due to gravity.
+
+What is the terminal velocity of the particle?
+
+A. $400\text{ m/s}$
+B. $392\text{ m/s}$
+C. $20\text{ m/s}$
+D. $19.8\text{ m/s}$

@@ -1,0 +1,51 @@
+Question 15 Solutions (continued)
+
+(a) (continued)
+
+Taking into account air resistance, the acceleration, @, of a water drop is given by
+
+0.2%
+
+a(t)= .
+
+-10-0.25
+
+where x and y refers to the horizontal and vertical displacement respectively
+of a water drop at time ¢ seconds.
+
+(ii) Show that y =-5(50+usin@)e°" —50t+5(50+usin A). 4
+Method 1:
+
+w# __jo-1,
+dt 5
+__50+¥
+~ 5
+
+o u dv=-l at
+
+50+v 5
+
+Note as v > 0 then 50 + v>0
+
+t=0, v=usind
+
+) 1
+an J u d= 1 dt
+using 30+V 5),
+
+, 1
+
+-[In(50+V)] = ~5(#-0)
+
+#In(50+¥)=In(50+wsind)=—=1
+
+inf 20+” \__oy
+50+usin@
+
+50+v eo
+
+50+usind —
+
++. 50+v=(50+usin@)e°*
+
+2.v=(50+usin@)e°" —50

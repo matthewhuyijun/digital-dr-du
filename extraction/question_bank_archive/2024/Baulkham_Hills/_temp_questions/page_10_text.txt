@@ -1,0 +1,17 @@
+Question 14 (14 marks) Use the pages labelled Question 14 in the answer booklet
+(a) A triangular wedge is fixed to a horizontal surface. The base angles of the 4
+wedge are and .
+Two particles of mass M and m, lie on different faces of the wedge, and are
+connected by a light string which passes over a small pulley at the apex of the
+wedge, as shown in the diagram.
+The contacts between the particles and the wedge are smooth (i.e. you may
+assume that friction is negligible).
+Show that if , the particle of mass M will accelerate down the face
+of the wedge.
+(b) (i) For all real numbers a, b ≥ 0, prove that . 1
+(ii) Solve . 3
+(c) The distinct points with a > b >0 lie in
+three-dimensional space.
+(i) Prove that A and B cannot both lie on a sphere centred at O. 3
+(ii) Given that a and b can vary with ab = 1, show that . 3
+- 10 -

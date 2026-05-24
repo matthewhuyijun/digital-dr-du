@@ -1,0 +1,25 @@
+lOMoARcPSD|44008116
+7. Consider the position vector of a particle.
+r(t)=−3sin(t)i+3cos(t) j+tk .
+   
+Which of the following statements best describes the motion of the particle?
+A. A spiral about the zaxis in an anticlockwise direction.
+B. A spiral about the zaxis in a clockwise direction.
+C. A spiral about the x axis in an anticlockwise direction.
+D. A spiral about the x axis in a clockwise direction.
+8. A particle is projected from the origin, reaches a maximum height at point B and lands at
+ 0 
+point D. The acceleration of the particle is given by a(t)= and the velocity of the
+ 
+ −9.8
+particle is v(t).
+
+For any initial velocity V >0 and the angle of projection 0<θ<90, at which point on the
+trajectory of the particle are v(t)a(t)<0 and r(t)v(t)>0 always true?
+   
+A. A
+B. B
+C. C
+D. D
+-4-
+Downloaded by matthew hu (matthewhuyijun@gmail.com)

@@ -1,0 +1,26 @@
+Question 13 (15 marks) Use the Question 13 section of the writing booklet.
+(a) Prove by mathematical induction that, for all positive integers n, 3
+( )
+2n !
+2× 6×10×× ( 4n−2 )= .
+n!
+(b) Consider the polynomial f ( x )= x3+( a+2 ) x2 −2x+b where a and b are non-zero
+integers.
+It is given that ( x−2 ) and ( x+a ) are both factors of f ( x ) with a>0.
+(i) Justify why 4a+b=−12. 1
+(ii) Show also that 2a2 +2a+b=0. 1
+(iii) Hence evaluate the integers a and b. 2
+(iv) Fully factorise f ( x ) and graph y = f ( x ) , showing all intercepts with the 2
+coordinate axes. You do NOT need to show the coordinates of turning
+points.
+(c) Consider the differential equation y′′−2y′−3y =0.
+(i) For any constant k, show that if y =ekx is a solution to this differential 2
+equation, then k2 −2k−3=0.
+(ii) Hence find the solutions to the differential equation that are of the form 2
+y =ekx where k is a constant.
+(iii) Suppose k and k are the values of k for which y =ekx is a solution to the 2
+1 2
+differential equation. Show that y = Aek1x +Bek2x, where A and B are
+constants, is also a solution to the same differential equation.
+End of Question 13
+– 9 –

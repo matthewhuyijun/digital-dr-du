@@ -1,0 +1,33 @@
+Question 15 (15 marks) Marks
+(a) A 100g ball is thrown horizontally into a headwind at 20m/s.
+It experiences resistance from the wind of 0.5 Newtons, as well as
+air resistance of 0.05v Newtons, where vis the current velocity of
+the ball. Ignoring gravity(!!!)
+(i) Show that the acceleration of the ball at time tis given by 1
+x =
+-5 - O.Sv.
+(ii) Show that the time taken from when the ball is initially 3
+thrown to when it reaches a certain velocity is given by
+c~:v)
+= -
+t 2ln
+and find the time at which the ball stops moving forwards.
+(iii) Show that the ball's position at time tis given by 2
+=
+x 60 - 60e-o.st - 10t and find how far the ball has travelled
+before it stops moving forwards.
+(b) A relief parcel is dropped vertically from a stationary helicopter
+50m above the ground. It experiences acceleration due to gravity of
+1O m/ s2and acceleration due to air resistance against its direction
+Vz
+of motion of- m/s2 .
+40
+(i) Taking down as positive, express acceleration in terms of velocity 1
+and find the parcel's terminal velocity.
+(ii) Show that the distance the parcel has dropped from the helicopter 4
+2
+1 . s gi • v en by x = - 20 ln (4 - 00 - -v -) and find the speed at which the
+400
+parcel hits the ground.
+Question 15 continues on the following page
+Page 11

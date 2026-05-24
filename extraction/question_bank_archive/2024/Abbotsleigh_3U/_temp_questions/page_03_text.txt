@@ -1,0 +1,35 @@
+Section I (10 marks)
+Attempt Questions 1 – 10
+Use the multiple-choice answer sheet
+Select the alternative A, B, C or D that best answers the question. Fill in the response oval completely.
+Sample 2 + 4 = (A) 2 (B) 6 (C) 8 (D) 9
+(A) (B) (C) (D)
+If you think you have made a mistake, put a cross through the incorrect answer and fill in the new
+answer.
+(A) (B) (C) (D)
+If you change your mind and have crossed out what you consider to be the correct answer, then indicate
+this by writing the word correct and drawing an arrow as follows.
+correct
+(A) (B) (C) (D)
+_______________________________________________________________________________________
+1. The random variable X represents the number of successes in 12 independent
+Bernoulli trials. The probability of success is p =0.7 in each trial.
+Which of the following statements correctly state the mean and variance of X ?
+A. The mean is 8.4 and the variance is 1.59
+B. The mean is 8.4 and the variance is 2.52
+C. The mean is 12 and the variance is 1.59
+D. The mean is 12 and the variance is 2.52
+2 Which of the following vectors are perpendicular?
+7
+A. u =3i−7j , v= i− j
+    3 
+1
+B. u =14i+ j , u = i−7j
+    2 
+9 7 2 1
+C. u = i+ j , u =− i− j
+ 2 2   9 7 
+2
+D. u = i−2j , u =5i+3j
+ 5    
+- 3 -

@@ -1,0 +1,16 @@
+lOMoARcPSD|44008116
+1
+(iii) Let J =
+⌠ x4n+7( 1−x4)2
+dx. 3
+
+n
+⌡
+0
+1
+Show that J = I .
+n 2 n
+Marker’s Feedback:
+End of Examination
+-45-
+Downloaded by matthew hu (matthewhuyijun@gmail.com)

@@ -1,0 +1,19 @@
+Method 2:
+|𝑊⃗⃗⃗⃗⃗⃗𝑌⃗ | = |(𝑎+2𝑏+𝑐)+(𝑐−𝑎)𝑖|
+= |(𝑏−𝑑)+(𝑐 −𝑎)𝑖| (𝑎+𝑏+𝑐+𝑑 = 0)
+= √(𝑏−𝑑)2 +(𝑐−𝑎)2
+= √(𝑐−𝑎)2 +(𝑏−𝑑)2
+= |(𝑐−𝑎)+(𝑑 −𝑏)𝑖|
+= |(𝑏+2𝑐+𝑑)+(𝑑−𝑏)𝑖| (𝑎+𝑏+𝑐 +𝑑 = 0)
+= |𝑋⃗⃗⃗⃗𝑍⃗ |
+𝑏 −𝑑 𝑐−𝑎
+𝑊⃗⃗⃗⃗⃗⃗𝑌⃗ ∙𝑋⃗⃗⃗⃗𝑍⃗ = ( )∙( )
+𝑐 −𝑎 𝑑−𝑏
+= (𝑏−𝑑)(𝑐−𝑎)+(𝑐−𝑎)(𝑑 −𝑏)
+= (𝑏−𝑑)(𝑐−𝑎)−(𝑏−𝑑)(𝑐 −𝑎)
+= 0
+∴ 𝑊⃗⃗⃗⃗⃗⃗𝑌⃗ ⊥ 𝑋⃗⃗⃗⃗𝑍⃗
+Therefore the intervals 𝑊𝑌 and 𝑋𝑍 are perpendicular and equal in magnitude.
+1 mark for working out one of 𝑊,𝑌 or 𝑍
+1 mark for working out the remaining two of 𝑊,𝑌 or 𝑍
+1 mark completing the proof

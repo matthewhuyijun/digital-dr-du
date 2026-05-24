@@ -1,0 +1,47 @@
+SECTION I (10 marks)
+Attempt Questions 1 - 10
+Use the multiple-choice answer sheet for Questions 1 - 10
+1. Four boys and four girls are randomly assigned a seat around a circular table.
+Which of the following is the probability that the boys and girls alternate?
+4!3!
+A.
+7!
+4!4!
+B.
+7!
+4!3!
+C.
+8!
+4!4!
+D.
+8!
+(cid:16)a(cid:17)
+2. Given f(x) = sin−1 , which of the following is the correct expression for f′(x)?
+x
+−a
+A. √
+x x2−a2
+a
+B. √
+x x2−a2
+−ax
+C. √
+x2−a2
+ax
+D. √
+x2−a2
+√
+3. What is the value of β such that 3sinx−cosx = 2cos(x−β)?
+π
+A.
+6
+π
+B.
+3
+2π
+C.
+3
+5π
+D.
+6
+−2−

@@ -1,0 +1,33 @@
+Question 13 (15 marks) Marks
+(a)(i) tan4θ−tanθ
+sin4θ sinθ
+= − 
+cos4θ cosθ
+sin4θcosθ−sinθcos4θ
+= 2
+cos4θcosθ
+sin(4θ−θ)
+= 
+cos4θcosθ
+sin3θ
+=
+cos4θcosθ
+(a)(ii) tan4θ= tanθ
+tan4θ−tanθ= 0
+sin3θ
+= 0 using result from (ii)
+cos4θcosθ 2
+sin3θ= 0 0 ≤ x ≤π 
+3θ= 0,π,2π,3π
+π 2π
+θ= 0, , , π 
+3 3
+(b)(i)
+
+
+ 
+
+
+3
+
+

@@ -1,0 +1,7 @@
+lOMoARcPSD|44008116
+(d) A particle moves along the x−axiswith velocity v and acceleration a according to the
+equation a =v3 +4v. The particle starts at the origin with velocity 2 cm/s.
+Find the expression for the displacement of the particle x, in terms of v . 3
+Marker’s Feedback: Answered well.
+-11-
+Downloaded by matthew hu (matthewhuyijun@gmail.com)

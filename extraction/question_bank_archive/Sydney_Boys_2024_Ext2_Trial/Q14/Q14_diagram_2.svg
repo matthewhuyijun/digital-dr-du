@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" width="100%" height="100%">
+  <defs>
+    <style>
+      .vector { stroke: #000000; stroke-width: 2.5; fill: none; }
+      .line { stroke: #000000; stroke-width: 1.5; fill: none; }
+      .dashed-line { stroke: #000000; stroke-width: 1.5; stroke-dasharray: 4,4; fill: none; }
+      .label { font-family: 'Times New Roman', Times, serif; font-size: 18px; fill: #000000; }
+      .label-italic { font-family: 'Times New Roman', Times, serif; font-size: 18px; fill: #000000; font-style: italic; }
+      .point { fill: #000000; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#000000" />
+    </marker>
+    <marker id="mid-arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#000000" />
+    </marker>
+  </defs>
+
+  <!-- Parallelogram Vertices: O(50, 250), A(300, 250), B(150, 70), C(400, 70) -->
+  <!-- Draw edges -->
+  <line x1="50" y1="250" x2="300" y2="250" class="vector" marker-end="url(#arrow)" />
+  <line x1="50" y1="250" x2="150" y2="70" class="vector" marker-end="url(#arrow)" />
+  <line x1="150" y1="70" x2="400" y2="70" class="line" />
+  <line x1="300" y1="250" x2="400" y2="70" class="line" />
+
+  <!-- Diagonal OC -->
+  <line x1="50" y1="250" x2="400" y2="70" class="dashed-line" />
+
+  <!-- Point M on OA: OM = 1/5 OA. M is at (100, 250) -->
+  <circle cx="100" cy="250" r="3" class="point" />
+  <line x1="100" y1="250" x2="150" y2="70" class="line" />
+
+  <!-- Point P is on MB: MP = 1/6 MB. 
+       M(100, 250), B(150, 70).
+       Vector MB = (50, -180).
+       P = M + 1/6 MB = (100 + 8.33, 250 - 30) = (108.33, 220).
+       Let's check if it lies on OC:
+       OC goes from O(50, 250) to C(400, 70).
+       Vector OC = (350, -180).
+       OP = 1/6 OC = (58.33, -30).
+       P = O + OP = (50 + 58.33, 250 - 30) = (108.33, 220).
+       It matches PERFECTLY!
+  -->
+  <circle cx="108.33" cy="220" r="4.5" class="point" />
+
+  <!-- Labels -->
+  <text x="35" y="270" class="label-italic">O</text>
+  <text x="310" y="270" class="label-italic">A</text>
+  <text x="135" y="60" class="label-italic">B</text>
+  <text x="410" y="65" class="label-italic">C</text>
+  <text x="95" y="270" class="label-italic">M</text>
+  <text x="118" y="215" class="label-italic">P</text>
+
+  <!-- Vector labels -->
+  <!-- a on OA -->
+  <text x="180" y="270" class="label" style="font-weight: bold;">a</text>
+  <!-- b on OB -->
+  <text x="80" y="160" class="label" style="font-weight: bold;">b</text>
+
+</svg>

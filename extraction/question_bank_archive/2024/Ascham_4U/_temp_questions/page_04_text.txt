@@ -1,0 +1,32 @@
+4
+Ascham School 2024 Year 12 Trial Mathematics Extension 2 Examination
+6 Which of the following is the converse of the following statement?
+If you vape, then your lungs do not function properly.
+A If you vape, your lungs function properly.
+B If your lungs do not function properly, then you vape.
+C If your lungs function properly, then you vape.
+D If you do not vape, then your lungs do not function properly.
+10
+1+i 3
+7 What is the modulus of the expression   ?
+ 
+1−i 2 
+A 410
+310
+B 410
+35
+C 210
+35
+D 210
+310
+8 π
+Without calculating, what is the value of the integral ∫ sin8 xdx?
+0
+A 3π
+−1
+90
+B 35π
+128
+C π
+2
+D π

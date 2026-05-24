@@ -1,0 +1,36 @@
+Question 14 (continued)
+
+(b) (iid) (continued)
+
+Marking Scheme
+
+Marker’s comments
+
+3 marks — Correct explanation of why regular
+hexagon with side length of 2” can be
+fully covered by trapezium tiles AND
+correct solution in finding 7.
+
+2 marks — Correct explanation and shows
+some relevant progress in
+finding n or equivalent merit.
+
+1 mark — Correct explanation or shows some
+relevant progress in finding n.
+
+This question was not done well by many
+candidates.
+
+Some candidates struggled to explain why
+regular hexagon with side length of 2” can
+be fully covered by trapezium tiles
+especially when they struggled in proving in
+part (i).
+
+Significant number of candidates were not
+successful in finding n with some not
+considering that a single trapezium consists
+of 3 equilateral triangles of side length 1
+unit or silly errors. Others simply struggled
+to find the correct solution.
+

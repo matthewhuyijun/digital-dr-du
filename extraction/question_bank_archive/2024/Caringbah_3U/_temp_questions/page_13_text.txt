@@ -1,0 +1,10 @@
+(d) A cycloid is the path traced by a point on the circumference of a circle as it rolls 5
+along the x-axis.
+For a circle of radius r, it is described by the parametric equations
+Where is the angle the radius to the particular point on the circumference
+makes with a vertical line.
+The arc length l can be calculated by evaluating
+Find the distance, in terms of r, a point on the circumference travels in one
+complete rotation.
+End of Examination
+– 13 –

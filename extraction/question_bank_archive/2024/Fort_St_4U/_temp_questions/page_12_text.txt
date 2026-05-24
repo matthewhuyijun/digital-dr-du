@@ -1,0 +1,28 @@
+lOMoARcPSD|44008116
+Question 15. (15 marks) Use a separate writing booklet.
+(a) A particle of mass m kgis moving along the x axisunder the action of the
+resisting force given by:
+m
+( pv+v2)
+,
+where v is its velocity of particle after t seconds and p is a positive constant.
+Initially, the particle is at x=ln2 and is travelling with velocity pm/s.
+(i) Show that the displacement x of the particle is given by 2
+ 4p 
+x=ln .
+ 
+ p+v
+(ii) Show that:
+3
+1  p+v
+t = ln .
+ 
+p  2v 
+1
+(iii) It took the particle ln2 seconds to reach the point where x=ln3 meters.
+2
+2
+Find the value of p.
+Question 15 continues on page 13
+-12-
+Downloaded by matthew hu (matthewhuyijun@gmail.com)

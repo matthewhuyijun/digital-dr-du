@@ -1,0 +1,16 @@
+# Question 16
+
+## Part a
+Find $\int \frac{\cos x}{1+\cos x} \, dx$. *(3 marks)*
+
+## Part b
+1. Show that $\cos 4\theta = 8\cos^4 \theta - 8\cos^2 \theta + 1$ using any method. *(3 marks)*
+2. Hence solve $16x^4 - 16x^2 + 1 = 0$. *(2 marks)*
+3. Hence, or otherwise, find the exact values of $\cos\frac{\pi}{12}$ and $\cos\frac{5\pi}{12}$. *(2 marks)*
+
+## Part c
+A particle with acceleration $\ddot{x}$, displacement $x$ and velocity $v$ at time $t$ moves such that:
+$$x = 2v - \tan^{-1}v - 2 + \frac{\pi}{4}$$
+Initially the particle is at the origin and the velocity is 1.
+1. Show that $v \frac{\,dv}{\,dx} = \frac{v(1+v^2)}{1+2v^2}$. *(2 marks)*
+2. Find the time taken for the particle to reach a velocity of 7. *(3 marks)*

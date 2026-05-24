@@ -1,0 +1,2 @@
+(c) Use the t- identities to solve the equation 2sinx+cosx+1=0 for 0≤ x≤2π. 4
+7

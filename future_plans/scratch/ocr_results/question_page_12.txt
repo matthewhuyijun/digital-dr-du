@@ -1,0 +1,39 @@
+Question 15 (16 marks) Use a SEPARATE writing booklet
+
+(a)
+
+A hose situated at the origin sprays water with initial speed u m/s
+and at angle of @ to the positive x-axis.
+
+The hose sprays water to a height of 80 m.
+We will consider the motion of one water particle in the spray.
+
+(i) Assuming no air resistance, the position vector of the particle, r (t) ,
+where ¢ is the time in seconds after the water starts to spray, is given by
+
+ut cosO
+r(t)= . (Do NOT prove this.)
+—5t° +utsind
+
+Show that wu sin @ = 40.
+
+Taking into account air resistance, the acceleration, a, of a water drop is given by
+
+—0.2x%
+
+a(t)= :
+
+-10-0.2y
+
+where x and y refers to the horizontal and vertical displacement respectively
+of a water drop at time ¢ seconds.
+
+(ii) Show that y=—5(50+usin)e”" —501+5(50+usin8).
+
+(iii) Hence show that y=5 =j+usind-+50in{ OS
+10+0.2usin0
+
+(iv) | How high does the water from the hose reach now?
+Leave your answer to the nearest whole number.
+
+Question 15 continues on page 13

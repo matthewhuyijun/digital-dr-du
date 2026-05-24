@@ -1,0 +1,52 @@
+Solution Marks Comments
+3 marks
+12(c) • Correct solution
+2 marks
+• Transforms the
+integrand via a
+suitable
+substitution or
+equivalent merit
+1 mark
+• Completes the
+square in the
+3
+denominator
+Note: no penalty
+for the answer
+Note: whilst is correct for x ≥ 1,
+the correct answer for x ≤ – 5 would be
+12 (d) (i) 2 marks
+• Correct solution
+1 mark
+• Uses de Moivre’s
+theorem to
+2
+generate the fifth
+roots of unity or
+equivalent merit
+Note: no penalty is
+cis0 is written as 1
+12 (d) (ii) 2 marks
+• Correct solution
+1 mark
+by equating coefficients
+• Finds two
+relationships
+between a and b
+or equivalent
+2
+merit
+2 marks
+12 (d) (iii)
+• Correct solution
+So the roots of are the same as the roots of , excluding x = 1. 1 mark
+• Connects the
+Additionally, as the coefficients of are real, then all complex roots must appear in
+roots of x5 – 1 = 0
+conjugate pairs.
+with the roots of
+x4 + x3 + x2 + x + 1 = 0
+Since is acute,
+2
+or equivalent merit

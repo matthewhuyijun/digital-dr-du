@@ -1,0 +1,56 @@
+iii.
+𝑛
+1 1 1 1(−1)𝑛+1𝑥𝑛+1
+∫ ∑(−1)𝑘𝑥𝑘𝑑𝑥 = ∫ 𝑑𝑥−∫ 𝑑𝑥
+1+𝑥 1+𝑥
+0 0 0
+𝑘=0
+𝑛 1
+(−1)𝑘𝑥𝑘+1 1 𝑥𝑛+1
+[∑ ] = [ln|1+𝑥|]1 −(−1)𝑛+1∫ 𝑑𝑥 1 mark for integrating both sides
+𝑘 +1 0 1+𝑥
+0
+𝑘=0 0
+𝑛
+(−1)𝑘 1 𝑥𝑛+1
+∑ = ln2−(−1)𝑛+1∫ 𝑑𝑥
+𝑘 +1 1+𝑥
+0
+𝑘=0
+Note:Many students integrated without limits and then subsituted 𝑥 = 1 in,
+doing that is not mathematically correct because you neglected the constant!
+There was no penalty,but something to take note of.
+Now,
+1 𝑥𝑛+1 1
+0 ≤ ∫ 𝑑𝑥 ≤ (Proven in part ii.)
+1+𝑥 𝑛+2
+0
+1 𝑥𝑛+1 1
+lim0 ≤ lim ∫ 𝑑𝑥 ≤ lim
+𝑛→∞ 𝑛→∞ 1+𝑥 𝑛→∞𝑛+2
+0
+1 𝑥𝑛+1
+∴ lim ∫ 𝑑𝑥 = 0 (Squeeze Theorem)
+𝑛→∞ 1+𝑥
+0
+Note: It is 𝐯𝐢𝐭𝐚𝐥 that student acknowledge we are trying to prove an equality statement,
+1 1 𝑥𝑛+1
+simply stating that because lim = 0,then ∫ 𝑑𝑥 = 0 is insufficient.
+𝑛→∞𝑛+2 1+𝑥
+0
+1 𝑥𝑛+1
+You must acknowledge the sandwich theorem,or the equivalent idea,i.e.0 ≤ ∫ 𝑑𝑥 ≤ 0,
+1+𝑥
+0
+1 𝑥𝑛+1
+before making the conclusion that ∫ 𝑑𝑥 = 0.
+1+𝑥
+0
+𝑛
+(−1)𝑘+1 1 𝑥𝑛+1
+∴ lim ∑ = ln2− lim(−1)𝑛+1∫ 𝑑𝑥
+𝑛→∞ 𝑘+1 𝑛→∞ 1+𝑥
+0
+𝑘=0
+= ln2−0
+= ln2 1 mark for completing the proof

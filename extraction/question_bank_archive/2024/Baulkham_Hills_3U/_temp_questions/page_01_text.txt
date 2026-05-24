@@ -1,0 +1,33 @@
+Baulkham Hills 2024 Maths Ext 1 Trial HSC
+Section I
+10 marks
+Attempt Questions 1 – 10
+Allow about 15 minutes for this section
+Use the multiple-choice answer page in the writing booklet for Questions 1 – 10.
+1 What is the domain and range of y =2sin −1( 3x )?
+π π
+A. Domain: −3≤ x≤3, range: − ≤ y≤ .
+4 4
+1 1 π π
+B. Domain: − ≤ x≤ , range: − ≤ y≤ .
+3 3 4 4
+C. Domain: −3≤ x≤3, range: −π≤ y≤π.
+1 1
+D. Domain: − ≤ x≤ , range: −π≤ y≤π.
+3 3
+d
+2 Which of the following is equivalent to   arccos ( 2x )  ?
+dx
+1
+A. −
+2 1−4x2
+2
+B. −
+1−4x2
+2
+C.
+4x2 −1
+1
+D.
+2 1−4x2
+– 2 –

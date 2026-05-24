@@ -1,0 +1,28 @@
+\subsection*{Question 15 (16 marks)}
+\begin{parts}
+\part A hose situated at the origin sprays water with initial speed $u$ m/s and at an angle of $\theta$ to the positive $x$-axis. The hose sprays water to a height of 80 m. We will consider the motion of one water particle in the spray.
+\begin{subparts}
+\subpart Assuming no air resistance, the position vector of the particle, $\vec{r}(t)$, where $t$ is the time in seconds after the water starts to spray, is given by:
+\[ \vec{r}(t) = \begin{pmatrix} u t \cos\theta \\ -5 t^2 + u t \sin\theta \end{pmatrix} \]
+(Do NOT prove this.) \\
+Show that $u \sin\theta = 40$. \hfill [2]
+\subpart Taking into account air resistance, the acceleration, $\vec{a}(t)$, of a water drop is given by:
+\[ \vec{a}(t) = \begin{pmatrix} -0.2 \dot{x} \\ -10 - 0.2 \dot{y} \end{pmatrix} \]
+where $x$ and $y$ refer to the horizontal and vertical displacement respectively of a water drop at time $t$ seconds. \\
+Show that:
+\[ y = -5(50 + u \sin\theta) e^{-0.2t} - 50t + 5(50 + u \sin\theta) \] \hfill [4]
+\subpart Hence show that:
+\[ y = -5\left( \dot{y} - u \sin\theta - 50 \ln\left( \frac{10 + 0.2\dot{y}}{10 + 0.2 u \sin\theta} \right) \right) \] \hfill [3]
+\subpart How high does the water from the hose reach now? Leave your answer to the nearest whole number. \hfill [1]
+\end{subparts}
+\part Suppose $f$ and $g$ are real-valued continuous functions defined on $[0, a]$, where $a > 0$, that satisfy the conditions:
+\[ f(x) = f(a-x) \]
+and
+\[ g(x) + g(a-x) = m, \quad \text{where } m \text{ is a constant.} \]
+\begin{subparts}
+\subpart Show that:
+\[ \int_{0}^{a} f(x) g(x) \, dx = \frac{m}{2} \int_{0}^{a} f(x) \, dx \] \hfill [3]
+\subpart Hence evaluate:
+\[ \int_{0}^{\pi} x \sin x \cos^4 x \, dx \] \hfill [3]
+\end{subparts}
+\end{parts}

@@ -1,0 +1,5 @@
+⌠ 1
+(d) Find  dx. 2
+⌡ 64−49x2
+(e) (i) Express cosx− 3 sinx in the form Rcos ( x+α) for R >0 and α acute. 2
+8

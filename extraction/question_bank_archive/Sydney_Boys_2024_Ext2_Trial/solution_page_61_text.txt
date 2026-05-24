@@ -1,0 +1,2 @@
+(c) Let n be an integer, such that n ≠ 1.
+(i) Prove that 2

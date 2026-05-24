@@ -1,0 +1,19 @@
+% ============================================================
+% Fort Street High School — 2024 Trial HSC Mathematics Extension 2
+% Question 06 (Section I — Multiple Choice)
+% Source: Fort Street 2024 Trial Paper (PDF, text-layer extraction)
+% Transcribed: 2026-05-24
+% ============================================================
+
+\textbf{Question 6} \hfill [1 mark]
+
+The complex number $z = a + ib$, where $0 < a < b$.
+
+Which of the following best describes the complex number $z^4$?
+
+\begin{enumerate}[(A)]
+    \item $\operatorname{Re}(z^4) < 0$
+    \item $\operatorname{Re}(z^4) \leq 0$
+    \item $\operatorname{Im}(z^4) < 0$
+    \item $\operatorname{Im}(z^4) \leq 0$
+\end{enumerate}

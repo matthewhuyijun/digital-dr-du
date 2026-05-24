@@ -1,0 +1,15 @@
+lOMoARcPSD|44008116
+π
+⌠2
+(b) Let I = sin2n+3θ cos5θ dθ, and n=0,1,2,......
+
+n
+⌡
+0
+n+1
+(i) Prove that I = I for n≥1. 3
+n n+4 n−1
+Marker’s Feedback:
+Poorly answered or not answered at all.
+-43-
+Downloaded by matthew hu (matthewhuyijun@gmail.com)

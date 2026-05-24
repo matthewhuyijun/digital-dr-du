@@ -1,0 +1,19 @@
+% ============================================================
+% Fort Street High School — 2024 Trial HSC Mathematics Extension 2
+% Question 01 (Section I — Multiple Choice)
+% Source: Fort Street 2024 Trial Paper (PDF, text-layer extraction)
+% Transcribed: 2026-05-24
+% ============================================================
+
+\textbf{Question 1} \hfill [1 mark]
+
+Let $\mathbf{a} = \begin{pmatrix} 1 \\ 2 \\ 3 \end{pmatrix}$ and $\mathbf{b} = \begin{pmatrix} 3 \\ -1 \\ 2 \end{pmatrix}$.
+
+Which of the following is the value of $\mathbf{a} \cdot (\mathbf{a} - 3\mathbf{b})$?
+
+\begin{enumerate}[(A)]
+    \item $-7$
+    \item $0$
+    \item $3$
+    \item $6$
+\end{enumerate}

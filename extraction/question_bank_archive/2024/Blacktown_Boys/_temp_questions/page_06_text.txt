@@ -1,0 +1,53 @@
+BBHS 2024 HSC Mathematics Extension 2 Trial Examination BBHS 2024 HSC Mathematics Extension 2 Trial Examination
+Q6 A 14kilogrammass moves in a straight line under the action of a variable force (cid:1832), Q9 On the Argand diagram below, points (cid:1827)and (cid:1828)correspond to the complex numbers
+so that its velocity (cid:1874)(cid:1865)(cid:1871)(cid:2879)(cid:2869)when it is (cid:1876)metres from the origin is given by (cid:1878) and (cid:1878) respectively. Given that (cid:1839)is the midpoint of the interval (cid:1827)(cid:1828)and (cid:1843)(cid:1839)is
+(cid:2869) (cid:2870)
+(cid:1874)=(cid:958)5(cid:1876)(cid:3398)(cid:1876)(cid:2871)+10. The force (cid:1832)acting on the mass is given by drawn perpendicular to(cid:1827)(cid:1828), and (cid:1843)(cid:1839)=(cid:1827)(cid:1839)=(cid:1828)(cid:1839).If (cid:1843) corresponds to the complex
+number (cid:2033), what is the correct expression for (cid:2033)?
+A. 14(cid:3493)5(cid:1876)(cid:3398)(cid:1876)(cid:2871)+10
+B. 14(5(cid:1876)(cid:2870)(cid:3398)(cid:1876)(cid:2872)+10(cid:1876))
+C. 7(5(cid:3398)3(cid:1876)(cid:2870))
+D. 7(5(cid:1876)(cid:3398)(cid:1876)(cid:2871)+10)
+(cid:3028) (cid:1856)(cid:1876) A. (cid:1878) (cid:2869) +(cid:1878) (cid:2870)+(cid:1861)(cid:4672) (cid:1878) (cid:2869) (cid:3398)(cid:1878) (cid:2870)(cid:4673)
+Q7 Which expression is equal to (cid:3505) ? 2 2
+(cid:2879)(cid:2871)(cid:958)7(cid:3398)6(cid:1876)(cid:3398)(cid:1876)(cid:2870)
+(cid:1878) +(cid:1878) (cid:1878) +(cid:1878)
+(cid:1853)(cid:3398)3 B. (cid:2869) (cid:2870)+(cid:1861)(cid:3436) (cid:2869) (cid:2870)(cid:3440)
+A. sin(cid:2879)(cid:2869)(cid:3436) (cid:3440) 2 2
+2
+(cid:1878) (cid:3398)(cid:1878)
+(cid:1853)(cid:3398)3 C. (cid:1861)(cid:4672) (cid:2869) (cid:2870)(cid:4673)
+B. sin(cid:2879)(cid:2869)(cid:3436) (cid:3440) 2
+4
+(cid:1878) +(cid:1878)
+(cid:1853)+3 D. (cid:1861)(cid:3436) (cid:2869) (cid:2870)(cid:3440)
+C. sin(cid:2879)(cid:2869)(cid:3436) (cid:3440) 2
+2
+(cid:1853)+3
+D. sin(cid:2879)(cid:2869)(cid:3436) (cid:3440)
+4
+Q10 Without evaluating the integrals, which of the followingequals to zero?
+(cid:2870)
+A. (cid:3505) |(cid:1876)(cid:2870)(cid:3398)10|(cid:1856)(cid:1876)
+Q8 What is the simplest expression of
+(cid:2879)(cid:2870)
+1 1 1 1
+Arg(cid:3436) (cid:3440)+Arg(cid:3436) (cid:3440)+Arg(cid:3436) (cid:3440)+(cid:1710)+Arg(cid:3436) (cid:3440)? (cid:2869)
+1+(cid:1861) (1+(cid:1861))(cid:2870) (1+(cid:1861))(cid:2871) (1+(cid:1861))(cid:2870)(cid:2868) B. (cid:3505) ((cid:1876)(cid:2870)(cid:3398)1)(1(cid:3398)(cid:1876)(cid:2870))(cid:2873)(cid:1856)(cid:1876)
+(cid:2879)(cid:2869)
+(cid:2024)
+A. (cid:3398) (cid:3095)
+4 (cid:2872)cos(cid:2871)(cid:1876)+1
+C. (cid:3505) (cid:1856)(cid:1876)
+(cid:3095) cos(cid:2870)(cid:1876)
+(cid:2024) (cid:2879)(cid:2872)
+B. (cid:3398)
+2
+(cid:3095)
+(cid:2870)sin(cid:2871)(cid:1876)cos(cid:1876)
+C. (cid:2024) 4 D. (cid:3505) (cid:2879) (cid:3095) (cid:2870) 2 (cid:1856)(cid:1876)
+(cid:2024)
+D.
+2
+End of Section I
+-5- -6-

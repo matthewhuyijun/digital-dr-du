@@ -1,0 +1,25 @@
+Question 14 (continued)
+
+(b) A shape ABCD is formed by taking an equilateral triangle of side length 2" (n is a positive integer)
+and removing an equilateral triangle of side length 1 from one of its corners.
+
+2"
+
+A trapezium tile, see diagram below, consists of three equilateral triangles of side
+
+length 1 unit. z
+
+(i) Prove using induction that trapezium tiles, can fully cover the shape without
+any overlapping for all positive integers n.
+
+t est fow y=}
+
+| teapetium 4 le covers the shape
+
+Assunre the Statement is tee for nok kez?"
+
+Hence te _prek Tene for make(
+RTP = Tespezinnr tiles con cower the shape below _
+
+Par
+

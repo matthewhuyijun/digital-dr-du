@@ -1,0 +1,57 @@
+2014 SPECMATH EXAM 2 8
+Question 18
+A body on a horizontal smooth plane is acted upon by four forces, F, F , F and F , as shown.
+~1 ~2 ~3 ~4
+The forceF acts in a northerly direction and the force F acts in a westerly direction.
+~1 ~4
+F
+~1
+F
+~2
+N
+60°
+F 60°
+~4
+150° W E
+S
+F
+~3
+Given that F =1, F =2, F =4 and F =5, the motion of the body is such that it
+~1 ~2 ~3 ~4
+A. is in equilibrium.
+B. moves to the west.
+C. moves to the north.
+D. moves in the direction 30° south of west.
+E. moves to the east.
+4 The velocity vector of a 5 kg mass moving in the Cartesian plane is given by
+Question 19
+The velocity vector of a 5 kg mass moving in the cartesian plane is given by v(t)=3sin(2t)i +4cos(2t)j,
+where velocity components are measured in m/s. ~ ~ ~
+where the velocity components are measured in metres per second.
+During its motion, the maximum magnitude of the net force, in newtons, acting on the mass is
+A. 8
+During its motion, what is the magnitude of the maximum net force, in Newtons, acting on the
+B. 30
+mass?
+C. 40
+D. 50 A. 30
+E. 70
+B. 40
+C. 50
+D. 70
+5 A particle travelling in a straight line has velocity v m/s at time t s.
+Its acceleration is given by .
+Its velocity is 50 m/s initially and is reduced to 3 m/s.
+Which one of the following is an expression for the time taken in seconds for this to occur?
+A. B.
+SECTION 1 – continued
+C. D.
+6 A particle is undergoing simple harmonic motion with velocity v given by
+v2 = 4 – (x + 1)2.
+Initially the particle was 1 m to the left of O moving to the right at 2 m/s.
+Which one of the following could be the acceleration a ?
+A.
+B.
+C.
+D.
+– 3 –

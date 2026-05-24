@@ -1,0 +1,24 @@
+# Question 12
+
+## Part a
+Find $\int \tan x \ln(\cos x) \, dx$.
+*(2 marks)*
+
+## Part b
+Explain geometrically why $\int_1^e \ln x \, dx + \int_0^1 e^x \, dx = e$.
+*(2 marks)*
+
+## Part c
+Let $z = \cos \theta + i \sin \theta$.
+1. Find the six roots of $z^6 = -1$ and plot them on an Argand diagram. *(2 marks)*
+2. Hence, or otherwise, find the four roots of $z^4 - z^2 + 1 = 0$. *(2 marks)*
+
+## Part d
+The 4 complex numbers $z_1, z_2, z_3, z_4$ are represented by the points $Z_1, Z_2, Z_3, Z_4$ on an Argand diagram. In the diagram $Z_1Z_2Z_3Z_4$ is a rectangle where the dimensions are such that $2Z_1Z_2 = Z_2Z_3$.
+
+![Argand Diagram Rectangle](diagram.png)
+
+Let $z_2 = \sqrt{3} + i$ and $z_3 = 4\sqrt{3} + 4i$.
+1. Find the complex number $z_1$ in Cartesian form. *(2 marks)*
+2. Find the complex number $z_4$ in Cartesian form. *(2 marks)*
+3. Prove that $\arg\left(\frac{z_4 - z_2}{z_3 - z_1}\right) = \tan^{-1}\frac{4}{3}$. *(3 marks)*

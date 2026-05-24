@@ -1,0 +1,65 @@
+B. A sequence Uj, Uz, U3... is such that forn € Z*:
+1 + +2
+=-, Uni, =U, +———
+Uy 4 nt1 "TMD
+I. Prove by mathematical induction that forn € Z*:
+Un = aL i gone
+"4 7
+Solution Comment(s)
+Base Case: Prove true for n = 1. Students generally performed well on this question.
+W= aL 1 Qr-1t1
+1 3 1
+-1-2°
+“4
+_il
+4
+
+Hence, true forn = 1.
+
+Induction Hypothesis: Assume true forn = k.
+1
+vk
+
+uw=n —Q-kt1
+
+ee4
+Inductive Step: Prove true forn = k + 1, i.e. Prove
+that:
+
+_ 1. — 2-(k+D4+1
+
+k+1
+1 -k
+
+k+1
+
+9
+4
+_9
+4
+
+Using the given expression for U;41 and the
+expression for Ux from the induction hypothesis:
+
+1 -k
+me ST EEED
+
+9
+
+—k+1 -k
+“| -; kat?
+a
+2 -k) _9-k
+“a -(;- wen) (@x2)-2*)
+9 (k+t
+a -k(2 —
+“a (gern) 2"@-D
+aa
+
+Hence, by the principle of mathematical induction:
+
+up = —-—- 27-741
+n
+
+4 on
+

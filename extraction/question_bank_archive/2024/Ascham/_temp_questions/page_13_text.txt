@@ -1,0 +1,13 @@
+13
+Ascham School 2024 Year 12 Trial Mathematics Extension 2 Examination
+Question 16 continued…
+c A particle with acceleration x , displacement x and velocity v at time t moves such
+π
+that x=2v−tan−1v−2+ .
+4
+Initially the particle is at the origin and the velocity is 1.
+i dv v ( 1+v2 ) 2
+Show that v = .
+dx 1+2v2
+ii Find the time taken for the particle to reach a velocity of 7. 3
+The end! ☺

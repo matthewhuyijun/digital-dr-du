@@ -1,0 +1,17 @@
+Question 11 (continued)
+(c) A quartic equation
+iA+(3-7)2 + (21 + 172+ (51 - 15))z + 45=0
+
+has 4 distinct roots, z1, z2, 23, and z4 which are represented by point A, B, C, and D
+respectively.
+It is given z) =—3i, z3= 3, and Im(zs) > 0
+
+COMMENT:
+
+It appeared as though students didn’t know how to apply the sum and product of roots when the
+coefficients are complex. It also appeared that students were unfamiliar with naming quadrilaterals in
+order of its vertices.
+
+Some students would benefit in asking themselves the question “Does my answer(s) seem reasonable?”
+Reasonable in the sense that they are not unnecessarily complicated, as there is no need for that (from
+an examiners point of view)

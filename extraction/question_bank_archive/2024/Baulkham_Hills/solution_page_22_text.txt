@@ -1,0 +1,61 @@
+Solution Marks Comments
+4 marks
+15(b) (ii)
+• Correct solution
+3 marks
+• Attempts to link the
+two acceleration
+equations and
+makes significant
+progress towards
+the final solution
+2 marks
+• Finds a primitive
+4 for x and t in terms
+of v
+1 mark
+• Finds a primitive
+for x or t in terms of
+v
+15(c) (i) Let r be an irrational number and that 3 marks
+• Correct solution
+i.e. is rational also are coprime 2 marks
+• Shows that r is a
+factor of p3 or
+3 equivalent merit
+1 mark
+⸫ r is a factor of p3 • Attempts proof by
+however rq3 is irrational as r is irrational, yet p3 is rational ( ) contradiction or
+equivalent merit
+There are 4 key parts
+15(c) (ii) of the induction;
+When n = 1 1. Proving the result
+true for n = 1
+2. Clearly stating the
+assumption and
+what is to be
+Which is irrational
+proven
+Hence the result is true for n = 1
+3. Using the
+Assume the result is true for assumption in the
+proof and
+acknowledges the
+condition for (i)
+Prove the result is true for n=k+1
+4. Correctly proving
+the required
+3
+statement
+PROOF:
+3 marks
+• Successfully does
+all of the 4 key parts
+2 marks
+• Successfully does 3
+of the 4 key parts
+1 mark
+• Successfully does 2
+from part (i) the cube root of an irrational number is also irrational of the 4 key parts
+Hence the result is true for n = k + 1, if it is true for n = k
+Since the result is true for n = 1, then it is true by induction.

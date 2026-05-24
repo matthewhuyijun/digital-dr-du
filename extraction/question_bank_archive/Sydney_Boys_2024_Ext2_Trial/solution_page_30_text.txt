@@ -1,0 +1,10 @@
+yÄ= ¡g;y_ = ¡gt+C, where C is the initial velocity.
+Since the item is dropped from a fixed height, the initial velocity is 0 m/S.
+Speed is jy_j:
+1 1
+y_ = ¡g £
+3k 3k
+¯ µ ¶¯ ¯ ¯
+¯ ¯ ¯ g ¯
+¯ ¯ =¯ ¯
+¯ ¯ ¯3k ¯

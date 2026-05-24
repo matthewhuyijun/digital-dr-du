@@ -1,0 +1,43 @@
+4. Which of the following is the equation of the tangent to y = cos−1x at x = 0?
+A. 2x+2y+π = 0
+B. 2x+2y−π = 0
+C. 2x−2y+π = 0
+D. 2x−2y−π = 0
+5. Which of the following vectors has the greatest magnitude?
+y
+A
+B
+O x
+u
+D ˜
+C
+−→
+A. proj OA
+u
+˜
+−−→
+B. proj OB
+u
+˜
+−−→
+C. proj OC
+u
+˜
+−−→
+D. proj OD
+u
+˜
+6. What is the range of the function y = tan−1(sinx)?
+(cid:104) π π(cid:105)
+A. y ∈ − ,
+2 2
+(cid:16) π π(cid:17)
+B. y ∈ − ,
+2 2
+(cid:104) π π(cid:105)
+C. y ∈ − ,
+4 4
+(cid:16) π π(cid:17)
+D. y ∈ − ,
+4 4
+−3−

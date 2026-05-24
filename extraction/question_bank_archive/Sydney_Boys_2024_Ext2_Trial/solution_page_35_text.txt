@@ -1,0 +1,56 @@
+B. A sequence = , = , = … is such that for > ∈ ℤ(:
+& $ '
+1 1
+= = , = = = + +2")
+& 4 )(& ) >(>+1)
+I. Prove by mathematical induction that for > ∈ ℤ(: 3
+9 1
+= = − −2")(&
+) 4 >
+Solution Comment(s)
+Base Case: Prove true for > = 1. Students generally performed well on this question.
+9 1
+= = − −2"&(&
+& 4 1
+9
+= −1−2#
+4
+1
+=
+4
+Hence, true for > = 1.
+Induction Hypothesis: Assume true for > = D.
+9 1
+= = − −2"*(&
+* 4 D
+Inductive Step: Prove true for > = D +1, i.e. Prove
+that:
+9 1
+= = − −2"(*(&)(&
+*(& 4 D +1
+9 1
+= − −2"*
+4 D +1
+Using the given expression for = and the
+)(&
+expression for = from the induction hypothesis:
+*
+1
+= = = + +2"*
+*(& * D(D +1)
+9 1 1
+= − −2"*(& + +2"*
+4 D D(D +1)
+9 1 1
+= −E − F−G(2×2"*)−2"*I
+4 D D(D +1)
+9 D +1−1
+= −E F−2"*(2−1)
+4 D(D +1)
+9 1
+= − −2"*
+4 D +1
+Hence, by the principle of mathematical induction:
+9 1
+= = − −2")(&
+) 4 >

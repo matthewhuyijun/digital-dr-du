@@ -1,0 +1,37 @@
+Question 15 Solutions (continued)
+
+(a) (ii) Method 1 (continued)
+
+B= (s0+usind)e™ -50
+
+t=0,y=0
+
+| av=| (s0+usind)e" soar
+0
+
+0
+“.y-0=[-5(50+usin @)e°" —sor],
+yp =-5(50+usin@)e°* —50r-[-5(50+usin@)-0]
+
+oy =—5(50+usin @)e°" —50t+5(50+usin 6)
+
+Method 2: Same start as Method 1
+
+af u dv=-h dt
+50+v 5
+
+sIn(50+¥)=—21+C [t=0, v=50+usin 0]
+
+-.C=In(50+y)
+
+-.In(50+v)—In(50+usin 6) = -3!
+
+inf 20+” _\__o 9
+50+usind
+
+_ d50+v = eot
+"50+usin@
+
+2.50+v=(50+usin)e°*
+
+2.v=(50+usin@)e°" —50

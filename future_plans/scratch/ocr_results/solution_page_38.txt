@@ -1,0 +1,33 @@
+Section IT Question 14 Solutions 16 Marks
+
+(a) A particle P is projected from the origin with initial speed V m/s at an angle 45°
+above the positive x-axis.
+
+The position vector of the particle, r (4), where ¢ is the time in seconds after the
+particle is projected, is given by
+
+r(t)= : (Do NOT prove this)
+
+(i) Show that the equation of the trajectory of P is 2
+ay x2
+yx ye x?
+
+<a o
+a fk -
+=. = 22 VIG
+5 SHS t+ NM flex
+pC) + x (ae
+—— 3 : cone’ ~
+__ve _ — =
+yor = 2 oa
+Y= % 4 x
+Marking Scheme Marker’s comments
+2 marks — Correct solution - This question was done well by majority of
+
+the candidates.
+
+x2
+v
+
+1 mark — Obtaining t =
+

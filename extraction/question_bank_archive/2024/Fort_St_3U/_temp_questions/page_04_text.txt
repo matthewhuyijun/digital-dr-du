@@ -1,0 +1,33 @@
+7. In the graph below, y = P' ( x ) represents the first derivative of a polynomial P ( x ) of
+( )
+degree 4, where P x has a multiple root.
+( )
+Which of the following could be true about the polynomial P x ?
+A. x=−1 is a root of multiplicity 3.
+B. x=0 is a root of multiplicity 2.
+C. x=2 is a root of multiplicity 2.
+D. x=2 is a root of multiplicity 3.
+8. The derivative of f
+(
+x
+)=2x2cos−1(
+2x
+)
+is:
+−8x
+A.
+1−2x2
+−8x
+B.
+1−4x2
+−4x2
+C. +4xcos
+−1
+2x
+1−2x2
+−4x2
+D. +4xcos
+−1
+2x
+1−4x2
+5

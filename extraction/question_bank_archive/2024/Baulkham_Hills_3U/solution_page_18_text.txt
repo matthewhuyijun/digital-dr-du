@@ -1,0 +1,49 @@
+Question 12 (continued)
+Sample solution Suggested marking criteria
+(c) (ii) (continued)
+Treating (EEE) as one item, there are 6 positions for the (EEE), place the Fs
+(one on each side of the (EEE)) and arrange the remaining letters:
+_ (EEE) _ _ _ _ _ _ 1 × 6 × 5! =6×5!
+  
+F left F right remaining
+of (EEE) of (EEE) letters
+_ _ (EEE) _ _ _ _ _ 2 × 5 × 5! =10×5!
+  
+F left F right remaining
+of (EEE) of (EEE) letters
+_ _ _ (EEE) _ _ _ _ 3 × 4 × 5! =12×5!
+  
+F left F right remaining
+of (EEE) of (EEE) letters
+_ _ _ _ (EEE) _ _ _ 4×3×5!=12×5!
+_ _ _ _ _ (EEE) _ _ 5×2×5!=10×5!
+_ _ _ _ _ _ (EEE) _ 6×1×5!=6×5!
+Total number of ways=(6+10+12+12+10+6)×5!
+=6720
+There are 6 ways to leave 3 spaces between the Fs, the (EEE) can be placed
+between the Fs in 1 way each:
+F_ _ _ F _ _ _ _ _
+_ F_ _ _ F _ _ _ _
+_ _ F_ _ _ F _ _ _
+_ _ _ F_ _ _ F _ _
+_ _ _ _ F_ _ _ F _
+_ _ _ _ _ F_ _ _ F
+5 ways to leave 4 spaces between the Fs, the (EEE) can be placed between
+the Fs in 2 ways each:
+F_ _ _ _ F _ _ _ _  either: F (EEE) _ F _ _ _ _ or F _ (EEE) F _ _ _ _
+_ F_ _ _ _ F _ _ _  either: _ F (EEE) _ F _ _ _ or _ F _ (EEE) F _ _ _
+_ _ F_ _ _ _ F _ _ etc…
+_ _ _ F_ _ _ _ F _
+_ _ _ _ F_ _ _ _ F
+4 ways to leave 5 spaces between the Fs, the (EEE) can be placed between
+the Fs in 3 ways each.
+3 ways to leave 6 spaces between the Fs, the (EEE) can be placed between
+the Fs in 4 ways each.
+2 ways to leave 7 spaces between the Fs, the (EEE) can be placed between
+the Fs in 5 ways each.
+1 way to leave 8 spaces between the Fs, the (EEE) can be placed between the
+Fs in 6 ways each.
+For each of these, 5! ways of arranging the remaining letters:
+Total number of ways
+=(6×1+5×2+4×3+3×4+2×5+1×6)×5!
+=6720

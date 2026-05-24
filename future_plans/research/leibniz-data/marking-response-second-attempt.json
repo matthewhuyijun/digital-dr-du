@@ -1,0 +1,49 @@
+{
+    "success": true,
+    "data": {
+        "pdfUrl": "https://qmyohghqywosevwbhygb.supabase.co/storage/v1/object/sign/validation-pdfs/831fd2aa-6936-4886-a30d-c8d9216f908f/0cff2d7a-554e-44dc-a29b-302405834818/8a2756ae-a44e-4187-b2bf-278b57f82073.pdf?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9iNWEzZDk0Ny1iNDZmLTRhNTQtYTliMy0wMWMxOGU4YzExOTgiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJ2YWxpZGF0aW9uLXBkZnMvODMxZmQyYWEtNjkzNi00ODg2LWEzMGQtYzhkOTIxNmY5MDhmLzBjZmYyZDdhLTU1NGUtNDRkYy1hMjliLTMwMjQwNTgzNDgxOC84YTI3NTZhZS1hNDRlLTQxODctYjJiZi0yNzhiNTdmODIwNzMucGRmIiwiaWF0IjoxNzc2Mjk2Mzc0LCJleHAiOjE3NzYyOTk5NzR9.xvOEEoq-_Ye9H91AYlqKUwf9B87dOWbso5XLc6iw3yg",
+        "pdfPath": "831fd2aa-6936-4886-a30d-c8d9216f908f/0cff2d7a-554e-44dc-a29b-302405834818/8a2756ae-a44e-4187-b2bf-278b57f82073.pdf",
+        "marksAwarded": 4,
+        "totalMarks": 4,
+        "isCorrect": true,
+        "feedback": "Marks Awarded: 4/4\nReasoning: The student correctly performed the partial fraction decomposition, solved for all constants accurately, and integrated each term correctly including the constant of integration.\n\n1. Excellent identification of the partial fraction form $\\frac{A}{x-3} + \\frac{Bx+C}{x^2+1}$ for the linear and irreducible quadratic factors.\n2. The constants $A=4$, $B=1$, and $C=2$ were correctly determined using a logical substitution method.\n3. The integration of $\\frac{x}{x^2+1}$ was handled correctly by identifying the need for the $\\frac{1}{2}$ factor to produce $\\frac{1}{2} \\ln(x^2+1)$.\n4. The final expression is mathematically rigorous, including absolute value signs for the logarithm and the constant of integration $+C$.",
+        "reasoning": "The student correctly performed the partial fraction decomposition, solved for all constants accurately, and integrated each term correctly including the constant of integration.",
+        "extractedLatex": "\\text{let } \\frac{5x^2 - x - 2}{(x-3)(x^2+1)} = \\frac{A}{x-3} + \\frac{Bx+C}{x^2+1} \\\\\n5x^2 - x - 2 = A(x^2+1) + (Bx+C)(x-3) \\\\\nx=3 \\quad 40 = 10A \\quad A=4 \\\\\nx=0 \\quad -2 = A - 3C \\\\\n3C = A+2 = 6 \\quad C=2 \\\\\nx=1 \\quad 2 = 2A - 2(B+C) \\\\\n2 = 8 - 2(B+2) \\\\\n2(B+2) = 6 \\\\\nB=1 \\\\\nI = \\int \\frac{4}{x-3} + \\frac{x+2}{x^2+1} dx \\\\\n= \\int \\frac{4}{x-3} + \\frac{x}{x^2+1} + \\frac{2}{x^2+1} dx \\\\\n= 4 \\ln|x-3| + \\frac{1}{2} \\ln(x^2+1) + 2 \\tan^{-1}x + C",
+        "latexConfidence": 0.8200000000000001,
+        "annotations": [
+            {
+                "page": 1,
+                "type": "correct",
+                "boundingBox": {"x": 0.158, "y": 0.078, "width": 0.514, "height": 0.053},
+                "label": "Excellent identification of the partial fraction form $\\frac{A}{x-3} + \\frac{Bx+C}{x^2+1}$ for the linear and irreducible quadratic factors."
+            },
+            {
+                "page": 1,
+                "type": "correct",
+                "boundingBox": {"x": 0.163, "y": 0.178, "width": 0.445, "height": 0.227},
+                "label": "The constants $A=4$, $B=1$, and $C=2$ were correctly determined using a logical substitution method."
+            },
+            {
+                "page": 1,
+                "type": "correct",
+                "boundingBox": {"x": 0.384, "y": 0.485, "width": 0.067, "height": 0.043},
+                "label": "The integration of $\\frac{x}{x^2+1}$ was handled correctly by identifying the need for the $\\frac{1}{2}$ factor to produce $\\frac{1}{2} \\ln(x^2+1)$."
+            },
+            {
+                "page": 1,
+                "type": "correct",
+                "boundingBox": {"x": 0.181, "y": 0.543, "width": 0.569, "height": 0.033},
+                "label": "The final expression is mathematically rigorous, including absolute value signs for the logarithm $|x-3|$ and the constant of integration $+C$."
+            },
+            {
+                "page": 1,
+                "type": "error",
+                "boundingBox": {"x": 0.599, "y": 0.488, "width": 0.039, "height": 0.023},
+                "label": "Notation error: The student wrote $dl$ instead of $dx$ in the second integral line."
+            }
+        ],
+        "pageCount": 1,
+        "originalSizeBytes": 326356,
+        "compressedSizeBytes": 326356
+    }
+}

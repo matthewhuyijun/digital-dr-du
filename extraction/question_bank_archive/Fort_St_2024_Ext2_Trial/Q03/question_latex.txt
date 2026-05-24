@@ -1,0 +1,17 @@
+% ============================================================
+% Fort Street High School — 2024 Trial HSC Mathematics Extension 2
+% Question 03 (Section I — Multiple Choice)
+% Source: Fort Street 2024 Trial Paper (PDF, text-layer extraction)
+% Transcribed: 2026-05-24
+% ============================================================
+
+\textbf{Question 3} \hfill [1 mark]
+
+What is the value of $\displaystyle\int_0^{\pi/2} x \sin x \, dx$?
+
+\begin{enumerate}[(A)]
+    \item $\dfrac{\pi}{4}$
+    \item $\dfrac{\pi}{2}$
+    \item $\pi$
+    \item $1$
+\end{enumerate}

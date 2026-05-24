@@ -1,0 +1,51 @@
+θ
+3 If t =tan , which of the following expressions represents secθ+tanθ?
+2
+1+t
+A.
+1−t
+1−t
+B.
+1+t
+2
+1+t
+C.  
+1−t
+2
+1−t
+D.  
+1+t
+5 π
+4 What is the value of sin2A given tanA=− and − < A<0?
+12 2
+60
+A.
+169
+60
+B. −
+169
+120
+C.
+169
+120
+D. −
+169
+dy
+5 Which of the following is a solution to the differential equation =1+x+ y2 +xy2
+dx
+with initial condition y
+(
+0
+)=0?
+( 2)
+x
+A. y =tan x+
+2
+( )
+B. y =tan ln1+x
+2
+x
+x+
+C. y =e 2 −1
+D. y = x
+– 3 –

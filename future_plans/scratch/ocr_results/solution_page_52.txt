@@ -1,0 +1,53 @@
+Question 15 Solutions (continued)
+
+(a) (continued)
+
+10+0.2usin@
+
+. . 10+0.2y
+ii) Hence show that yas] +usind+s0n{ #022) 3
+
+From (a) (ii):
+
+(1): y+ 50 = (504+ usina) e~ %-7#
+
+50+ y
+Q): e702 = —=*” — and so
+50+ usina
+50+ y
+= 0.21 = Inf 2 —
+50+ usina
+
+(3): ransin( eee) [+5]
+
+10+ 0.2 usina
+
+Also (4): y=—5 (50+ usina) e~ 9-7" — 50 + 5( 50+ usina)
+
+Substitute (1) & (3) into (4):
+
+10+0.25
+
+y=—5(y+50) — 50 X}-SIn
+> ‘ } ( ( 10+ 0.2usina
+
+)) + 5(50+ usina)
+
+10+ 0.25
+
+= 5]-y + 50 In} —————_| + usina |- 250+ 250
+10+ 0.2usina
+
+10+ 0.2y :
+=5}-y + 50 In|] ———— | +usina
+10+ 0.2usina
+
+Comment: This is a ‘Show that’ and also “Hence” question.
+This is not the first time students have had such questions.
+Hopefully, the concept will sink in before the HSC.
+
+Students need to put in all the steps, but many found this hard with their bad setting out.
+Bad handwriting is one thing, but atrocious setting out takes all this to another level.
+
+Students who opted for an alternative solution that did not rely on ‘Hence’ could not get full
+marks.

@@ -1,0 +1,13 @@
+12
+Ascham School 2024 Year 12 Trial Mathematics Extension 2 Examination
+Question 16 – Begin a new writing booklet
+cosx 3
+Find ∫ dx.
+a
+1+cosx
+b i Show that cos4θ=8cos4θ−8cos2θ+1 using any method. 3
+ii Hence solve 16x4 −16x2 +1=0. 2
+iii π 5π 2
+Hence, or otherwise, find the exact values of cos  and cos .
+12 12 
+Question 16 continues on the next page…

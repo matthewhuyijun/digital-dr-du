@@ -1,0 +1,43 @@
+consistency. If those who
+made the SHM mistake had
+done this, they could
+possibly have corrected
+their answer in this section.
+Part (iii) was handled very
+(iii) From (ii),
+well in general.
+𝑑𝑥
+=2−𝑥
+𝑑𝑡
+so First mark for correct
+𝑑𝑥 1 integration/general solution.
+(cid:3505) ⋅ 𝑑𝑡 =(cid:3505)𝑑𝑡
+𝑑𝑡 2−𝑥
+Second mark for using
+𝑑𝑥 boundary conditions to
+⟹ (cid:3505) =(cid:3505)𝑑𝑡
+2−𝑥 1 specialise the equation and
+make 𝑥 the subject.
+−log|2−𝑥|=𝑡+𝐶
+Candidates did not have to
+Using the boundary conditions: 𝑥 = 0 @ 𝑡 = 0: justify that |2−𝑥| = 2−𝑥
+𝐶 = −log2 here since it was implied by
+part (ii). That said, you
+So
+should always state why the
+−log|2−𝑥|= 𝑡−log2 absolute value in the
+argument of a logarithm
+Also, 0≤𝑥 < 2, so 2−𝑥 >0, hence log|𝑥−2|=log(𝑥−2). We have
+may be ignored.
+then
+2 Must have given the
+𝑡 =log(cid:3436) (cid:3440)
+2−𝑥 conclusion in the form
+𝑥 = 𝑥(𝑡)
+giving
+(i.e. not leave in the form
+2−𝑥
+𝑒(cid:2879)(cid:3047) = 𝑡 = 𝑡(𝑥) after integration)
+2 since the question required
+so 1 so.
+𝑥 = 2(1−𝑒(cid:2879)(cid:3047))

@@ -1,0 +1,39 @@
+5g
+v = when it reaches the ground.
+6k
+5g g 2 1
+¡kt
+= 1 ¡ e3
+6k k 3
+µ ¶
+5 2 1
+¡kt
+= 1 ¡ e3
+6 3
+2 1 1
+¡kt
+) e3 =
+3 6
+1 1
+¡kt
+e3 =
+4
+1
+¡ kt = ¡2ln2
+3
+6ln2 + 1
+t =
+3k
+Marker's Comments: In general this question was done well with a few silly mistakes
+here and there. The intention of the question was to take the
+downward direction as positive, which makes most things
+simpler(cid:17)
+Part (cid:11)i(cid:12) was done very well.
+(cid:51)(cid:68)(cid:85)(cid:87) (cid:11)(cid:76)(cid:76)(cid:12) (cid:90)(cid:68)(cid:86) (cid:80)(cid:82)(cid:86)(cid:87)(cid:79)(cid:92) (cid:71)(cid:82)(cid:81)(cid:72) (cid:90)(cid:72)(cid:79)(cid:79)(cid:17)
+(cid:54)ome algebra mistakes occurred in some working or occasionally
+a pupil used incorrect boundaries.
+Part (cid:11)iii(cid:12) was generally done well.
+Some pupils added time on at the end not realising the function
+given would give the exact time.
+A number of students had algebra problems right at the very end.
+Just for this part, this was mostly ignored.

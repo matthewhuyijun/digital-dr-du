@@ -1,0 +1,11 @@
+A particle's displacement, $x$, after $t$ seconds is represented by the equation
+$$x = 3 \cos nt,$$
+where $n$ is a real constant.
+The particle passes through the origin with a speed of $\sqrt{3}\text{ m/s}$.
+
+What is the period, in seconds, of the particle's motion?
+
+A. $\frac{2\pi\sqrt{3}}{3}$
+B. $\frac{2\sqrt{3}}{3\pi}$
+C. $2\sqrt{3}\pi$
+D. $\frac{2\sqrt{3}}{\pi}$

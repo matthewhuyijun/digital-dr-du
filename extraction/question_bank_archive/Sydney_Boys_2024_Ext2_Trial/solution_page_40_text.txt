@@ -1,0 +1,32 @@
+Question 14 (continued)
+(a) (ii) (continued)
+Marking Scheme Marker’s comments
+2 marks – Correct solution - This question was not done well by many
+candidates.
+1 mark – Correct working to obtain
+g - Many candidates incorrectly assumed that
+x2 +x(tana-1)+b=0.
+v2 the slope of the roof would touch the
+trajectory of the particle at the vertex, which
+did not lead to the desired result.
+- A significant number of candidates were
+penalised for not correctly justifying or even
+specifically addressing when
+2 bg
+tana-1=± , why tana-1<0 in
+v
+relation to the context of the question.
+Candidates need to refer to solution for
+proper reasoning.
+- Candidates who stated α is acute and hence
+why tana-1<0 is not entirely correct as
+p p
+when <a< , tana-1>0.
+4 2
+- Some candidates were incorrectly
+manipulating their work to achieve the
+desired result.
+Candidates should ensure that if their
+solution does not yield the correct result,
+they should review their work rather than
+“fudge” their working.

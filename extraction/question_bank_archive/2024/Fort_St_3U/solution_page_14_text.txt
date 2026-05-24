@@ -1,0 +1,33 @@
+Section I
+10 marks
+Attempt Questions 1 – 10
+Allow about 15 minutes for this section
+Use the multiple-choice answer sheet for Questions 1 – 10.
+1. Given f ( x )=1+ x , the domain and range of f −1( x ) are:
+A. Domain:{x≥0}, Range:{y≥0}
+B. Domain:{x≥0}, Range:{y≥1}
+C. Domain:{x≥1}, Range:{y≥0}
+D. Domain:{x≥1}, Range:{y≥1}
+ 3  9 
+2. The acute angle (to the nearest degree) between the vectors u =  and v=  is:
+  2   17
+A. 24°
+B. 51°
+C. 46°
+D. 48°
+3
+3. The solution to the inequality ≤4 is given by:
+x−2
+11
+A. x<−2 and x≥−
+4
+11
+B. x>−2 and x≤−
+4
+11
+C. x<2 and x≥
+4
+11
+D. x>2 and x≤
+4
+2

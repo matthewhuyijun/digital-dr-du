@@ -1,0 +1,12 @@
+lOMoARcPSD|44008116
+(c) (i) A complex number zsatisfies both z−1 ≤ z−i and z−2−2i ≤1. 3
+Sketch on an Argand diagram, the region which contains the point Prepresenting z.
+Marker’s Feedback:
+Well answered!!
+(ii) Point Q(w) lies on the boundary of the region obtained in part (i) 3
+π
+and also satisfies arg(w−1)= .
+4
+Find all possible complex numbers win the form of x+iy where x and y are real.
+-32-
+Downloaded by matthew hu (matthewhuyijun@gmail.com)

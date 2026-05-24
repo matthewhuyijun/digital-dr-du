@@ -1,0 +1,45 @@
+Question 15 Solutions (continued)
+
+(b) (continued)
+
+a
+
+(ii) Hence evaluate | xsinxcos* x dx . 3
+0
+
+Let f(x
+
+)
+
+then we have f(2-x)=sin(2—x)cos* (2—x)
+
+sinxcos'x and g(x)=x,
+
+=(sin x)[-cos x] =f(x)
+and g(x) + g(m@—-x)=x+(a#-x)=a =m
+
+i : We.
+Hence, J xsinxcos* x dx = al sin xcos* x dx
+0 0
+
+a
+
+Comment: This question became much harder than the writer obviously intended.
+
+Students could only gain marks if they had the right f, g and m, and especially m € R.
+As a result many students scored 0 on this question.
+
+Students were not penalised for not justifying why the fand g above worked, but if they
+didn’t then they usually fell into the trap below.
+
+Some students had the correct numerical answer, but their logic/working was flawed.
+They made the problem into something that they knew could work out, WITHOUT any
+justification.
+
+As a result these students were not successful in gaining any marks.
+
+Students need to put in all the steps, but many found this hard with their bad setting out.
+Bad handwriting is one thing, but atrocious setting out takes all this to another level.
+
+End of Question 15 Solutions
+

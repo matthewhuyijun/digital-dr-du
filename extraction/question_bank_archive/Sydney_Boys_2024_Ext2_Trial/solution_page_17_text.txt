@@ -1,0 +1,58 @@
+2014SPECMATHEXAM2 8
+*+,-./01()2
+Abodyonahorizontalsmoothplaneisacteduponbyfourforces, asshown.
+~1 ~2 3 4
+TheforceF actsinanortherlydirectionandtheforce F actsinawesterlydirection.
+~1 ~4
+*
+,$
+*
+,-
+&
+!"#
+* !"#
+,+
+$%"# ( '
+)
+*
+,.
+Giventhat F =1, F =2, F =4 and F =5, themotionofthebodyissuchthatit
+~1 ~2 ~3 ~4
+34 isinequilibrium.
+54 movestothewest.
+#4 movestothenorth.
+64 movesinthedirection30°southofwest.
+"4 movestotheeast.
+! "#$!%$&'()*+!%$(*',!'-!.!/!01!2.33!2'%)41!)4!*#$!5.,*$3).4!6&.4$!)3!1)%$4!7+
+*+,-./01()7
+Thevelocityvectorofa5kgmassmovinginthecartesianplaneisgivenby v(!)=3sin(2!)i +4cos(2!)j,
+wherevelocitycomponentsaremeasuredinm/s. ~ ~ ~
+8#$,$!*#$!%$&'()*+!('26'4$4*3!.,$!2$.39,$:!)4!2$*,$3!6$,!3$('4:;
+Duringitsmotion,themaximummagnitudeofthenetforce,innewtons,actingonthemassis
+34( ("
+<9,)41!)*3!2'*)'4=!8#.*!)3!*#$!2.14)*9:$!'-!*#$!2.>)292!4$*!-',($=!)4!?$8*'43=!.(*)41!'4!*#$!
+54 30
+2.33@
+#4 40
+64 #$ A; BC
+"4 %$
+D; EC
+5; /C
+A MN
+<; FC
+D O
+5 OP
+< P
+!"#$%&'()–continued
+"#$!G9$3*)'4!3#'9&:!#.%$!#.:!3.):!H2.>)292!4$*!-',($I!3'!'6*)'4!A!8.3!.&3'!2.,0$:!,)1#*;
+" A!6.,*)(&$!*,.%$&&)41!)4!.!3*,.)1#*!&)4$!#.3!%$&'()*+!!2J3!.*!*)2$!"3;
+K*3!.(($&$,.*)'4!)3!1)%$4!7+ ;
+K*3!%$&'()*+!)3!/C!2J3!)4)*).&&+!.4:!)3!,$:9($:!*'!B!2J3;
+L#)(#!'4$!'-!*#$!-'&&'8)41!)3!.4!$>6,$33)'4!-',!*#$!*)2$!*.0$4!)4!3$('4:3
+-',!*#)3!*'!'((9,@
+A; D;
+A B
+D C
+5 QM
+5; <;
+< N/

@@ -1,0 +1,37 @@
+8. The diagram shows ball 𝐴 being dropped from rest at time 𝑡 = 0
+seconds from a tower of height ℎ metres. At the same instant, ball 𝐵 is
+launched upward from the ground with initial speed 𝑣 . If air
+(cid:2868)
+resistance is negligible, and assuming all measurements are with
+respect to the centre of mass of each object, which of the following
+gives the best approximation for the time at which the balls pass each
+other?
+(cid:2870)(cid:3035)
+(A)
+(cid:3049)
+(cid:3116)
+(cid:3035)
+(B)
+(cid:3049)
+(cid:3116)
+(cid:3035)
+(C)
+(cid:2870)(cid:3049)
+(cid:3116)
+(cid:3035)
+(D)
+(cid:2872)(cid:3049)
+(cid:3116)
+9. The diagram below shows a block at rest on a plane that is inclined at an angle of measure 𝜃. The
+forces acting on the mass are gravitational, normal and frictional forces, as indicated. The forces are
+NOT depicted to scale. Which of the following statements is always true?
+(A) 𝑁 ≤ 𝑚𝑔, 𝐹 ≤ 𝑚𝑔
+(cid:3033)
+(B) 𝑁 ≥ 𝑚𝑔, 𝐹 ≤ 𝑚𝑔
+(cid:3033)
+(C) 𝑁 ≤ 𝑚𝑔, 𝐹 ≥ 𝑚𝑔
+(cid:3033)
+(D) None of the above.
+4
+© State of New South Wales (Department of Education), James Ruse Agricultural High School, 2024. This material may be
+used for non-commercial, educational purposes only.

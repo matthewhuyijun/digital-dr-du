@@ -1,0 +1,23 @@
+7. The diagram below shows the direction field for a differential equation.
+y
+3
+2
+1
+−3 −2 −1 O 1 2 3 x
+−1
+−2
+−3
+Which of the following differential equations could be represented by this direction field?
+dy y−x
+A. =
+dx y
+dy y+x
+B. =
+dx y
+dy x−y
+C. =
+dx x
+dy x+y
+D. =
+dx x
+−4−

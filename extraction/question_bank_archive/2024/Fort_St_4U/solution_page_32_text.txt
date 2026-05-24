@@ -1,0 +1,7 @@
+lOMoARcPSD|44008116
+(c) The polynomial P(z)= z4 −8z3+ pz2 +qz−80 has root 3+i, where p and qare real
+numbers.
+(i) Find all the roots of P(z). 3
+Marker’s Feedback:
+-16-
+Downloaded by matthew hu (matthewhuyijun@gmail.com)

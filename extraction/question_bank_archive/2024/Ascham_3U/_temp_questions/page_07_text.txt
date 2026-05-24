@@ -1,0 +1,31 @@
+Question 12 (15 marks) Start a new booklet
+(a) The polynomial P(x) = x3+bx2+cx+3 has a root of multiplicity 2 at x = −1. [3]
+Find the values of b and c.
+(b) Use mathematical induction to prove that [3]
+(−1)n+2n+1
+is a multiple of 3 for all integers, n ≥ 1.
+√ (cid:90) 1 x
+(c) Use the substitution u = 2−x to find the exact value of √ dx. [3]
+2−x
+0
+(d) From a point five metres above level ground a stuntman is projected at an angle of
+elevation of 30◦ and at an initial speed of 10 m/s. A one metre high pad is placed on the
+ground to cushion his impact.
+10m/s
+y
+30◦
+5
+1m
+O PAD x
+The displacement vector function is
+√
+r = 5 3t i+5(1+t−t2)j. (DO NOT SHOW THIS)
+(i) Show that the time of flight for the stuntman to land on the pad is approximately [1]
+1.52 seconds.
+(ii) Determine the distance from O, correct to the nearest centimetre, where the pad [1]
+should be centred, to hopefully cushion his impact.
+(iii) Calculate his impact speed, to the nearest m/s. [2]
+(iv) This is to be performed at an indoor stadium with a ceiling height of 8 metres. [2]
+Calculate the distance the stuntman will miss the ceiling by at his highest point.
+End of Question 12
+−7−

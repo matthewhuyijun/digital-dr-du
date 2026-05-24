@@ -1,0 +1,3 @@
+(c) Prove by mathematical induction that 33n−1+53n−2 is divisible by 7, 4
+for any integer n≥1.
+11

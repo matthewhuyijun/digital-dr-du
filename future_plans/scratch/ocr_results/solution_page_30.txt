@@ -1,0 +1,28 @@
+(c)
+
+A student builds a device designed to safely transport a particular fragile item that needs
+to be transported by dropping the item from a fixed height.
+
+The total mass of the loaded device must be m kg and there is a parachute installed in the
+
+1
+device which is designed to open after 3k seconds of motion.
+
+When the parachute is opened the device experiences a resistance equal to mkv N,
+where k is a positive constant and v is its speed in metres per second
+
+So
+It is observed that the loaded device reaches the ground and lands with a speed of 28 m/s
+
+6k
+Assume that without the parachute the air resistance of the device is negligible and that
+the acceleration due to gravity is g m/s”.
+
+@ Using calculus, show that the speed of the loaded device at time ¢ = x
+is va m/s.
+
+¥=—g,y = —gt + C, where C is the initial velocity.
+
+Since the item is dropped from a fixed height, the initial velocity is 0 m/S.
+
+Speed is |¥| .

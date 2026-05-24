@@ -1,0 +1,37 @@
+Section II
+
+90 marks
+
+Attempt Questions 11-16
+
+Allow about 2 hours and 45 minutes for this section
+
+In Questions 11-16, your responses should include ALL relevant mathematical reasoning and/or
+calculations.
+
+Question 11 (15 marks) Use a SEPARATE writing booklet
+
+(a) Let uw =2(cos 4 —isin<) and y= 3-i.
+
+(i) Express wv in exponential form.
+
+(ii) If w? = v, find all possible values of w.
+
+2
+(b) Evaluate [ x?,/2—x dx.
+1
+
+(c) A quartic equation
+izt + (-3 —7Ti)z? + (21 + 17/2? + (-51 - 15i)z + 45 =0
+has 4 distinct roots, z1, z2, z3, and z4 which are represented by point A, B, C, and D
+respectively.
+It is given z) = —3i, z3= 3, and Im (za) > 0
+(i) Find z2 and za.
+(ii) Point £ represents the complex number wz3 such that ABDE forms
+
+a parallelogram.
+
+By sketching the points A, B, and D on an Argand diagram, or otherwise,
+find w in the form re” where r > 0, and -2< @<z.
+
+Question 11 continues on page 7

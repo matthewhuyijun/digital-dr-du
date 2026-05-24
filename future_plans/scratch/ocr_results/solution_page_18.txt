@@ -1,0 +1,47 @@
+A particle is undergoing simple harmonic motion with velocity v given by
+v=4-(+1)y.
+
+Initially the particle was | m to the left of O moving to the right at 2 m/s.
+Which one of the following could be the acceleration a ?
+
+A. a=2sint
+A 27
+a= -—2sint B 49
+Cc 22
+Cc. a = 2cos 2r D 20
+D. a = —2cos2t
+
+V=4-(r+1P > a=-(x+1)
+-. n= 1, so only options A and B
+v = n?(A? — (x + 1)?) > Amplitude = 2
+
+“Tnitially the particle was | m to the left of O moving to the right at 2 m/s.” > x =-1 +2 sint
+
+A particle’s displacement, x, after t seconds is represented by the equation
+x =3cosnt,
+
+where z is a real constant.
+The particle passes through the origin with a speed of J3 ms.
+
+What is the period, in seconds, of the particle’s motion?
+
+a 2B
+
+3
+p 2B
+32
+A 27
+OQ» 7
+Cc 82
+D 1
+
+p38
+
+a
+A=3
+
+P= r(42—x?) > 3=n'9-0)
+
+o nae an=/3
+
+ro a2 Vie

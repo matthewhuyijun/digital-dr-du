@@ -1,0 +1,28 @@
+7 A particle’s displacement, x, after t seconds is represented by the equation
+x = 3 cos nt,
+where n is a real constant.
+The particle passes through the origin with a speed of m/s.
+What is the period, in seconds, of the particle’s motion?
+2p 3
+A.
+3
+2 3
+B.
+3p
+C. 2 3p
+2 3
+D.
+p
+8 A particle of mass m falls vertically from rest under gravity in a medium in which the
+resistance to the motion has magnitude
+,
+where v m/s is the speed of the particle and g = 9.8 m/s2 is the acceleration due to
+gravity.
+What is the terminal velocity of the particle?
+A. 400 m/s B. 392 m/s
+C. 20 m/s D. 19.8 m/s
+9 Given that z is a complex number satisfying the equation ,
+which of the following expressions is true?
+A. B.
+C. D.
+– 4 –

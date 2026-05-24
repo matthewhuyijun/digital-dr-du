@@ -1,0 +1,24 @@
+(iii) Find the time taken to reach the ground, in terms of k. 2
+
+_ 6ln2+4+1
+— 3k
+
+Marker's Comments: In general this question was done well with a few silly mistakes
+here and there. The intention of the question was to take the
+downward direction as positive, which makes most things
+simpler.
+
+Part (i) was done very well.
+
+Part (ii) was mostly done well.
+
+Some algebra mistakes occurred in some working or occasionally
+a pupil used incorrect boundaries.
+
+Part (iii) was generally done well.
+
+Some pupils added time on at the end not realising the function
+given would give the exact time.
+
+A number of students had algebra problems right at the very end.
+Just for this part, this was mostly ignored.

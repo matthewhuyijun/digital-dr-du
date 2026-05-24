@@ -1,0 +1,3 @@
+(ii) Find the rate of change of the radius of the circle when x=5 metres. 3
+Give the answer correct to 2 decimal places.
+14

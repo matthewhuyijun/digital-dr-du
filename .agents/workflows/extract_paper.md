@@ -1,12 +1,21 @@
 # HSC Trial Paper Extraction Workflow
 
 > [!IMPORTANT]
-> **MISSION STATEMENT & CORE AIM**
-> We are not just performing simple file formatting or raw text parsing. Our ultimate aim is to compile a mathematically rigorous, 100% accurate LaTeX database of questions and solutions, accompanied by premium, mathematically precise monochrome vector diagrams (SVG/TikZ). 
-> This database serves as the vital fuel and absolute foundation for the **Digital Dr. Du** personalized tutoring and AI vision-based marking platform. 
-> **QUALITY ALWAYS TRUMPS QUANTITY**. Every character, formula, and vector coordinate must be crafted with professional pride and extreme visual excellence.
+> **🎯 THE ULTIMATE GOAL**
+> Your absolute, non-negotiable target is to transcribe **100% of all questions and worked solutions** (verbatim text, mathematical formulas, and inline marks) from the selected trial examination PDFs into a high-fidelity LaTeX/Markdown database, accompanied by mathematically precise monochrome vector diagrams (`diagram.svg`).
+> 
+> - **Ingestion (Step 2) is only the means**: Running the Python pipeline only generates raw visual assets in `_temp_questions` and `_temp_solutions`. This is only 1% of the work.
+> - **The AI Agent does 99% of the work**: You MUST read the rendered reference PNG pages (even if they are scanned or handwritten) and manually transcribe every single question and solution into LaTeX.
+> - **Stopping at `raw_extracted` is a failure**: You must complete the full transcription (Step 4) and diagram generation (Step 5) to write `question.md` and `solution.md` under the nested folders and set the paper status to `transcribed`!
 
-This workflow guides the agent to extract questions, solutions, and marking criteria from NSW HSC Trial Examination Paper PDFs (2020–2025) and compile them into the Digital Dr. Du question bank, tracked conversationally with Matthew using `registry.json`.
+> [!NOTE]
+> **📂 OUTPUT STRUCTURE**
+> Save all output files under the 4-level canonical hierarchy:
+> `extraction/question_bank/<course>/<year>/<school_suffix>/Qxx/` (and sub-folders for parts like `a/`, `b/` if applicable):
+> - `question.md` (verbatim question text with inline marks in LaTeX)
+> - `solution.md` (step-by-step LaTeX worked steps and AI Vision grading guidelines)
+> - `diagram.svg` (monochrome black SVG code, only if a diagram exists)
+> - `diagram_reference.png` (raw crop from PDF, visual reference only)
 
 > [!IMPORTANT]
 > **SOLE SOURCE OF TRUTH: `registry.json`**

@@ -1,6 +1,0 @@
-Question 11 (continued)
-(c) (ii) Point E represents the complex number wz such that ABDE forms 3
-3
-a parallelogram.
-By sketching the points A, B, and D on an Argand diagram, or otherwise,
-find w in the form reiθ where r > 0, and –π < θ ≤ π.

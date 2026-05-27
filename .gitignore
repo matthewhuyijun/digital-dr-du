@@ -2,3 +2,9 @@
 __pycache__/
 *.pyc
 .obsidian/
+extraction/question_bank/
+extraction_legacy/question_bank/
+extraction/question_bank_archive/
+question_bank/
+extraction_legacy/question_bank_archive/
+

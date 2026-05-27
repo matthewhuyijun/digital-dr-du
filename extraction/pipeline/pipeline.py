@@ -5,8 +5,8 @@ import pypdf
 import pdfplumber
 from PIL import Image
 
-PROJECT_BASE = "/Users/matthew/Digital Maths Tutoring/digital-dr-du"
-TRIAL_BASE = "/Users/matthew/Desktop/shared/trial paper/trial(ex2)"
+PROJECT_BASE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+TRIAL_BASE = os.path.join(PROJECT_BASE, "test_papers")
 
 class PaperExtractor:
     def __init__(self, pdf_path, exam_year, school_name, q_range=(1, 13), s_range=(14, 24), course="ext2"):
@@ -209,12 +209,17 @@ class PaperExtractor:
             print(f"Warning: Failed to extract typed solutions text: {e}")
 
 if __name__ == "__main__":
-    # Test 1: Ascham 2024
-    ascham_pdf = os.path.join(TRIAL_BASE, "2024 trial(ex2)", "Ascham 2024 4U Trials & Solutions.pdf")
-    ascham_extractor = PaperExtractor(ascham_pdf, 2024, "Ascham")
-    ascham_extractor.run()
-    
-    # Test 2: Baulkham Hills 2024
-    bh_pdf = os.path.join(TRIAL_BASE, "2024 trial(ex2)", "Baulkham Hills 2024 4U Trials & Solutions.pdf")
-    bh_extractor = PaperExtractor(bh_pdf, 2024, "Baulkham_Hills")
-    bh_extractor.run()
+    import sys
+    if len(sys.argv) >= 5:
+        pdf_path = sys.argv[1]
+        course = sys.argv[2]
+        year = int(sys.argv[3])
+        school = sys.argv[4]
+        q_start = int(sys.argv[5]) if len(sys.argv) >= 6 else 1
+        q_end = int(sys.argv[6]) if len(sys.argv) >= 7 else 13
+        s_start = int(sys.argv[7]) if len(sys.argv) >= 8 else 14
+        s_end = int(sys.argv[8]) if len(sys.argv) >= 9 else 24
+        extractor = PaperExtractor(pdf_path, year, school, q_range=(q_start, q_end), s_range=(s_start, s_end), course=course)
+        extractor.run()
+    else:
+        print("Usage: pipeline.py <pdf_path> <course> <year> <school> [q_start] [q_end] [s_start] [s_end]")

@@ -1,8 +1,0 @@
-π
-(ii) Without a calculator, verify that x= is a solution tocos3x=sin2x. 1
-10
-π π 5
-(iii) Using the results obtained in parts (i) and (ii) prove that sin cos = . 3
-5 10 4
-END OF EXAMINATION
-22

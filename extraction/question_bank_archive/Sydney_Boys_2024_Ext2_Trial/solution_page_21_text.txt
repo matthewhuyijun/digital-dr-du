@@ -1,6 +1,0 @@
-Section II Question 11 Solutions 15 Marks
-(a) Let
-u=2(cosp-isinp)
-and v= 3-i.
-10 10
-(i) Express uv in exponential form. 2

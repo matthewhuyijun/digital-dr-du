@@ -1,8 +1,0 @@
-The complex numbers $z$, $iz$, and $z + iz$, where $z \neq 0$, are plotted in an Argand diagram, forming the vertices of a triangle.
-
-What is the area of this triangle?
-
-A. $|z| + |z|^2$
-B. $\frac{|z|^2}{2}$
-C. $|z|^2$
-D. $\frac{\sqrt{3}|z|^2}{2}$

@@ -1,8 +1,0 @@
-Question 16 (continued)
-2p 2p
-(c) (ii) Let a=cos +isin . 4
-n n
-n-1 p
-Prove that åak -1 =2cot .
-2n
-k=1

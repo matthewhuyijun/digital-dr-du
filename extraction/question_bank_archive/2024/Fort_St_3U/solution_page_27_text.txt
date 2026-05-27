@@ -1,5 +1,0 @@
-(b) By considering ( 1+x )2n +( 1−x )2n , where n is a positive integer, show that: 3
-2n 2n 2n 4n
-1+   +   + ... +   = .
- 2   4  2n 2
-15

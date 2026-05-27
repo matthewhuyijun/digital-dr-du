@@ -1,8 +1,0 @@
-π
-(b) (i) Show that the solution of cos3x−sin2x=0, for 0< x< is given by 3
-2
-5−1
-sinx= .
-4
-You may use the identity cos3x=4cos3 x−3cosx. DO NOT PROVE THIS.
-21

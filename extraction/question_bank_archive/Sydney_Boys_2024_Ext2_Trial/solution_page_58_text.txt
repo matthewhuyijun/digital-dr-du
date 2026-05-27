@@ -1,7 +1,0 @@
-Question 16 (continued)
-a a
-ó ó
-(i) Prove that f (a-x)dx= f (x)dx, for constant a. 1
-ô ô
-õ õ
-0 0

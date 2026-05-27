@@ -1,6 +1,0 @@
-Given that $z$ is a complex number satisfying the equation $\operatorname{Arg}\left(1 - \frac{1}{z}\right) = \frac{\pi}{3}$, which of the following expressions is true?
-
-A. $\operatorname{Arg} z - \operatorname{Arg}(z - 1) = \frac{\pi}{3}$
-B. $\operatorname{Arg}\left(\frac{z - 2}{z - 1}\right) \ge \frac{\pi}{3}$
-C. $|z|^2 + |z - 1|^2 - |z(z - 1)| - 1 = 0$
-D. $|z|^2 + |z - 1|^2 + |z(z - 1)| - 1 = 0$

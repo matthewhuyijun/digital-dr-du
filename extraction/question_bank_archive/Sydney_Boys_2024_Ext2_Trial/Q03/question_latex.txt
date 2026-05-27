@@ -1,6 +1,0 @@
-Which of the following is an antiderivative of $\frac{1}{x \ln(2x)}$?
-
-A. $\frac{1}{2} \log_e(\log_e 2x)$
-B. $\log_e(\log_e 2x)$
-C. $2 \log_e(\log_e 2x)$
-D. $\log_e(x \log_e 2x)$
